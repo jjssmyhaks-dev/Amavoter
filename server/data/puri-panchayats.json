@@ -1,0 +1,1139 @@
+{
+  "state": "Odisha",
+  "district": "Puri",
+  "source": {
+    "title": "Block Wise GP List of Puri District",
+    "url": "https://puri.odisha.gov.in/sites/default/files/2023-07/Gram%20Panchayat%20list.pdf",
+    "note": "Names transcribed from the official Puri district PDF. Delang and Nimapara are displayed using the common block names Delanga and Nimapada."
+  },
+  "totalPanchayats": 268,
+  "blocks": [
+    {
+      "name": "Astaranga",
+      "panchayats": [
+        {
+          "code": 1,
+          "name": "Astaranga"
+        },
+        {
+          "code": 2,
+          "name": "Kendrapati"
+        },
+        {
+          "code": 3,
+          "name": "Korana"
+        },
+        {
+          "code": 4,
+          "name": "Chhuriana"
+        },
+        {
+          "code": 5,
+          "name": "Patalada"
+        },
+        {
+          "code": 6,
+          "name": "Manduki"
+        },
+        {
+          "code": 7,
+          "name": "Saripur"
+        },
+        {
+          "code": 8,
+          "name": "Sisua"
+        },
+        {
+          "code": 9,
+          "name": "Alasahi"
+        },
+        {
+          "code": 10,
+          "name": "Alangapur"
+        },
+        {
+          "code": 11,
+          "name": "Talada"
+        },
+        {
+          "code": 12,
+          "name": "Naiguana"
+        },
+        {
+          "code": 13,
+          "name": "Nagar"
+        },
+        {
+          "code": 14,
+          "name": "Nuagarh"
+        },
+        {
+          "code": 15,
+          "name": "Jhadalinga"
+        }
+      ]
+    },
+    {
+      "name": "Kanas",
+      "panchayats": [
+        {
+          "code": 16,
+          "name": "Badal"
+        },
+        {
+          "code": 17,
+          "name": "Dochhian"
+        },
+        {
+          "code": 18,
+          "name": "Baku"
+        },
+        {
+          "code": 19,
+          "name": "Deipur"
+        },
+        {
+          "code": 20,
+          "name": "GarhKharad"
+        },
+        {
+          "code": 21,
+          "name": "Dibysinghpur"
+        },
+        {
+          "code": 22,
+          "name": "Gopinathpur"
+        },
+        {
+          "code": 23,
+          "name": "Kadua"
+        },
+        {
+          "code": 24,
+          "name": "Sahupada"
+        },
+        {
+          "code": 25,
+          "name": "Dokanda"
+        },
+        {
+          "code": 26,
+          "name": "GadaBalabhadrapur"
+        },
+        {
+          "code": 27,
+          "name": "Gada Badaput"
+        },
+        {
+          "code": 28,
+          "name": "Gada Sanaput"
+        },
+        {
+          "code": 29,
+          "name": "Anlajodi"
+        },
+        {
+          "code": 30,
+          "name": "Pandiakera"
+        },
+        {
+          "code": 31,
+          "name": "Badas"
+        },
+        {
+          "code": 32,
+          "name": "Trilochanpur"
+        },
+        {
+          "code": 33,
+          "name": "Alibada"
+        },
+        {
+          "code": 34,
+          "name": "Bijipur"
+        },
+        {
+          "code": 35,
+          "name": "Andarsingh"
+        },
+        {
+          "code": 36,
+          "name": "Chupuring"
+        },
+        {
+          "code": 37,
+          "name": "Gadasahi"
+        },
+        {
+          "code": 38,
+          "name": "Jamalagoda"
+        },
+        {
+          "code": 39,
+          "name": "Gadisagoda"
+        },
+        {
+          "code": 40,
+          "name": "Kanas"
+        },
+        {
+          "code": 41,
+          "name": "Khandahata"
+        },
+        {
+          "code": 42,
+          "name": "Bindhan"
+        },
+        {
+          "code": 43,
+          "name": "Sirei"
+        }
+      ]
+    },
+    {
+      "name": "Kakatpur",
+      "panchayats": [
+        {
+          "code": 44,
+          "name": "Kantapada"
+        },
+        {
+          "code": 45,
+          "name": "Katakana"
+        },
+        {
+          "code": 46,
+          "name": "Lataharan"
+        },
+        {
+          "code": 47,
+          "name": "Bhandaghara"
+        },
+        {
+          "code": 48,
+          "name": "Patasundarpur"
+        },
+        {
+          "code": 49,
+          "name": "Suhagapur"
+        },
+        {
+          "code": 50,
+          "name": "Jaleswarpada"
+        },
+        {
+          "code": 51,
+          "name": "Kakatapur"
+        },
+        {
+          "code": 52,
+          "name": "Kundhei"
+        },
+        {
+          "code": 53,
+          "name": "Othaka"
+        },
+        {
+          "code": 54,
+          "name": "Suhanapur"
+        },
+        {
+          "code": 55,
+          "name": "Kaduanuagaon"
+        },
+        {
+          "code": 56,
+          "name": "Abadana"
+        },
+        {
+          "code": 57,
+          "name": "Bangurigaon"
+        },
+        {
+          "code": 58,
+          "name": "Kurujanga"
+        },
+        {
+          "code": 59,
+          "name": "Nasikeswar"
+        }
+      ]
+    },
+    {
+      "name": "Krushnaprasad",
+      "panchayats": [
+        {
+          "code": 60,
+          "name": "Alanda"
+        },
+        {
+          "code": 61,
+          "name": "Bada-anla"
+        },
+        {
+          "code": 62,
+          "name": "Badajhad"
+        },
+        {
+          "code": 63,
+          "name": "Bjrakote"
+        },
+        {
+          "code": 64,
+          "name": "Budhibar"
+        },
+        {
+          "code": 65,
+          "name": "Gomundia"
+        },
+        {
+          "code": 66,
+          "name": "Krushnaprasad"
+        },
+        {
+          "code": 67,
+          "name": "Malud"
+        },
+        {
+          "code": 68,
+          "name": "Ramalenka"
+        },
+        {
+          "code": 69,
+          "name": "Siala"
+        },
+        {
+          "code": 70,
+          "name": "Siandi"
+        },
+        {
+          "code": 71,
+          "name": "Titipa"
+        },
+        {
+          "code": 72,
+          "name": "Arakhakuda"
+        },
+        {
+          "code": 73,
+          "name": "Gopinathapur"
+        },
+        {
+          "code": 74,
+          "name": "Berhampur"
+        },
+        {
+          "code": 75,
+          "name": "Manika"
+        },
+        {
+          "code": 76,
+          "name": "Nuapada"
+        },
+        {
+          "code": 77,
+          "name": "Panapada"
+        },
+        {
+          "code": 78,
+          "name": "Pirijipur"
+        },
+        {
+          "code": 79,
+          "name": "Satpada"
+        },
+        {
+          "code": 80,
+          "name": "Gambhari"
+        }
+      ]
+    },
+    {
+      "name": "Gop",
+      "panchayats": [
+        {
+          "code": 81,
+          "name": "Ganeswarpur"
+        },
+        {
+          "code": 82,
+          "name": "Andhar-Ichhapur"
+        },
+        {
+          "code": 83,
+          "name": "Rahangagorada"
+        },
+        {
+          "code": 84,
+          "name": "Davar"
+        },
+        {
+          "code": 85,
+          "name": "Nuakholamara"
+        },
+        {
+          "code": 86,
+          "name": "Itibhuan"
+        },
+        {
+          "code": 87,
+          "name": "Bantaligaon"
+        },
+        {
+          "code": 88,
+          "name": "Kuanpada"
+        },
+        {
+          "code": 89,
+          "name": "Gada-Vingura"
+        },
+        {
+          "code": 90,
+          "name": "Chhaitatna"
+        },
+        {
+          "code": 91,
+          "name": "Baniasahi"
+        },
+        {
+          "code": 92,
+          "name": "Badagaon"
+        },
+        {
+          "code": 93,
+          "name": "Banakhandi"
+        },
+        {
+          "code": 94,
+          "name": "Sutan"
+        },
+        {
+          "code": 95,
+          "name": "Tarakor"
+        },
+        {
+          "code": 96,
+          "name": "Badatara"
+        },
+        {
+          "code": 97,
+          "name": "Achyutpur"
+        },
+        {
+          "code": 98,
+          "name": "Payara"
+        },
+        {
+          "code": 99,
+          "name": "Nagpur"
+        },
+        {
+          "code": 100,
+          "name": "Birtung"
+        },
+        {
+          "code": 101,
+          "name": "Erabanga"
+        },
+        {
+          "code": 102,
+          "name": "Gop"
+        },
+        {
+          "code": 103,
+          "name": "Mahalpada"
+        },
+        {
+          "code": 104,
+          "name": "Bedapur"
+        },
+        {
+          "code": 105,
+          "name": "Simili"
+        },
+        {
+          "code": 106,
+          "name": "Baulang"
+        },
+        {
+          "code": 107,
+          "name": "Sorava"
+        },
+        {
+          "code": 108,
+          "name": "Jangalbori"
+        },
+        {
+          "code": 109,
+          "name": "Dhumal"
+        },
+        {
+          "code": 110,
+          "name": "Desthali"
+        },
+        {
+          "code": 111,
+          "name": "Ishanpur"
+        }
+      ]
+    },
+    {
+      "name": "Delanga",
+      "panchayats": [
+        {
+          "code": 112,
+          "name": "Chainpur"
+        },
+        {
+          "code": 113,
+          "name": "Gada-Motari"
+        },
+        {
+          "code": 114,
+          "name": "Godiput Matiapada"
+        },
+        {
+          "code": 115,
+          "name": "Singh Berhampur"
+        },
+        {
+          "code": 116,
+          "name": "Sujanpur"
+        },
+        {
+          "code": 117,
+          "name": "Rengal"
+        },
+        {
+          "code": 118,
+          "name": "Harirajpur"
+        },
+        {
+          "code": 119,
+          "name": "Arisal"
+        },
+        {
+          "code": 120,
+          "name": "Khelaur"
+        },
+        {
+          "code": 121,
+          "name": "Delang Kothabada"
+        },
+        {
+          "code": 122,
+          "name": "Kalyanpur"
+        },
+        {
+          "code": 123,
+          "name": "Muninda"
+        },
+        {
+          "code": 124,
+          "name": "Sauria"
+        },
+        {
+          "code": 125,
+          "name": "Ghanipur"
+        },
+        {
+          "code": 126,
+          "name": "Abhayamukhi"
+        },
+        {
+          "code": 127,
+          "name": "Berboi"
+        },
+        {
+          "code": 128,
+          "name": "Rench"
+        },
+        {
+          "code": 129,
+          "name": "Dhanakera"
+        },
+        {
+          "code": 130,
+          "name": "Sripurusottampur"
+        },
+        {
+          "code": 131,
+          "name": "Gualipada"
+        },
+        {
+          "code": 132,
+          "name": "Jenapur"
+        }
+      ]
+    },
+    {
+      "name": "Nimapada",
+      "panchayats": [
+        {
+          "code": 133,
+          "name": "Balanga"
+        },
+        {
+          "code": 134,
+          "name": "Gopinathpur"
+        },
+        {
+          "code": 135,
+          "name": "Haripur"
+        },
+        {
+          "code": 136,
+          "name": "Gadapadanpur"
+        },
+        {
+          "code": 137,
+          "name": "Kothakusanga"
+        },
+        {
+          "code": 138,
+          "name": "Sainsa Sasan"
+        },
+        {
+          "code": 139,
+          "name": "Nuasantha"
+        },
+        {
+          "code": 140,
+          "name": "Uchhupur"
+        },
+        {
+          "code": 141,
+          "name": "Alanda"
+        },
+        {
+          "code": 142,
+          "name": "Badasiribila"
+        },
+        {
+          "code": 143,
+          "name": "Bamanal"
+        },
+        {
+          "code": 144,
+          "name": "Antuar"
+        },
+        {
+          "code": 145,
+          "name": "Dhaleswar"
+        },
+        {
+          "code": 146,
+          "name": "Dhanua"
+        },
+        {
+          "code": 147,
+          "name": "Rench Sasan"
+        },
+        {
+          "code": 148,
+          "name": "Salanga"
+        },
+        {
+          "code": 149,
+          "name": "Arisandha"
+        },
+        {
+          "code": 150,
+          "name": "Bhilligram"
+        },
+        {
+          "code": 151,
+          "name": "Bhogasalada"
+        },
+        {
+          "code": 152,
+          "name": "Chanarpada"
+        },
+        {
+          "code": 153,
+          "name": "Ratilo"
+        },
+        {
+          "code": 154,
+          "name": "Denua"
+        },
+        {
+          "code": 155,
+          "name": "Meteipur"
+        },
+        {
+          "code": 156,
+          "name": "Sagada"
+        },
+        {
+          "code": 157,
+          "name": "Badamachhapur"
+        },
+        {
+          "code": 158,
+          "name": "Bhodar"
+        },
+        {
+          "code": 159,
+          "name": "Baharana"
+        },
+        {
+          "code": 160,
+          "name": "Chhanijanga"
+        },
+        {
+          "code": 161,
+          "name": "Kalapanchan"
+        },
+        {
+          "code": 162,
+          "name": "Tampalo"
+        },
+        {
+          "code": 163,
+          "name": "Terundia"
+        },
+        {
+          "code": 164,
+          "name": "Tulasipur"
+        }
+      ]
+    },
+    {
+      "name": "Pipili",
+      "panchayats": [
+        {
+          "code": 165,
+          "name": "Gobindapur"
+        },
+        {
+          "code": 166,
+          "name": "Kanti"
+        },
+        {
+          "code": 167,
+          "name": "Panidol"
+        },
+        {
+          "code": 168,
+          "name": "Laxminarayanpur"
+        },
+        {
+          "code": 169,
+          "name": "Orakal"
+        },
+        {
+          "code": 170,
+          "name": "Pamasara"
+        },
+        {
+          "code": 171,
+          "name": "Poparanga"
+        },
+        {
+          "code": 172,
+          "name": "Bharatipur"
+        },
+        {
+          "code": 173,
+          "name": "Pubasasan"
+        },
+        {
+          "code": 174,
+          "name": "Dandamukundapur"
+        },
+        {
+          "code": 175,
+          "name": "Kulasekhar patna"
+        },
+        {
+          "code": 176,
+          "name": "Hatasahi"
+        },
+        {
+          "code": 177,
+          "name": "Jagannathpur"
+        },
+        {
+          "code": 178,
+          "name": "Mangalpur"
+        },
+        {
+          "code": 179,
+          "name": "Durgadaspur"
+        },
+        {
+          "code": 180,
+          "name": "Nuasasan"
+        },
+        {
+          "code": 181,
+          "name": "Sampur"
+        },
+        {
+          "code": 182,
+          "name": "Jasuapur"
+        },
+        {
+          "code": 183,
+          "name": "Birapurusottampur"
+        },
+        {
+          "code": 184,
+          "name": "Rupdeipur"
+        },
+        {
+          "code": 185,
+          "name": "Chandradeipur"
+        },
+        {
+          "code": 186,
+          "name": "Sahajpur"
+        },
+        {
+          "code": 187,
+          "name": "Saraswatipur"
+        },
+        {
+          "code": 188,
+          "name": "Rathapurusottampur"
+        },
+        {
+          "code": 189,
+          "name": "Teisipur"
+        }
+      ]
+    },
+    {
+      "name": "Puri Sadar",
+      "panchayats": [
+        {
+          "code": 190,
+          "name": "Bijaya-Ramachandrapur"
+        },
+        {
+          "code": 191,
+          "name": "Bira-Balabhadrapur"
+        },
+        {
+          "code": 192,
+          "name": "Bira-Narsingpur"
+        },
+        {
+          "code": 193,
+          "name": "Gaudakera"
+        },
+        {
+          "code": 194,
+          "name": "Bhailipur"
+        },
+        {
+          "code": 195,
+          "name": "Hantuka"
+        },
+        {
+          "code": 196,
+          "name": "Kanhei-Bidyadharpur"
+        },
+        {
+          "code": 197,
+          "name": "Malatipatapur"
+        },
+        {
+          "code": 198,
+          "name": "Pratap-Purusottampur"
+        },
+        {
+          "code": 199,
+          "name": "Pratap-Ramachandrapur"
+        },
+        {
+          "code": 200,
+          "name": "Talajanga"
+        },
+        {
+          "code": 201,
+          "name": "Baliguali"
+        },
+        {
+          "code": 202,
+          "name": "Beladala"
+        },
+        {
+          "code": 203,
+          "name": "Samangara"
+        },
+        {
+          "code": 204,
+          "name": "Basudevpur"
+        },
+        {
+          "code": 205,
+          "name": "Gopinathpur"
+        },
+        {
+          "code": 206,
+          "name": "Kashiharipur"
+        },
+        {
+          "code": 207,
+          "name": "Harekrushanpur"
+        },
+        {
+          "code": 208,
+          "name": "Kerandipur"
+        },
+        {
+          "code": 209,
+          "name": "Samanga"
+        },
+        {
+          "code": 210,
+          "name": "Sasandamodarpur"
+        },
+        {
+          "code": 211,
+          "name": "Balipada"
+        },
+        {
+          "code": 212,
+          "name": "Baliput"
+        },
+        {
+          "code": 213,
+          "name": "Bira-Pratappur"
+        },
+        {
+          "code": 214,
+          "name": "Ganganarayanpur"
+        },
+        {
+          "code": 215,
+          "name": "Chalisibatia"
+        },
+        {
+          "code": 216,
+          "name": "Chandanpur"
+        },
+        {
+          "code": 217,
+          "name": "Gada-Mrugasira"
+        },
+        {
+          "code": 218,
+          "name": "Jamarsuan"
+        },
+        {
+          "code": 219,
+          "name": "Raigorada"
+        }
+      ]
+    },
+    {
+      "name": "Brahmagiri",
+      "panchayats": [
+        {
+          "code": 220,
+          "name": "Badabenakudi"
+        },
+        {
+          "code": 221,
+          "name": "Bentapur"
+        },
+        {
+          "code": 222,
+          "name": "Chapmanik"
+        },
+        {
+          "code": 223,
+          "name": "Niajpur"
+        },
+        {
+          "code": 224,
+          "name": "Brahmagiri"
+        },
+        {
+          "code": 225,
+          "name": "Kahalapada"
+        },
+        {
+          "code": 226,
+          "name": "Dharanikudi"
+        },
+        {
+          "code": 227,
+          "name": "Brahmunia"
+        },
+        {
+          "code": 228,
+          "name": "Gadarodanga"
+        },
+        {
+          "code": 229,
+          "name": "Bhubanpur"
+        },
+        {
+          "code": 230,
+          "name": "Ambapada"
+        },
+        {
+          "code": 231,
+          "name": "Gorual"
+        },
+        {
+          "code": 232,
+          "name": "Kapileswarpur"
+        },
+        {
+          "code": 233,
+          "name": "Rahadamalla"
+        },
+        {
+          "code": 234,
+          "name": "Balikera-Pachhipala"
+        },
+        {
+          "code": 235,
+          "name": "Ghatakudi"
+        },
+        {
+          "code": 236,
+          "name": "Rebananuagaon"
+        },
+        {
+          "code": 237,
+          "name": "Palanka"
+        },
+        {
+          "code": 238,
+          "name": "Kadajit"
+        },
+        {
+          "code": 239,
+          "name": "Dimirisena"
+        },
+        {
+          "code": 240,
+          "name": "Kandagoda"
+        },
+        {
+          "code": 241,
+          "name": "Kusubenti"
+        },
+        {
+          "code": 242,
+          "name": "Manapada"
+        },
+        {
+          "code": 243,
+          "name": "Raibidhar"
+        },
+        {
+          "code": 244,
+          "name": "Talamala"
+        }
+      ]
+    },
+    {
+      "name": "Satyabadi",
+      "panchayats": [
+        {
+          "code": 245,
+          "name": "Algum"
+        },
+        {
+          "code": 246,
+          "name": "Biraramachandrapur"
+        },
+        {
+          "code": 247,
+          "name": "Dasbidyadharpur"
+        },
+        {
+          "code": 248,
+          "name": "Madhubana"
+        },
+        {
+          "code": 249,
+          "name": "Narendrapur"
+        },
+        {
+          "code": 250,
+          "name": "Sandrasasan"
+        },
+        {
+          "code": 251,
+          "name": "Nuasomeswarpur"
+        },
+        {
+          "code": 252,
+          "name": "Sukal"
+        },
+        {
+          "code": 253,
+          "name": "Alisha"
+        },
+        {
+          "code": 254,
+          "name": "Biswanathpur"
+        },
+        {
+          "code": 255,
+          "name": "Dugal"
+        },
+        {
+          "code": 256,
+          "name": "Jayapur"
+        },
+        {
+          "code": 257,
+          "name": "Kadua"
+        },
+        {
+          "code": 258,
+          "name": "Mula Alasa"
+        },
+        {
+          "code": 259,
+          "name": "Penthapada"
+        },
+        {
+          "code": 260,
+          "name": "Sriramachandrapur"
+        },
+        {
+          "code": 261,
+          "name": "Balapur"
+        },
+        {
+          "code": 262,
+          "name": "Sarangajodi"
+        },
+        {
+          "code": 263,
+          "name": "Balarampurgarh"
+        },
+        {
+          "code": 264,
+          "name": "Parajapada"
+        },
+        {
+          "code": 265,
+          "name": "Ketakipatana"
+        },
+        {
+          "code": 266,
+          "name": "Mahura"
+        },
+        {
+          "code": 267,
+          "name": "Raikhandi"
+        },
+        {
+          "code": 268,
+          "name": "Bidyadharpur"
+        }
+      ]
+    }
+  ]
+}

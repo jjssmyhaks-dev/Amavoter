@@ -1,0 +1,2414 @@
+[
+  {
+    "block": "Astaranga",
+    "gp_code": 2,
+    "gp_name": "Kendrapati",
+    "lgd_code": "120880",
+    "lgd_name": "KENDRAPATI",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Astaranga",
+    "gp_code": 3,
+    "gp_name": "Korana",
+    "lgd_code": "120881",
+    "lgd_name": "KORANA",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Astaranga",
+    "gp_code": 4,
+    "gp_name": "Chhuriana",
+    "lgd_code": "120879",
+    "lgd_name": "CHHURIANA",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Astaranga",
+    "gp_code": 5,
+    "gp_name": "Patalada",
+    "lgd_code": "120886",
+    "lgd_name": "PATALADA",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Astaranga",
+    "gp_code": 6,
+    "gp_name": "Manduki",
+    "lgd_code": "120882",
+    "lgd_name": "MANDUKI",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Astaranga",
+    "gp_code": 7,
+    "gp_name": "Saripur",
+    "lgd_code": "120887",
+    "lgd_name": "SARIPUR",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Astaranga",
+    "gp_code": 8,
+    "gp_name": "Sisua",
+    "lgd_code": "120888",
+    "lgd_name": "SISUA",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Astaranga",
+    "gp_code": 9,
+    "gp_name": "Alasahi",
+    "lgd_code": "120877",
+    "lgd_name": "ALASAHI",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Astaranga",
+    "gp_code": 10,
+    "gp_name": "Alangapur",
+    "lgd_code": "120876",
+    "lgd_name": "ALANGAPUR",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Astaranga",
+    "gp_code": 11,
+    "gp_name": "Talada",
+    "lgd_code": "120889",
+    "lgd_name": "TALADA",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Astaranga",
+    "gp_code": 13,
+    "gp_name": "Nagar",
+    "lgd_code": "120883",
+    "lgd_name": "NAGAR",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Astaranga",
+    "gp_code": 14,
+    "gp_name": "Nuagarh",
+    "lgd_code": "120885",
+    "lgd_name": "NUAGARH",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Astaranga",
+    "gp_code": 1,
+    "gp_name": "Astaranga",
+    "lgd_code": "120878",
+    "lgd_name": "ASTARANG",
+    "score": 0.9412,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Astaranga",
+    "gp_code": 12,
+    "gp_name": "Naiguana",
+    "lgd_code": "120884",
+    "lgd_name": "NAIGUAN",
+    "score": 0.9333,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Astaranga",
+    "gp_code": 15,
+    "gp_name": "Jhadalinga",
+    "lgd_code": "275095",
+    "lgd_name": "Jhadling",
+    "score": 0.8889,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Kanas",
+    "gp_code": 16,
+    "gp_name": "Badal",
+    "lgd_code": "120970",
+    "lgd_name": "BADAL",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Kanas",
+    "gp_code": 17,
+    "gp_name": "Dochhian",
+    "lgd_code": "275293",
+    "lgd_name": "Dochhian",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Kanas",
+    "gp_code": 18,
+    "gp_name": "Baku",
+    "lgd_code": "120972",
+    "lgd_name": "BAKU",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Kanas",
+    "gp_code": 19,
+    "gp_name": "Deipur",
+    "lgd_code": "120976",
+    "lgd_name": "DEIPUR",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Kanas",
+    "gp_code": 22,
+    "gp_name": "Gopinathpur",
+    "lgd_code": "120982",
+    "lgd_name": "GOPINATHPUR",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Kanas",
+    "gp_code": 23,
+    "gp_name": "Kadua",
+    "lgd_code": "120984",
+    "lgd_name": "KADUA",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Kanas",
+    "gp_code": 24,
+    "gp_name": "Sahupada",
+    "lgd_code": "120988",
+    "lgd_name": "SAHUPADA",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Kanas",
+    "gp_code": 26,
+    "gp_name": "GadaBalabhadrapur",
+    "lgd_code": "120979",
+    "lgd_name": "GADABALABHADRAPUR",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Kanas",
+    "gp_code": 27,
+    "gp_name": "Gada Badaput",
+    "lgd_code": "120978",
+    "lgd_name": "GADABADAPUT",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Kanas",
+    "gp_code": 29,
+    "gp_name": "Anlajodi",
+    "lgd_code": "275292",
+    "lgd_name": "Anlajodi",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Kanas",
+    "gp_code": 30,
+    "gp_name": "Pandiakera",
+    "lgd_code": "120987",
+    "lgd_name": "PANDIAKERA",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Kanas",
+    "gp_code": 31,
+    "gp_name": "Badas",
+    "lgd_code": "120971",
+    "lgd_name": "BADAS",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Kanas",
+    "gp_code": 33,
+    "gp_name": "Alibada",
+    "lgd_code": "120969",
+    "lgd_name": "ALIBADA",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Kanas",
+    "gp_code": 34,
+    "gp_name": "Bijipur",
+    "lgd_code": "120973",
+    "lgd_name": "BIJIPUR",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Kanas",
+    "gp_code": 35,
+    "gp_name": "Andarsingh",
+    "lgd_code": "275295",
+    "lgd_name": "Andarsingh",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Kanas",
+    "gp_code": 37,
+    "gp_name": "Gadasahi",
+    "lgd_code": "120980",
+    "lgd_name": "GADASAHI",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Kanas",
+    "gp_code": 39,
+    "gp_name": "Gadisagoda",
+    "lgd_code": "275296",
+    "lgd_name": "Gadisagoda",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Kanas",
+    "gp_code": 40,
+    "gp_name": "Kanas",
+    "lgd_code": "120985",
+    "lgd_name": "KANAS",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Kanas",
+    "gp_code": 42,
+    "gp_name": "Bindhan",
+    "lgd_code": "275294",
+    "lgd_name": "Bindhan",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Kanas",
+    "gp_code": 43,
+    "gp_name": "Sirei",
+    "lgd_code": "120989",
+    "lgd_name": "SIREI",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Kanas",
+    "gp_code": 21,
+    "gp_name": "Dibysinghpur",
+    "lgd_code": "120977",
+    "lgd_name": "DIBYASINGHPUR",
+    "score": 0.96,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Kanas",
+    "gp_code": 32,
+    "gp_name": "Trilochanpur",
+    "lgd_code": "120990",
+    "lgd_name": "TRILOCHANAPUR",
+    "score": 0.96,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Kanas",
+    "gp_code": 28,
+    "gp_name": "Gada Sanaput",
+    "lgd_code": "120981",
+    "lgd_name": "GADASANPUT",
+    "score": 0.9524,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Kanas",
+    "gp_code": 38,
+    "gp_name": "Jamalagoda",
+    "lgd_code": "120983",
+    "lgd_name": "JAMALGODA",
+    "score": 0.9474,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Kanas",
+    "gp_code": 41,
+    "gp_name": "Khandahata",
+    "lgd_code": "120986",
+    "lgd_name": "KHANDAHOTA",
+    "score": 0.9,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Kanas",
+    "gp_code": 25,
+    "gp_name": "Dokanda",
+    "lgd_code": "120974",
+    "lgd_name": "BOKANDA",
+    "score": 0.8571,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Kanas",
+    "gp_code": 36,
+    "gp_name": "Chupuring",
+    "lgd_code": "120975",
+    "lgd_name": "CHUPURUNGI",
+    "score": 0.8421,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Kanas",
+    "gp_code": 20,
+    "gp_name": "GarhKharad",
+    "lgd_code": "275297",
+    "lgd_name": "Gadakharad",
+    "score": 0.8,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Kakatpur",
+    "gp_code": 44,
+    "gp_name": "Kantapada",
+    "lgd_code": "120960",
+    "lgd_name": "KANTAPADA",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Kakatpur",
+    "gp_code": 46,
+    "gp_name": "Lataharan",
+    "lgd_code": "120964",
+    "lgd_name": "LATAHARAN",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Kakatpur",
+    "gp_code": 48,
+    "gp_name": "Patasundarpur",
+    "lgd_code": "120967",
+    "lgd_name": "PATASUNDARPUR",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Kakatpur",
+    "gp_code": 50,
+    "gp_name": "Jaleswarpada",
+    "lgd_code": "120957",
+    "lgd_name": "JALESWARPADA",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Kakatpur",
+    "gp_code": 52,
+    "gp_name": "Kundhei",
+    "lgd_code": "120962",
+    "lgd_name": "KUNDHEI",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Kakatpur",
+    "gp_code": 53,
+    "gp_name": "Othaka",
+    "lgd_code": "120966",
+    "lgd_name": "OTHAKA",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Kakatpur",
+    "gp_code": 55,
+    "gp_name": "Kaduanuagaon",
+    "lgd_code": "120958",
+    "lgd_name": "KADUANUAGAON",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Kakatpur",
+    "gp_code": 57,
+    "gp_name": "Bangurigaon",
+    "lgd_code": "120956",
+    "lgd_name": "BANGURIGAON",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Kakatpur",
+    "gp_code": 58,
+    "gp_name": "Kurujanga",
+    "lgd_code": "120963",
+    "lgd_name": "KURUJANGA",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Kakatpur",
+    "gp_code": 59,
+    "gp_name": "Nasikeswar",
+    "lgd_code": "120965",
+    "lgd_name": "NASIKESWAR",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Kakatpur",
+    "gp_code": 47,
+    "gp_name": "Bhandaghara",
+    "lgd_code": "275289",
+    "lgd_name": "Bhandaghar",
+    "score": 0.9524,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Kakatpur",
+    "gp_code": 49,
+    "gp_name": "Suhagapur",
+    "lgd_code": "120968",
+    "lgd_name": "SUHAGPUR",
+    "score": 0.9412,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Kakatpur",
+    "gp_code": 51,
+    "gp_name": "Kakatapur",
+    "lgd_code": "120959",
+    "lgd_name": "KAKATPUR",
+    "score": 0.9412,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Kakatpur",
+    "gp_code": 54,
+    "gp_name": "Suhanapur",
+    "lgd_code": "275290",
+    "lgd_name": "Suhanpur",
+    "score": 0.9412,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Kakatpur",
+    "gp_code": 56,
+    "gp_name": "Abadana",
+    "lgd_code": "120955",
+    "lgd_name": "ABADAN",
+    "score": 0.9231,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Kakatpur",
+    "gp_code": 45,
+    "gp_name": "Katakana",
+    "lgd_code": "120961",
+    "lgd_name": "KOTAKANA",
+    "score": 0.875,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Krushnaprasad",
+    "gp_code": 60,
+    "gp_name": "Alanda",
+    "lgd_code": "120991",
+    "lgd_name": "ALANDA",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Krushnaprasad",
+    "gp_code": 64,
+    "gp_name": "Budhibar",
+    "lgd_code": "120997",
+    "lgd_name": "BUDHIBAR",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Krushnaprasad",
+    "gp_code": 65,
+    "gp_name": "Gomundia",
+    "lgd_code": "120999",
+    "lgd_name": "GOMUNDIA",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Krushnaprasad",
+    "gp_code": 66,
+    "gp_name": "Krushnaprasad",
+    "lgd_code": "121000",
+    "lgd_name": "KRUSHNA PRASAD",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Krushnaprasad",
+    "gp_code": 67,
+    "gp_name": "Malud",
+    "lgd_code": "121001",
+    "lgd_name": "MALUD",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Krushnaprasad",
+    "gp_code": 68,
+    "gp_name": "Ramalenka",
+    "lgd_code": "121006",
+    "lgd_name": "RAMALENKA",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Krushnaprasad",
+    "gp_code": 69,
+    "gp_name": "Siala",
+    "lgd_code": "121008",
+    "lgd_name": "SIALA",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Krushnaprasad",
+    "gp_code": 70,
+    "gp_name": "Siandi",
+    "lgd_code": "121009",
+    "lgd_name": "SIANDI",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Krushnaprasad",
+    "gp_code": 71,
+    "gp_name": "Titipa",
+    "lgd_code": "121010",
+    "lgd_name": "TITIPA",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Krushnaprasad",
+    "gp_code": 72,
+    "gp_name": "Arakhakuda",
+    "lgd_code": "120992",
+    "lgd_name": "ARAKHAKUDA",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Krushnaprasad",
+    "gp_code": 73,
+    "gp_name": "Gopinathapur",
+    "lgd_code": "275301",
+    "lgd_name": "Gopinathapur",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Krushnaprasad",
+    "gp_code": 74,
+    "gp_name": "Berhampur",
+    "lgd_code": "120996",
+    "lgd_name": "BERHAMPUR",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Krushnaprasad",
+    "gp_code": 75,
+    "gp_name": "Manika",
+    "lgd_code": "121002",
+    "lgd_name": "MANIKA",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Krushnaprasad",
+    "gp_code": 76,
+    "gp_name": "Nuapada",
+    "lgd_code": "121003",
+    "lgd_name": "NUAPADA",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Krushnaprasad",
+    "gp_code": 78,
+    "gp_name": "Pirijipur",
+    "lgd_code": "121005",
+    "lgd_name": "PIRIJIPUR",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Krushnaprasad",
+    "gp_code": 80,
+    "gp_name": "Gambhari",
+    "lgd_code": "120998",
+    "lgd_name": "GAMBHARI",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Krushnaprasad",
+    "gp_code": 62,
+    "gp_name": "Badajhad",
+    "lgd_code": "120993",
+    "lgd_name": "BADAJHADA",
+    "score": 0.9412,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Krushnaprasad",
+    "gp_code": 79,
+    "gp_name": "Satpada",
+    "lgd_code": "121007",
+    "lgd_name": "SATAPADA",
+    "score": 0.9333,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Krushnaprasad",
+    "gp_code": 63,
+    "gp_name": "Bjrakote",
+    "lgd_code": "120995",
+    "lgd_name": "BAJRAKOT",
+    "score": 0.875,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Krushnaprasad",
+    "gp_code": 77,
+    "gp_name": "Panapada",
+    "lgd_code": "121004",
+    "lgd_name": "PANSPADA",
+    "score": 0.875,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Krushnaprasad",
+    "gp_code": 61,
+    "gp_name": "Bada-anla",
+    "lgd_code": "120994",
+    "lgd_name": "BADANNALA",
+    "score": 0.8235,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Gop",
+    "gp_code": 81,
+    "gp_name": "Ganeswarpur",
+    "lgd_code": "120941",
+    "lgd_name": "GANESWARPUR",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Gop",
+    "gp_code": 85,
+    "gp_name": "Nuakholamara",
+    "lgd_code": "120948",
+    "lgd_name": "NUAKHOLAMARA",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Gop",
+    "gp_code": 86,
+    "gp_name": "Itibhuan",
+    "lgd_code": "120943",
+    "lgd_name": "ITIBHUAN",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Gop",
+    "gp_code": 88,
+    "gp_name": "Kuanpada",
+    "lgd_code": "120945",
+    "lgd_name": "KUANPADA",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Gop",
+    "gp_code": 91,
+    "gp_name": "Baniasahi",
+    "lgd_code": "120931",
+    "lgd_name": "BANIASAHI",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Gop",
+    "gp_code": 92,
+    "gp_name": "Badagaon",
+    "lgd_code": "120928",
+    "lgd_name": "BADAGAON",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Gop",
+    "gp_code": 93,
+    "gp_name": "Banakhandi",
+    "lgd_code": "120930",
+    "lgd_name": "BANAKHANDI",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Gop",
+    "gp_code": 94,
+    "gp_name": "Sutan",
+    "lgd_code": "120953",
+    "lgd_name": "SUTAN",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Gop",
+    "gp_code": 95,
+    "gp_name": "Tarakor",
+    "lgd_code": "120954",
+    "lgd_name": "TARAKOR",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Gop",
+    "gp_code": 96,
+    "gp_name": "Badatara",
+    "lgd_code": "120929",
+    "lgd_name": "BADATARA",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Gop",
+    "gp_code": 98,
+    "gp_name": "Payara",
+    "lgd_code": "120949",
+    "lgd_name": "PAYARA",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Gop",
+    "gp_code": 100,
+    "gp_name": "Birtung",
+    "lgd_code": "120933",
+    "lgd_name": "BIRTUNG",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Gop",
+    "gp_code": 101,
+    "gp_name": "Erabanga",
+    "lgd_code": "120939",
+    "lgd_name": "ERABANGA",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Gop",
+    "gp_code": 102,
+    "gp_name": "Gop",
+    "lgd_code": "120942",
+    "lgd_name": "GOP",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Gop",
+    "gp_code": 105,
+    "gp_name": "Simili",
+    "lgd_code": "120951",
+    "lgd_name": "SIMILI",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Gop",
+    "gp_code": 107,
+    "gp_name": "Sorava",
+    "lgd_code": "120952",
+    "lgd_name": "SORAVA",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Gop",
+    "gp_code": 108,
+    "gp_name": "Jangalbori",
+    "lgd_code": "120944",
+    "lgd_name": "JANGALBORI",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Gop",
+    "gp_code": 110,
+    "gp_name": "Desthali",
+    "lgd_code": "120937",
+    "lgd_name": "DESTHALI",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Gop",
+    "gp_code": 111,
+    "gp_name": "Ishanpur",
+    "lgd_code": "275147",
+    "lgd_name": "Ishanpur",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Gop",
+    "gp_code": 90,
+    "gp_name": "Chhaitatna",
+    "lgd_code": "120936",
+    "lgd_name": "CHHAITANA",
+    "score": 0.9474,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Gop",
+    "gp_code": 103,
+    "gp_name": "Mahalpada",
+    "lgd_code": "120946",
+    "lgd_name": "MAHALAPADA",
+    "score": 0.9474,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Gop",
+    "gp_code": 82,
+    "gp_name": "Andhar-Ichhapur",
+    "lgd_code": "120927",
+    "lgd_name": "ANDHRA ICHHAPUR",
+    "score": 0.9286,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Gop",
+    "gp_code": 99,
+    "gp_name": "Nagpur",
+    "lgd_code": "120947",
+    "lgd_name": "NAGAPUR",
+    "score": 0.9231,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Gop",
+    "gp_code": 109,
+    "gp_name": "Dhumal",
+    "lgd_code": "120938",
+    "lgd_name": "DHUMALA",
+    "score": 0.9231,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Gop",
+    "gp_code": 83,
+    "gp_name": "Rahangagorada",
+    "lgd_code": "120950",
+    "lgd_name": "RAHANGORADA",
+    "score": 0.9167,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Gop",
+    "gp_code": 84,
+    "gp_name": "Davar",
+    "lgd_code": "275144",
+    "lgd_name": "Davara",
+    "score": 0.9091,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Gop",
+    "gp_code": 97,
+    "gp_name": "Achyutpur",
+    "lgd_code": "120926",
+    "lgd_name": "ACHUTAPUR",
+    "score": 0.8889,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Gop",
+    "gp_code": 89,
+    "gp_name": "Gada-Vingura",
+    "lgd_code": "120940",
+    "lgd_name": "GADABHINGURA",
+    "score": 0.8696,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Gop",
+    "gp_code": 104,
+    "gp_name": "Bedapur",
+    "lgd_code": "120934",
+    "lgd_name": "BODAPUR",
+    "score": 0.8571,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Gop",
+    "gp_code": 87,
+    "gp_name": "Bantaligaon",
+    "lgd_code": "120932",
+    "lgd_name": "BANTALIGRAM",
+    "score": 0.8182,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Gop",
+    "gp_code": 106,
+    "gp_name": "Baulang",
+    "lgd_code": "120935",
+    "lgd_name": "BOULANGA",
+    "score": 0.8,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Delanga",
+    "gp_code": 114,
+    "gp_name": "Godiput Matiapada",
+    "lgd_code": "120914",
+    "lgd_name": "GODIPUTMATIAPADA",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Delanga",
+    "gp_code": 115,
+    "gp_name": "Singh Berhampur",
+    "lgd_code": "120923",
+    "lgd_name": "SINGHBERHAMPUR",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Delanga",
+    "gp_code": 116,
+    "gp_name": "Sujanpur",
+    "lgd_code": "120925",
+    "lgd_name": "SUJANPUR",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Delanga",
+    "gp_code": 117,
+    "gp_name": "Rengal",
+    "lgd_code": "120921",
+    "lgd_name": "RENGAL",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Delanga",
+    "gp_code": 118,
+    "gp_name": "Harirajpur",
+    "lgd_code": "120917",
+    "lgd_name": "HARIRAJPUR",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Delanga",
+    "gp_code": 119,
+    "gp_name": "Arisal",
+    "lgd_code": "120909",
+    "lgd_name": "ARISAL",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Delanga",
+    "gp_code": 120,
+    "gp_name": "Khelaur",
+    "lgd_code": "275134",
+    "lgd_name": "Khelaur",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Delanga",
+    "gp_code": 122,
+    "gp_name": "Kalyanpur",
+    "lgd_code": "120919",
+    "lgd_name": "KALYANPUR",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Delanga",
+    "gp_code": 123,
+    "gp_name": "Muninda",
+    "lgd_code": "120920",
+    "lgd_name": "MUNINDA",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Delanga",
+    "gp_code": 124,
+    "gp_name": "Sauria",
+    "lgd_code": "120922",
+    "lgd_name": "SAURIA",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Delanga",
+    "gp_code": 125,
+    "gp_name": "Ghanipur",
+    "lgd_code": "275140",
+    "lgd_name": "Ghanipur",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Delanga",
+    "gp_code": 126,
+    "gp_name": "Abhayamukhi",
+    "lgd_code": "120908",
+    "lgd_name": "ABHAYAMUKHI",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Delanga",
+    "gp_code": 128,
+    "gp_name": "Rench",
+    "lgd_code": "275135",
+    "lgd_name": "Rench",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Delanga",
+    "gp_code": 131,
+    "gp_name": "Gualipada",
+    "lgd_code": "120916",
+    "lgd_name": "GUALIPADA",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Delanga",
+    "gp_code": 132,
+    "gp_name": "Jenapur",
+    "lgd_code": "120918",
+    "lgd_name": "JENAPUR",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Delanga",
+    "gp_code": 112,
+    "gp_name": "Chainpur",
+    "lgd_code": "120912",
+    "lgd_name": "CHAINIPUR",
+    "score": 0.9412,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Delanga",
+    "gp_code": 129,
+    "gp_name": "Dhanakera",
+    "lgd_code": "120913",
+    "lgd_name": "DHANKERA",
+    "score": 0.9412,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Delanga",
+    "gp_code": 121,
+    "gp_name": "Delang Kothabada",
+    "lgd_code": "120911",
+    "lgd_name": "CELANGKOTHABADA",
+    "score": 0.9333,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Delanga",
+    "gp_code": 127,
+    "gp_name": "Berboi",
+    "lgd_code": "120910",
+    "lgd_name": "BERABOI",
+    "score": 0.9231,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Delanga",
+    "gp_code": 130,
+    "gp_name": "Sripurusottampur",
+    "lgd_code": "120924",
+    "lgd_name": "SRIPUROSTTAMPUR",
+    "score": 0.9032,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Delanga",
+    "gp_code": 113,
+    "gp_name": "Gada-Motari",
+    "lgd_code": "120915",
+    "lgd_name": "GRAH MOTARI",
+    "score": 0.8,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Nimapada",
+    "gp_code": 133,
+    "gp_name": "Balanga",
+    "lgd_code": "121016",
+    "lgd_name": "BALANGA",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Nimapada",
+    "gp_code": 134,
+    "gp_name": "Gopinathpur",
+    "lgd_code": "275305",
+    "lgd_name": "Gopinathpur",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Nimapada",
+    "gp_code": 135,
+    "gp_name": "Haripur",
+    "lgd_code": "121026",
+    "lgd_name": "HARIPUR",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Nimapada",
+    "gp_code": 136,
+    "gp_name": "Gadapadanpur",
+    "lgd_code": "275303",
+    "lgd_name": "Gadapadanpur",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Nimapada",
+    "gp_code": 138,
+    "gp_name": "Sainsa Sasan",
+    "lgd_code": "121033",
+    "lgd_name": "SAINSASASAN",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Nimapada",
+    "gp_code": 140,
+    "gp_name": "Uchhupur",
+    "lgd_code": "121038",
+    "lgd_name": "UCHHUPUR",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Nimapada",
+    "gp_code": 141,
+    "gp_name": "Alanda",
+    "lgd_code": "121012",
+    "lgd_name": "ALANDA",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Nimapada",
+    "gp_code": 145,
+    "gp_name": "Dhaleswar",
+    "lgd_code": "121024",
+    "lgd_name": "DHALESWAR",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Nimapada",
+    "gp_code": 146,
+    "gp_name": "Dhanua",
+    "lgd_code": "121025",
+    "lgd_name": "DHANUA",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Nimapada",
+    "gp_code": 147,
+    "gp_name": "Rench Sasan",
+    "lgd_code": "121031",
+    "lgd_name": "RENCHSASAN",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Nimapada",
+    "gp_code": 148,
+    "gp_name": "Salanga",
+    "lgd_code": "121034",
+    "lgd_name": "SALANGA",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Nimapada",
+    "gp_code": 151,
+    "gp_name": "Bhogasalada",
+    "lgd_code": "121020",
+    "lgd_name": "BHOGASALADA",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Nimapada",
+    "gp_code": 153,
+    "gp_name": "Ratilo",
+    "lgd_code": "275308",
+    "lgd_name": "Ratilo",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Nimapada",
+    "gp_code": 156,
+    "gp_name": "Sagada",
+    "lgd_code": "121032",
+    "lgd_name": "SAGADA",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Nimapada",
+    "gp_code": 157,
+    "gp_name": "Badamachhapur",
+    "lgd_code": "275307",
+    "lgd_name": "Badamachhapur",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Nimapada",
+    "gp_code": 158,
+    "gp_name": "Bhodar",
+    "lgd_code": "121019",
+    "lgd_name": "BHODAR",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Nimapada",
+    "gp_code": 159,
+    "gp_name": "Baharana",
+    "lgd_code": "121015",
+    "lgd_name": "BAHARANA",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Nimapada",
+    "gp_code": 160,
+    "gp_name": "Chhanijanga",
+    "lgd_code": "121022",
+    "lgd_name": "CHHANIJANGA",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Nimapada",
+    "gp_code": 162,
+    "gp_name": "Tampalo",
+    "lgd_code": "121035",
+    "lgd_name": "TAMPALO",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Nimapada",
+    "gp_code": 163,
+    "gp_name": "Terundia",
+    "lgd_code": "121036",
+    "lgd_name": "TERUNDIA",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Nimapada",
+    "gp_code": 164,
+    "gp_name": "Tulasipur",
+    "lgd_code": "121037",
+    "lgd_name": "TULASIPUR",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Nimapada",
+    "gp_code": 161,
+    "gp_name": "Kalapanchan",
+    "lgd_code": "121027",
+    "lgd_name": "KALAPANCHANA",
+    "score": 0.9565,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Nimapada",
+    "gp_code": 139,
+    "gp_name": "Nuasantha",
+    "lgd_code": "121030",
+    "lgd_name": "NUASANTRHA",
+    "score": 0.9474,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Nimapada",
+    "gp_code": 149,
+    "gp_name": "Arisandha",
+    "lgd_code": "121011",
+    "lgd_name": "AERISANDHA",
+    "score": 0.9474,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Nimapada",
+    "gp_code": 150,
+    "gp_name": "Bhilligram",
+    "lgd_code": "121018",
+    "lgd_name": "BHILIGRAM",
+    "score": 0.9474,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Nimapada",
+    "gp_code": 143,
+    "gp_name": "Bamanal",
+    "lgd_code": "121017",
+    "lgd_name": "BAMANALA",
+    "score": 0.9333,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Nimapada",
+    "gp_code": 144,
+    "gp_name": "Antuar",
+    "lgd_code": "121013",
+    "lgd_name": "ANTUARA",
+    "score": 0.9231,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Nimapada",
+    "gp_code": 142,
+    "gp_name": "Badasiribila",
+    "lgd_code": "121014",
+    "lgd_name": "BADASIRIVILA",
+    "score": 0.9167,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Nimapada",
+    "gp_code": 152,
+    "gp_name": "Chanarpada",
+    "lgd_code": "121021",
+    "lgd_name": "CHANRAPADA",
+    "score": 0.9,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Nimapada",
+    "gp_code": 155,
+    "gp_name": "Meteipur",
+    "lgd_code": "121029",
+    "lgd_name": "MITEIPUR",
+    "score": 0.875,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Nimapada",
+    "gp_code": 137,
+    "gp_name": "Kothakusanga",
+    "lgd_code": "121028",
+    "lgd_name": "KOTAKOSANG",
+    "score": 0.8182,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Nimapada",
+    "gp_code": 154,
+    "gp_name": "Denua",
+    "lgd_code": "121023",
+    "lgd_name": "DEUNA",
+    "score": 0.8,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Pipili",
+    "gp_code": 165,
+    "gp_name": "Gobindapur",
+    "lgd_code": "121042",
+    "lgd_name": "GOBINDAPUR",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Pipili",
+    "gp_code": 166,
+    "gp_name": "Kanti",
+    "lgd_code": "121046",
+    "lgd_name": "KANTI",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Pipili",
+    "gp_code": 167,
+    "gp_name": "Panidol",
+    "lgd_code": "275310",
+    "lgd_name": "Panidol",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Pipili",
+    "gp_code": 168,
+    "gp_name": "Laxminarayanpur",
+    "lgd_code": "121047",
+    "lgd_name": "LAXMINARAYANPUR",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Pipili",
+    "gp_code": 170,
+    "gp_name": "Pamasara",
+    "lgd_code": "121051",
+    "lgd_name": "PAMASARA",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Pipili",
+    "gp_code": 172,
+    "gp_name": "Bharatipur",
+    "lgd_code": "121039",
+    "lgd_name": "BHARATIPUR",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Pipili",
+    "gp_code": 173,
+    "gp_name": "Pubasasan",
+    "lgd_code": "121053",
+    "lgd_name": "PUBASASAN",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Pipili",
+    "gp_code": 176,
+    "gp_name": "Hatasahi",
+    "lgd_code": "121043",
+    "lgd_name": "HATASAHI",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Pipili",
+    "gp_code": 177,
+    "gp_name": "Jagannathpur",
+    "lgd_code": "121044",
+    "lgd_name": "JAGANNATHPUR",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Pipili",
+    "gp_code": 178,
+    "gp_name": "Mangalpur",
+    "lgd_code": "121048",
+    "lgd_name": "MANGALPUR",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Pipili",
+    "gp_code": 179,
+    "gp_name": "Durgadaspur",
+    "lgd_code": "275309",
+    "lgd_name": "Durgadaspur",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Pipili",
+    "gp_code": 180,
+    "gp_name": "Nuasasan",
+    "lgd_code": "121049",
+    "lgd_name": "NUASASAN",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Pipili",
+    "gp_code": 181,
+    "gp_name": "Sampur",
+    "lgd_code": "275366",
+    "lgd_name": "Sampur",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Pipili",
+    "gp_code": 182,
+    "gp_name": "Jasuapur",
+    "lgd_code": "121045",
+    "lgd_name": "JASUAPUR",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Pipili",
+    "gp_code": 185,
+    "gp_name": "Chandradeipur",
+    "lgd_code": "121040",
+    "lgd_name": "CHANDRADEIPUR",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Pipili",
+    "gp_code": 186,
+    "gp_name": "Sahajpur",
+    "lgd_code": "121055",
+    "lgd_name": "SAHAJPUR",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Pipili",
+    "gp_code": 187,
+    "gp_name": "Saraswatipur",
+    "lgd_code": "121056",
+    "lgd_name": "SARASWATIPUR",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Pipili",
+    "gp_code": 188,
+    "gp_name": "Rathapurusottampur",
+    "lgd_code": "275363",
+    "lgd_name": "Rathapurusottampur",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Pipili",
+    "gp_code": 189,
+    "gp_name": "Teisipur",
+    "lgd_code": "121057",
+    "lgd_name": "TEISIPUR",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Pipili",
+    "gp_code": 183,
+    "gp_name": "Birapurusottampur",
+    "lgd_code": "275356",
+    "lgd_name": "Birapurusotampur",
+    "score": 0.9697,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Pipili",
+    "gp_code": 175,
+    "gp_name": "Kulasekhar patna",
+    "lgd_code": "275370",
+    "lgd_name": "Kulasekharapatana",
+    "score": 0.9375,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Pipili",
+    "gp_code": 169,
+    "gp_name": "Orakal",
+    "lgd_code": "121050",
+    "lgd_name": "ORKAL",
+    "score": 0.9091,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Pipili",
+    "gp_code": 174,
+    "gp_name": "Dandamukundapur",
+    "lgd_code": "121041",
+    "lgd_name": "DHANDAMAKUNDAPUR",
+    "score": 0.9032,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Pipili",
+    "gp_code": 184,
+    "gp_name": "Rupdeipur",
+    "lgd_code": "121054",
+    "lgd_name": "RULPADEIPUR",
+    "score": 0.9,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Pipili",
+    "gp_code": 171,
+    "gp_name": "Poparanga",
+    "lgd_code": "121052",
+    "lgd_name": "POPORANGA",
+    "score": 0.8889,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Puri Sadar",
+    "gp_code": 191,
+    "gp_name": "Bira-Balabhadrapur",
+    "lgd_code": "121064",
+    "lgd_name": "BIRABALABHADRAPUR",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Puri Sadar",
+    "gp_code": 194,
+    "gp_name": "Bhailipur",
+    "lgd_code": "121062",
+    "lgd_name": "BHAILIPUR",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Puri Sadar",
+    "gp_code": 195,
+    "gp_name": "Hantuka",
+    "lgd_code": "121072",
+    "lgd_name": "HANTUKA",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Puri Sadar",
+    "gp_code": 196,
+    "gp_name": "Kanhei-Bidyadharpur",
+    "lgd_code": "121075",
+    "lgd_name": "KANHEIBIDYADHARPUR",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Puri Sadar",
+    "gp_code": 199,
+    "gp_name": "Pratap-Ramachandrapur",
+    "lgd_code": "121079",
+    "lgd_name": "PRATAPRAMACHANDRAPUR",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Puri Sadar",
+    "gp_code": 200,
+    "gp_name": "Talajanga",
+    "lgd_code": "121083",
+    "lgd_name": "TALAJANGA",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Puri Sadar",
+    "gp_code": 203,
+    "gp_name": "Samangara",
+    "lgd_code": "275340",
+    "lgd_name": "Samangara",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Puri Sadar",
+    "gp_code": 204,
+    "gp_name": "Basudevpur",
+    "lgd_code": "121061",
+    "lgd_name": "BASUDEVPUR",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Puri Sadar",
+    "gp_code": 205,
+    "gp_name": "Gopinathpur",
+    "lgd_code": "121070",
+    "lgd_name": "GOPINATHPUR",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Puri Sadar",
+    "gp_code": 209,
+    "gp_name": "Samanga",
+    "lgd_code": "121081",
+    "lgd_name": "SAMANGA",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Puri Sadar",
+    "gp_code": 210,
+    "gp_name": "Sasandamodarpur",
+    "lgd_code": "121082",
+    "lgd_name": "SASAN DAMODARPUR",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Puri Sadar",
+    "gp_code": 211,
+    "gp_name": "Balipada",
+    "lgd_code": "121059",
+    "lgd_name": "BALIPADA",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Puri Sadar",
+    "gp_code": 212,
+    "gp_name": "Baliput",
+    "lgd_code": "121060",
+    "lgd_name": "BALIPUT",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Puri Sadar",
+    "gp_code": 213,
+    "gp_name": "Bira-Pratappur",
+    "lgd_code": "121066",
+    "lgd_name": "BIRAPRATAPPUR",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Puri Sadar",
+    "gp_code": 214,
+    "gp_name": "Ganganarayanpur",
+    "lgd_code": "275344",
+    "lgd_name": "Ganganarayanpur",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Puri Sadar",
+    "gp_code": 215,
+    "gp_name": "Chalisibatia",
+    "lgd_code": "121067",
+    "lgd_name": "CHALISIBATIA",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Puri Sadar",
+    "gp_code": 216,
+    "gp_name": "Chandanpur",
+    "lgd_code": "121068",
+    "lgd_name": "CHANDANPUR",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Puri Sadar",
+    "gp_code": 218,
+    "gp_name": "Jamarsuan",
+    "lgd_code": "121074",
+    "lgd_name": "JAMARSUAN",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Puri Sadar",
+    "gp_code": 219,
+    "gp_name": "Raigorada",
+    "lgd_code": "121080",
+    "lgd_name": "RAIGORADA",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Puri Sadar",
+    "gp_code": 190,
+    "gp_name": "Bijaya-Ramachandrapur",
+    "lgd_code": "121063",
+    "lgd_name": "BIJAYRAMACHANDRAPUR",
+    "score": 0.9744,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Puri Sadar",
+    "gp_code": 197,
+    "gp_name": "Malatipatapur",
+    "lgd_code": "121077",
+    "lgd_name": "MALATIPATPUR",
+    "score": 0.96,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Puri Sadar",
+    "gp_code": 206,
+    "gp_name": "Kashiharipur",
+    "lgd_code": "275414",
+    "lgd_name": "Kasiharipur",
+    "score": 0.9565,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Puri Sadar",
+    "gp_code": 198,
+    "gp_name": "Pratap-Purusottampur",
+    "lgd_code": "121078",
+    "lgd_name": "PRATAPPUROSOTTAMPUR",
+    "score": 0.9474,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Puri Sadar",
+    "gp_code": 201,
+    "gp_name": "Baliguali",
+    "lgd_code": "121058",
+    "lgd_name": "BALIGUALLI",
+    "score": 0.9474,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Puri Sadar",
+    "gp_code": 202,
+    "gp_name": "Beladala",
+    "lgd_code": "275375",
+    "lgd_name": "Beladal",
+    "score": 0.9333,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Puri Sadar",
+    "gp_code": 192,
+    "gp_name": "Bira-Narsingpur",
+    "lgd_code": "121065",
+    "lgd_name": "BIRANASINGHPUR",
+    "score": 0.9286,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Puri Sadar",
+    "gp_code": 207,
+    "gp_name": "Harekrushanpur",
+    "lgd_code": "121073",
+    "lgd_name": "HAREKRUSHNAPUR",
+    "score": 0.9286,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Puri Sadar",
+    "gp_code": 208,
+    "gp_name": "Kerandipur",
+    "lgd_code": "121076",
+    "lgd_name": "KORANDIPUR",
+    "score": 0.9,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Puri Sadar",
+    "gp_code": 193,
+    "gp_name": "Gaudakera",
+    "lgd_code": "121071",
+    "lgd_name": "GOUDAKERA",
+    "score": 0.8889,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Puri Sadar",
+    "gp_code": 217,
+    "gp_name": "Gada-Mrugasira",
+    "lgd_code": "121069",
+    "lgd_name": "GARHMURGASIRA",
+    "score": 0.7692,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Brahmagiri",
+    "gp_code": 220,
+    "gp_name": "Badabenakudi",
+    "lgd_code": "120891",
+    "lgd_name": "BADABENAKUDI",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Brahmagiri",
+    "gp_code": 221,
+    "gp_name": "Bentapur",
+    "lgd_code": "120892",
+    "lgd_name": "BENTAPUR",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Brahmagiri",
+    "gp_code": 224,
+    "gp_name": "Brahmagiri",
+    "lgd_code": "120893",
+    "lgd_name": "BRAHMAGIRI",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Brahmagiri",
+    "gp_code": 225,
+    "gp_name": "Kahalapada",
+    "lgd_code": "120899",
+    "lgd_name": "KAHALAPADA",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Brahmagiri",
+    "gp_code": 226,
+    "gp_name": "Dharanikudi",
+    "lgd_code": "120895",
+    "lgd_name": "DHARANIKUDI",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Brahmagiri",
+    "gp_code": 227,
+    "gp_name": "Brahmunia",
+    "lgd_code": "120894",
+    "lgd_name": "BRAHMUNIA",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Brahmagiri",
+    "gp_code": 229,
+    "gp_name": "Bhubanpur",
+    "lgd_code": "275131",
+    "lgd_name": "Bhubanpur",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Brahmagiri",
+    "gp_code": 230,
+    "gp_name": "Ambapada",
+    "lgd_code": "120890",
+    "lgd_name": "AMBAPADA",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Brahmagiri",
+    "gp_code": 231,
+    "gp_name": "Gorual",
+    "lgd_code": "120897",
+    "lgd_name": "GORUAL",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Brahmagiri",
+    "gp_code": 232,
+    "gp_name": "Kapileswarpur",
+    "lgd_code": "120901",
+    "lgd_name": "KAPILESWARPUR",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Brahmagiri",
+    "gp_code": 233,
+    "gp_name": "Rahadamalla",
+    "lgd_code": "120904",
+    "lgd_name": "RAHADAMALLA",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Brahmagiri",
+    "gp_code": 234,
+    "gp_name": "Balikera-Pachhipala",
+    "lgd_code": "275125",
+    "lgd_name": "Balikerapachhipala",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Brahmagiri",
+    "gp_code": 235,
+    "gp_name": "Ghatakudi",
+    "lgd_code": "275128",
+    "lgd_name": "Ghatakudi",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Brahmagiri",
+    "gp_code": 236,
+    "gp_name": "Rebananuagaon",
+    "lgd_code": "120906",
+    "lgd_name": "REBANA NUAGAON",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Brahmagiri",
+    "gp_code": 237,
+    "gp_name": "Palanka",
+    "lgd_code": "275118",
+    "lgd_name": "Palanka",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Brahmagiri",
+    "gp_code": 238,
+    "gp_name": "Kadajit",
+    "lgd_code": "275119",
+    "lgd_name": "Kadajit",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Brahmagiri",
+    "gp_code": 242,
+    "gp_name": "Manapada",
+    "lgd_code": "120903",
+    "lgd_name": "MANAPADA",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Brahmagiri",
+    "gp_code": 244,
+    "gp_name": "Talamala",
+    "lgd_code": "120907",
+    "lgd_name": "TALAMALA",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Brahmagiri",
+    "gp_code": 222,
+    "gp_name": "Chapmanik",
+    "lgd_code": "275121",
+    "lgd_name": "Chapamanik",
+    "score": 0.9474,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Brahmagiri",
+    "gp_code": 223,
+    "gp_name": "Niajpur",
+    "lgd_code": "275123",
+    "lgd_name": "Niajapur",
+    "score": 0.9333,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Brahmagiri",
+    "gp_code": 239,
+    "gp_name": "Dimirisena",
+    "lgd_code": "120896",
+    "lgd_name": "DIMIRISONA",
+    "score": 0.9,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Brahmagiri",
+    "gp_code": 240,
+    "gp_name": "Kandagoda",
+    "lgd_code": "120900",
+    "lgd_name": "KANDOGODA",
+    "score": 0.8889,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Brahmagiri",
+    "gp_code": 241,
+    "gp_name": "Kusubenti",
+    "lgd_code": "120902",
+    "lgd_name": "KUSUBENDI",
+    "score": 0.8889,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Brahmagiri",
+    "gp_code": 243,
+    "gp_name": "Raibidhar",
+    "lgd_code": "120905",
+    "lgd_name": "RAIDIDHARA",
+    "score": 0.8421,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Brahmagiri",
+    "gp_code": 228,
+    "gp_name": "Gadarodanga",
+    "lgd_code": "120898",
+    "lgd_name": "GRAHRODANGA",
+    "score": 0.8182,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Satyabadi",
+    "gp_code": 245,
+    "gp_name": "Algum",
+    "lgd_code": "121084",
+    "lgd_name": "ALGUM",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Satyabadi",
+    "gp_code": 248,
+    "gp_name": "Madhubana",
+    "lgd_code": "121095",
+    "lgd_name": "MADHUBANA",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Satyabadi",
+    "gp_code": 249,
+    "gp_name": "Narendrapur",
+    "lgd_code": "121098",
+    "lgd_name": "NARENDRAPUR",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Satyabadi",
+    "gp_code": 252,
+    "gp_name": "Sukal",
+    "lgd_code": "121105",
+    "lgd_name": "SUKAL",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Satyabadi",
+    "gp_code": 253,
+    "gp_name": "Alisha",
+    "lgd_code": "275350",
+    "lgd_name": "Alisha",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Satyabadi",
+    "gp_code": 254,
+    "gp_name": "Biswanathpur",
+    "lgd_code": "121089",
+    "lgd_name": "BISWANATHPUR",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Satyabadi",
+    "gp_code": 255,
+    "gp_name": "Dugal",
+    "lgd_code": "121091",
+    "lgd_name": "DUGAL",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Satyabadi",
+    "gp_code": 256,
+    "gp_name": "Jayapur",
+    "lgd_code": "121092",
+    "lgd_name": "JAYAPUR",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Satyabadi",
+    "gp_code": 259,
+    "gp_name": "Penthapada",
+    "lgd_code": "121101",
+    "lgd_name": "PENTHAPADA",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Satyabadi",
+    "gp_code": 260,
+    "gp_name": "Sriramachandrapur",
+    "lgd_code": "121104",
+    "lgd_name": "SRI RAMACHANDRAPUR",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Satyabadi",
+    "gp_code": 261,
+    "gp_name": "Balapur",
+    "lgd_code": "121085",
+    "lgd_name": "BALAPUR",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Satyabadi",
+    "gp_code": 264,
+    "gp_name": "Parajapada",
+    "lgd_code": "121100",
+    "lgd_name": "PARAJAPADA",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Satyabadi",
+    "gp_code": 266,
+    "gp_name": "Mahura",
+    "lgd_code": "121096",
+    "lgd_name": "MAHURA",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Satyabadi",
+    "gp_code": 267,
+    "gp_name": "Raikhandi",
+    "lgd_code": "121102",
+    "lgd_name": "RAIKHANDI",
+    "score": 1.0,
+    "method": "normalized_exact"
+  },
+  {
+    "block": "Satyabadi",
+    "gp_code": 246,
+    "gp_name": "Biraramachandrapur",
+    "lgd_code": "121088",
+    "lgd_name": "BIRARAMACHANDRPUR",
+    "score": 0.9714,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Satyabadi",
+    "gp_code": 268,
+    "gp_name": "Bidyadharpur",
+    "lgd_code": "121087",
+    "lgd_name": "BIDYADHARAPUR",
+    "score": 0.96,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Satyabadi",
+    "gp_code": 265,
+    "gp_name": "Ketakipatana",
+    "lgd_code": "121093",
+    "lgd_name": "KETAKIPATNA",
+    "score": 0.9565,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Satyabadi",
+    "gp_code": 262,
+    "gp_name": "Sarangajodi",
+    "lgd_code": "275351",
+    "lgd_name": "Sarangjodi",
+    "score": 0.9524,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Satyabadi",
+    "gp_code": 258,
+    "gp_name": "Mula Alasa",
+    "lgd_code": "121097",
+    "lgd_name": "MULALASA",
+    "score": 0.9412,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Satyabadi",
+    "gp_code": 251,
+    "gp_name": "Nuasomeswarpur",
+    "lgd_code": "121099",
+    "lgd_name": "NUASAMESWARPUR",
+    "score": 0.9286,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Satyabadi",
+    "gp_code": 250,
+    "gp_name": "Sandrasasan",
+    "lgd_code": "121103",
+    "lgd_name": "SANDHARASASAN",
+    "score": 0.9167,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Satyabadi",
+    "gp_code": 247,
+    "gp_name": "Dasbidyadharpur",
+    "lgd_code": "121090",
+    "lgd_name": "DESABIDYADHARAPUR",
+    "score": 0.875,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Satyabadi",
+    "gp_code": 263,
+    "gp_name": "Balarampurgarh",
+    "lgd_code": "121086",
+    "lgd_name": "BALARAMPUR",
+    "score": 0.8333,
+    "method": "fuzzy_review"
+  },
+  {
+    "block": "Satyabadi",
+    "gp_code": 257,
+    "gp_name": "Kadua",
+    "lgd_code": "121094",
+    "lgd_name": "KODUA",
+    "score": 0.8,
+    "method": "fuzzy_review"
+  }
+]
