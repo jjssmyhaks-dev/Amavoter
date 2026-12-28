@@ -183,6 +183,30 @@ test('Release 1 MVP API workflow', async (t) => {
     assert.equal(forbiddenLeaders.status, 403);
   });
 
+  await t.test('Brahmagiri electoral roll is seeded in Odia with source details', async () => {
+    const imported = db.prepare(`
+      SELECT r.name, r.reference, r.village_id, er.serial_number, er.relation_label,
+        er.relation_name, er.house_number, er.age, er.gender, er.roll_year, er.part_number
+      FROM administrative_records r
+      JOIN electoral_roll_details er ON er.record_id = r.id
+      WHERE r.village_id = 'puri-village-409994'
+      ORDER BY er.serial_number
+    `).all();
+    assert.equal(imported.length, 821);
+    assert.equal(imported[0].reference, 'XOL0740191');
+    assert.equal(imported[0].serial_number, 1);
+    assert.match(imported[0].name, /[\u0B00-\u0B7F]/);
+    assert.equal(imported[0].roll_year, 2027);
+    assert.equal(imported.at(-1).serial_number, 821);
+    assert.equal(imported.at(-1).part_number, 174);
+
+    const record = await request(base, '/records?search=XOL0740191&villageId=puri-village-409994', { cookie: adminCookie });
+    assert.equal(record.status, 200);
+    assert.equal(record.body.data.pagination.total, 1);
+    assert.equal(record.body.data.items[0].electoralRoll.epicNumber, 'XOL0740191');
+    assert.equal(record.body.data.items[0].electoralRoll.serialNumber, 1);
+  });
+
   await t.test('password reset invalidates old credentials', async () => {
     const forgot = await request(base, '/auth/forgot-password', { method: 'POST', body: { identifier: 'reports@amavoter.local' } });
     assert.equal(forgot.status, 200);

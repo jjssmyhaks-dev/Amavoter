@@ -14,6 +14,7 @@ const {
   notify,
 } = require('../helpers');
 const { id, now } = require('../db');
+const { BRAHMAGIRI_VILLAGE_ID, extractElectoralRoll } = require('../electoral-roll-import');
 
 const router = express.Router();
 router.use(requireAuth);
@@ -29,13 +30,17 @@ const recordFrom = `
   JOIN blocks b ON b.id = p.block_id
   JOIN districts d ON d.id = b.district_id
   JOIN states s ON s.id = d.state_id
+  LEFT JOIN electoral_roll_details er ON er.record_id = r.id
 `;
 const recordSelect = `
   r.*, v.name AS village_name, v.code AS village_code,
   p.id AS panchayat_id, p.name AS panchayat_name,
   b.id AS block_id, b.name AS block_name,
   d.id AS district_id, d.name AS district_name,
-  s.id AS state_id, s.name AS state_name
+  s.id AS state_id, s.name AS state_name,
+  er.epic_number, er.serial_number, er.relation_label, er.relation_name,
+  er.house_number, er.age AS electoral_age, er.gender AS electoral_gender,
+  er.roll_year, er.assembly_constituency, er.part_number
 `;
 
 function serializeRecord(row) {
@@ -60,6 +65,18 @@ function serializeRecord(row) {
     createdBy: row.created_by,
     createdAt: row.created_at,
     updatedAt: row.updated_at,
+    electoralRoll: row.epic_number ? {
+      epicNumber: row.epic_number,
+      serialNumber: row.serial_number,
+      relationLabel: row.relation_label,
+      relationName: row.relation_name,
+      houseNumber: row.house_number,
+      age: row.electoral_age,
+      gender: row.electoral_gender,
+      rollYear: row.roll_year,
+      assemblyConstituency: row.assembly_constituency,
+      partNumber: row.part_number,
+    } : null,
   };
 }
 
@@ -162,6 +179,43 @@ router.post('/', requireRoles(...recordWriters), asyncHandler(async (req, res) =
   }
   const created = findRecord(req.db, req.user, recordId);
   res.status(201).json({ success: true, data: serializeRecord(created), warning: duplicate ? `Possible duplicate of ${duplicate.reference}; marked for review.` : undefined });
+}));
+
+router.post('/import-electoral-roll', requireRoles('super_admin'), asyncHandler(async (req, res) => {
+  const encodedPdf = requiredString(req.body?.pdfBase64, 'pdfBase64', 14_000_000);
+  const filename = optionalString(req.body?.filename, 'filename', 200) || 'electoral-roll.pdf';
+  if (!filename.toLowerCase().endsWith('.pdf')) {
+    throw new HttpError(400, 'VALIDATION_ERROR', 'Upload a PDF electoral roll.');
+  }
+  const pdf = Buffer.from(encodedPdf.replace(/^data:application\/pdf;base64,/, ''), 'base64');
+  if (!pdf.subarray(0, 4).equals(Buffer.from('%PDF'))) {
+    throw new HttpError(400, 'VALIDATION_ERROR', 'The uploaded file is not a valid PDF.');
+  }
+  const { entries, partNumber } = await extractElectoralRoll(pdf);
+  const village = req.db.prepare('SELECT id FROM villages WHERE id = ?').get(BRAHMAGIRI_VILLAGE_ID);
+  if (!village) throw new HttpError(400, 'VALIDATION_ERROR', 'Brahmagiri village is not available.');
+  const timestamp = now();
+  const source = `Imported from ${filename} · 2027 Draft Electoral Roll, AC 108, Part ${partNumber}`;
+  const existing = req.db.prepare('SELECT id FROM administrative_records WHERE reference = ? AND village_id = ?');
+  const insertRecord = req.db.prepare(`INSERT INTO administrative_records (id, reference, name, village_id, status, source, duplicate_flag, created_by, created_at, updated_at) VALUES (?, ?, ?, ?, 'ACTIVE', ?, 0, ?, ?, ?)`);
+  const updateRecord = req.db.prepare('UPDATE administrative_records SET name = ?, source = ?, updated_at = ? WHERE id = ?');
+  const saveDetails = req.db.prepare(`INSERT INTO electoral_roll_details (record_id, epic_number, serial_number, relation_label, relation_name, house_number, age, gender, roll_year, assembly_constituency, part_number) VALUES (?, ?, ?, ?, ?, ?, ?, ?, 2027, ?, ?) ON CONFLICT(record_id) DO UPDATE SET epic_number = excluded.epic_number, serial_number = excluded.serial_number, relation_label = excluded.relation_label, relation_name = excluded.relation_name, house_number = excluded.house_number, age = excluded.age, gender = excluded.gender, roll_year = excluded.roll_year, assembly_constituency = excluded.assembly_constituency, part_number = excluded.part_number`);
+  let created = 0; let updated = 0;
+  req.db.exec('BEGIN');
+  try {
+    entries.forEach((entry) => {
+      let record = existing.get(entry.epicNumber, village.id);
+      if (record) { updateRecord.run(entry.name, source, timestamp, record.id); updated += 1; } else {
+        const recordId = id('record');
+        insertRecord.run(recordId, entry.epicNumber, entry.name, village.id, source, req.user.id, timestamp, timestamp);
+        record = { id: recordId }; created += 1;
+      }
+      saveDetails.run(record.id, entry.epicNumber, entry.serialNumber, entry.relationLabel, entry.relationName, entry.houseNumber, entry.age, entry.gender, '108 - ବ୍ରହ୍ମଗିରି', partNumber);
+    });
+    req.db.exec('COMMIT');
+  } catch (error) { req.db.exec('ROLLBACK'); throw error; }
+  audit(req.db, { user: req.user, action: 'electoral_roll.imported', entityType: 'village', entityId: village.id, details: { filename, entries: entries.length, created, updated, partNumber }, req });
+  res.status(201).json({ success: true, data: { villageId: village.id, entries: entries.length, created, updated, partNumber, source } });
 }));
 
 router.get('/:id', asyncHandler(async (req, res) => {

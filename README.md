@@ -49,6 +49,12 @@ The legacy `reports@amavoter.local` / `Reports@123` account remains available fo
 
 The app includes **268 Gram Panchayats and 1,717 mapped villages across 11 blocks in Puri district, Odisha**. The **Puri Panchayats** navigation view and `GET /api/v1/puri-panchayats` expose the block → GP → village hierarchy, village counts, source notes, and unresolved records. The existing `total: 268` field continues to count GPs.
 
+### Brahmagiri electoral roll import
+
+The local seed database includes 821 entries from the supplied **2027 draft electoral roll** for Brahmagiri (Assembly Constituency 108, Part 174). Names and supporting voter fields are retained in Odia. Each entry is available through the records API under the Brahmagiri village, with `electoralRoll` metadata for the EPIC number, serial number, relation, house number, age, gender, roll year, constituency, and part number. The source data is `server/data/brahmagiri-electoral-roll-2027.json`.
+
+Super Administrators can use **Records → Import electoral-roll PDF** to import any text-based Brahmagiri Assembly Constituency 108 part directly into Brahmagiri village, Brahmagiri Panchayat. The importer detects the part number, checks the constituency, retains the extracted Odia fields, and updates entries by EPIC number. No OCR or vision model is needed for official PDFs with an embedded text layer. A scanned/image-only PDF is detected and is rejected with a clear message because reliable Odia OCR must be completed before importing it.
+
 - Complete coded GP list: [PURI_PANCHAYATS.md](PURI_PANCHAYATS.md).
 - Complete block-wise village list: [PURI_VILLAGES.md](PURI_VILLAGES.md).
 - Structured data: `server/data/puri-panchayats.json`, `server/data/puri-villages.json`, and the reviewed `server/data/puri-gp-crosswalk.json`.

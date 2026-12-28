@@ -5,6 +5,7 @@ const { DatabaseSync } = require('node:sqlite');
 const bcrypt = require('bcryptjs');
 const puriPanchayats = require('./data/puri-panchayats.json');
 const puriVillages = require('./data/puri-villages.json');
+const brahmagiriElectoralRoll = require('./data/brahmagiri-electoral-roll-2027.json');
 
 const DEFAULT_DATABASE_PATH = path.join(__dirname, '..', 'data', 'ama-voter.db');
 
@@ -180,6 +181,20 @@ function migrate(db) {
       updated_at TEXT NOT NULL
     );
 
+    CREATE TABLE IF NOT EXISTS electoral_roll_details (
+      record_id TEXT PRIMARY KEY REFERENCES administrative_records(id) ON DELETE CASCADE,
+      epic_number TEXT NOT NULL COLLATE NOCASE UNIQUE,
+      serial_number INTEGER NOT NULL,
+      relation_label TEXT NOT NULL,
+      relation_name TEXT NOT NULL,
+      house_number TEXT NOT NULL,
+      age INTEGER NOT NULL CHECK (age >= 0),
+      gender TEXT NOT NULL,
+      roll_year INTEGER NOT NULL,
+      assembly_constituency TEXT NOT NULL,
+      part_number INTEGER NOT NULL
+    );
+
     CREATE TABLE IF NOT EXISTS consent_records (
       id TEXT PRIMARY KEY,
       contact_id TEXT NOT NULL REFERENCES contact_details(id) ON DELETE CASCADE,
@@ -258,6 +273,7 @@ function migrate(db) {
     CREATE INDEX IF NOT EXISTS idx_records_village ON administrative_records(village_id);
     CREATE INDEX IF NOT EXISTS idx_records_status ON administrative_records(status);
     CREATE INDEX IF NOT EXISTS idx_records_created ON administrative_records(created_at);
+    CREATE INDEX IF NOT EXISTS idx_electoral_roll_part ON electoral_roll_details(roll_year, part_number, serial_number);
     CREATE INDEX IF NOT EXISTS idx_audit_created ON audit_logs(created_at);
     CREATE INDEX IF NOT EXISTS idx_sessions_expiry ON sessions(expires_at);
   `);
@@ -374,6 +390,53 @@ function seedVotingBooths(db) {
   });
 }
 
+function seedBrahmagiriElectoralRoll(db) {
+  const admin = db.prepare('SELECT id FROM users WHERE email = ?').get('admin@amavoter.local');
+  const village = db.prepare('SELECT id FROM villages WHERE id = ?').get(brahmagiriElectoralRoll.villageId);
+  if (!admin || !village) throw new Error('Brahmagiri electoral-roll seed requires the admin user and Brahmagiri village');
+
+  const timestamp = now();
+  const insertRecord = db.prepare(`
+    INSERT OR IGNORE INTO administrative_records
+      (id, reference, name, village_id, status, source, duplicate_flag, created_by, created_at, updated_at)
+    VALUES (?, ?, ?, ?, 'ACTIVE', ?, 0, ?, ?, ?)
+  `);
+  const findRecord = db.prepare('SELECT id FROM administrative_records WHERE reference = ? AND village_id = ?');
+  const insertDetails = db.prepare(`
+    INSERT OR IGNORE INTO electoral_roll_details
+      (record_id, epic_number, serial_number, relation_label, relation_name, house_number, age, gender, roll_year, assembly_constituency, part_number)
+    VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+  `);
+
+  brahmagiriElectoralRoll.entries.forEach((entry) => {
+    insertRecord.run(
+      `brahmagiri-roll-${brahmagiriElectoralRoll.rollYear}-${String(entry.serialNumber).padStart(3, '0')}`,
+      entry.epicNumber,
+      entry.name,
+      village.id,
+      brahmagiriElectoralRoll.source,
+      admin.id,
+      timestamp,
+      timestamp,
+    );
+    const record = findRecord.get(entry.epicNumber, village.id);
+    if (!record) throw new Error(`Could not find seeded Brahmagiri record ${entry.epicNumber}`);
+    insertDetails.run(
+      record.id,
+      entry.epicNumber,
+      entry.serialNumber,
+      entry.relationLabel,
+      entry.relationName,
+      entry.houseNumber,
+      entry.age,
+      entry.gender,
+      brahmagiriElectoralRoll.rollYear,
+      brahmagiriElectoralRoll.assemblyConstituency,
+      brahmagiriElectoralRoll.partNumber,
+    );
+  });
+}
+
 function seedDatabase(db) {
   const timestamp = now();
   const userCount = db.prepare('SELECT COUNT(*) AS count FROM users').get().count;
@@ -451,6 +514,8 @@ function seedDatabase(db) {
       addRecord.run(...record, admin.id, created, created);
     });
   }
+
+  seedBrahmagiriElectoralRoll(db);
 }
 
 if (require.main === module) {

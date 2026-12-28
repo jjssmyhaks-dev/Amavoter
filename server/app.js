@@ -35,7 +35,7 @@ function createApp({ db = null } = {}) {
       },
     } : false,
   }));
-  app.use(express.json({ limit: '100kb' }));
+  app.use(express.json({ limit: '15mb' }));
   app.use(cookieParser());
   app.use((req, res, next) => {
     req.db = database;
