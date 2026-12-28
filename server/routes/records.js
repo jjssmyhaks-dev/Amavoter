@@ -1,0 +1,242 @@
+const express = require('express');
+const crypto = require('node:crypto');
+const { requireAuth, requireRoles } = require('../auth');
+const {
+  HttpError,
+  asyncHandler,
+  requiredString,
+  optionalString,
+  pagination,
+  listData,
+  scopeCondition,
+  assertVillageAccess,
+  audit,
+  notify,
+} = require('../helpers');
+const { id, now } = require('../db');
+
+const router = express.Router();
+router.use(requireAuth);
+
+const recordWriters = ['super_admin', 'block_admin', 'panchayat_admin', 'village_coordinator', 'data_operator'];
+const recordEditors = ['super_admin', 'block_admin', 'panchayat_admin', 'village_coordinator'];
+const statuses = ['ACTIVE', 'REVIEW', 'DEACTIVATED'];
+
+const recordFrom = `
+  FROM administrative_records r
+  JOIN villages v ON v.id = r.village_id
+  JOIN panchayats p ON p.id = v.panchayat_id
+  JOIN blocks b ON b.id = p.block_id
+  JOIN districts d ON d.id = b.district_id
+  JOIN states s ON s.id = d.state_id
+`;
+const recordSelect = `
+  r.*, v.name AS village_name, v.code AS village_code,
+  p.id AS panchayat_id, p.name AS panchayat_name,
+  b.id AS block_id, b.name AS block_name,
+  d.id AS district_id, d.name AS district_name,
+  s.id AS state_id, s.name AS state_name
+`;
+
+function serializeRecord(row) {
+  return {
+    id: row.id,
+    reference: row.reference,
+    name: row.name,
+    villageId: row.village_id,
+    villageName: row.village_name,
+    villageCode: row.village_code,
+    panchayatId: row.panchayat_id,
+    panchayatName: row.panchayat_name,
+    blockId: row.block_id,
+    blockName: row.block_name,
+    districtId: row.district_id,
+    districtName: row.district_name,
+    stateId: row.state_id,
+    stateName: row.state_name,
+    status: row.status,
+    source: row.source,
+    duplicateFlag: Boolean(row.duplicate_flag),
+    createdBy: row.created_by,
+    createdAt: row.created_at,
+    updatedAt: row.updated_at,
+  };
+}
+
+function findRecord(db, user, recordId) {
+  const row = db.prepare(`SELECT ${recordSelect} ${recordFrom} WHERE r.id = ?`).get(recordId);
+  if (!row) throw new HttpError(404, 'NOT_FOUND', 'Administrative record not found');
+  const scope = scopeCondition(user);
+  const allowed = db.prepare(`SELECT r.id ${recordFrom} WHERE r.id = ? AND ${scope.sql}`)
+    .get(recordId, ...scope.params);
+  if (!allowed) throw new HttpError(403, 'FORBIDDEN', 'You do not have access to this record');
+  return row;
+}
+
+function generateReference(db) {
+  const year = new Date().getFullYear();
+  for (let attempt = 0; attempt < 10; attempt += 1) {
+    const reference = `AR-${year}-${crypto.randomInt(1000, 10000)}`;
+    if (!db.prepare('SELECT id FROM administrative_records WHERE reference = ?').get(reference)) return reference;
+  }
+  return `AR-${year}-${Date.now()}`;
+}
+
+function validateStatus(value, fallback = 'ACTIVE') {
+  const status = value || fallback;
+  if (!statuses.includes(status)) {
+    throw new HttpError(400, 'VALIDATION_ERROR', 'Invalid request information', [{ field: 'status', message: `Status must be ${statuses.join(', ')}` }]);
+  }
+  return status;
+}
+
+router.get('/', asyncHandler(async (req, res) => {
+  const { page, limit, offset } = pagination(req.query);
+  const scope = scopeCondition(req.user);
+  const conditions = [scope.sql];
+  const params = [...scope.params];
+  if (req.query.search) {
+    conditions.push('(LOWER(r.reference) LIKE ? OR LOWER(r.name) LIKE ?)');
+    const search = `%${String(req.query.search).trim().toLowerCase()}%`;
+    params.push(search, search);
+  }
+  const filters = {
+    stateId: 's.id',
+    districtId: 'd.id',
+    blockId: 'b.id',
+    panchayatId: 'p.id',
+    villageId: 'v.id',
+    status: 'r.status',
+  };
+  for (const [key, column] of Object.entries(filters)) {
+    if (req.query[key]) {
+      conditions.push(`${column} = ?`);
+      params.push(key === 'status' ? String(req.query[key]).toUpperCase() : String(req.query[key]));
+    }
+  }
+  if (req.query.dateFrom) {
+    conditions.push('r.created_at >= ?');
+    params.push(String(req.query.dateFrom).length === 10 ? `${req.query.dateFrom}T00:00:00.000Z` : String(req.query.dateFrom));
+  }
+  if (req.query.dateTo) {
+    conditions.push('r.created_at <= ?');
+    params.push(String(req.query.dateTo).length === 10 ? `${req.query.dateTo}T23:59:59.999Z` : String(req.query.dateTo));
+  }
+  const where = `WHERE ${conditions.join(' AND ')}`;
+  const total = req.db.prepare(`SELECT COUNT(*) AS count ${recordFrom} ${where}`).get(...params).count;
+  const rows = req.db.prepare(`SELECT ${recordSelect} ${recordFrom} ${where} ORDER BY r.created_at DESC LIMIT ? OFFSET ?`)
+    .all(...params, limit, offset);
+  res.json({ success: true, data: listData(rows.map(serializeRecord), total, page, limit) });
+}));
+
+router.post('/', requireRoles(...recordWriters), asyncHandler(async (req, res) => {
+  const body = req.body || {};
+  const name = requiredString(body.name, 'name', 200);
+  const villageId = requiredString(body.villageId, 'villageId');
+  assertVillageAccess(req.db, req.user, villageId);
+  const reference = body.reference ? requiredString(body.reference, 'reference', 50).toUpperCase() : generateReference(req.db);
+  if (!/^[A-Z0-9-]{3,50}$/.test(reference)) {
+    throw new HttpError(400, 'VALIDATION_ERROR', 'Invalid request information', [{ field: 'reference', message: 'Use 3–50 letters, numbers or hyphens' }]);
+  }
+  if (req.db.prepare('SELECT id FROM administrative_records WHERE reference = ?').get(reference)) {
+    throw new HttpError(409, 'DUPLICATE_REFERENCE', 'A record with this reference already exists');
+  }
+  const status = validateStatus(body.status);
+  const source = optionalString(body.source, 'source', 200) || 'Manual entry';
+  const duplicate = req.db.prepare('SELECT id, reference FROM administrative_records WHERE LOWER(name) = LOWER(?) AND village_id = ?')
+    .get(name, villageId);
+  const timestamp = now();
+  const recordId = id('record');
+  req.db.prepare(`
+    INSERT INTO administrative_records
+      (id, reference, name, village_id, status, source, duplicate_flag, created_by, created_at, updated_at)
+    VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+  `).run(recordId, reference, name, villageId, duplicate ? 'REVIEW' : status, source, duplicate ? 1 : 0, req.user.id, timestamp, timestamp);
+  if (duplicate) {
+    req.db.prepare('UPDATE administrative_records SET duplicate_flag = 1, updated_at = ? WHERE id = ?').run(timestamp, duplicate.id);
+  }
+  audit(req.db, { user: req.user, action: 'record.created', entityType: 'administrative_record', entityId: recordId, details: { reference, villageId, duplicateFlag: Boolean(duplicate) }, req });
+  if (duplicate) {
+    const admins = req.db.prepare("SELECT id FROM users WHERE role = 'super_admin' AND status = 'ACTIVE'").all();
+    admins.forEach((admin) => notify(req.db, { userId: admin.id, title: 'Possible duplicate record', message: `${reference} was flagged for administrative review.` }));
+  }
+  const created = findRecord(req.db, req.user, recordId);
+  res.status(201).json({ success: true, data: serializeRecord(created), warning: duplicate ? `Possible duplicate of ${duplicate.reference}; marked for review.` : undefined });
+}));
+
+router.get('/:id', asyncHandler(async (req, res) => {
+  res.json({ success: true, data: serializeRecord(findRecord(req.db, req.user, req.params.id)) });
+}));
+
+router.patch('/:id', requireRoles(...recordEditors), asyncHandler(async (req, res) => {
+  const existing = findRecord(req.db, req.user, req.params.id);
+  const body = req.body || {};
+  const name = body.name === undefined ? existing.name : requiredString(body.name, 'name', 200);
+  const villageId = body.villageId === undefined ? existing.village_id : requiredString(body.villageId, 'villageId');
+  if (villageId !== existing.village_id) assertVillageAccess(req.db, req.user, villageId);
+  const status = body.status === undefined ? existing.status : validateStatus(body.status);
+  const source = body.source === undefined ? existing.source : (optionalString(body.source, 'source', 200) || 'Manual entry');
+  const duplicate = req.db.prepare('SELECT id, reference FROM administrative_records WHERE LOWER(name) = LOWER(?) AND village_id = ? AND id <> ?')
+    .get(name, villageId, existing.id);
+  const timestamp = now();
+  req.db.prepare(`
+    UPDATE administrative_records
+    SET name = ?, village_id = ?, status = ?, source = ?, duplicate_flag = ?, updated_at = ?
+    WHERE id = ?
+  `).run(name, villageId, duplicate ? 'REVIEW' : status, source, duplicate ? 1 : 0, timestamp, existing.id);
+  if (duplicate) req.db.prepare('UPDATE administrative_records SET duplicate_flag = 1 WHERE id = ?').run(duplicate.id);
+  audit(req.db, {
+    user: req.user,
+    action: 'record.updated',
+    entityType: 'administrative_record',
+    entityId: existing.id,
+    details: { previous: { name: existing.name, villageId: existing.village_id, status: existing.status, source: existing.source }, updated: { name, villageId, status, source } },
+    req,
+  });
+  res.json({ success: true, data: serializeRecord(findRecord(req.db, req.user, existing.id)), warning: duplicate ? `Possible duplicate of ${duplicate.reference}; marked for review.` : undefined });
+}));
+
+router.post('/:id/corrections', requireRoles(...recordWriters), asyncHandler(async (req, res) => {
+  const record = findRecord(req.db, req.user, req.params.id);
+  const details = requiredString(req.body?.details, 'details', 1000);
+  const requestId = id('correction');
+  req.db.prepare('INSERT INTO correction_requests (id, record_id, details, requested_by, created_at) VALUES (?, ?, ?, ?, ?)')
+    .run(requestId, record.id, details, req.user.id, now());
+  audit(req.db, { user: req.user, action: 'record.correction_requested', entityType: 'administrative_record', entityId: record.id, details: { requestId }, req });
+  const admins = req.db.prepare("SELECT id FROM users WHERE role = 'super_admin' AND status = 'ACTIVE'").all();
+  admins.forEach((admin) => notify(req.db, { userId: admin.id, title: 'Correction request received', message: `${record.reference} has a pending correction request.` }));
+  res.status(201).json({ success: true, data: { id: requestId, recordId: record.id, status: 'PENDING', details } });
+}));
+
+router.post('/:id/deletion-requests', requireRoles(...recordWriters), asyncHandler(async (req, res) => {
+  const record = findRecord(req.db, req.user, req.params.id);
+  const reason = requiredString(req.body?.reason, 'reason', 1000);
+  const requestId = id('deletion');
+  req.db.prepare('INSERT INTO deletion_requests (id, record_id, reason, requested_by, created_at) VALUES (?, ?, ?, ?, ?)')
+    .run(requestId, record.id, reason, req.user.id, now());
+  audit(req.db, { user: req.user, action: 'record.deletion_requested', entityType: 'administrative_record', entityId: record.id, details: { requestId }, req });
+  const admins = req.db.prepare("SELECT id FROM users WHERE role = 'super_admin' AND status = 'ACTIVE'").all();
+  admins.forEach((admin) => notify(req.db, { userId: admin.id, title: 'Deletion request received', message: `${record.reference} has a pending deletion request.` }));
+  res.status(201).json({ success: true, data: { id: requestId, recordId: record.id, status: 'PENDING', reason } });
+}));
+
+router.get('/:id/history', asyncHandler(async (req, res) => {
+  const record = findRecord(req.db, req.user, req.params.id);
+  const { page, limit, offset } = pagination(req.query);
+  const total = req.db.prepare("SELECT COUNT(*) AS count FROM audit_logs WHERE entity_type = 'administrative_record' AND entity_id = ?").get(record.id).count;
+  const rows = req.db.prepare(`
+    SELECT a.*, u.name AS user_name FROM audit_logs a
+    LEFT JOIN users u ON u.id = a.user_id
+    WHERE a.entity_type = 'administrative_record' AND a.entity_id = ?
+    ORDER BY a.created_at DESC LIMIT ? OFFSET ?
+  `).all(record.id, limit, offset);
+  res.json({ success: true, data: listData(rows.map((row) => ({
+    id: row.id,
+    action: row.action,
+    userName: row.user_name || 'System',
+    details: JSON.parse(row.details || '{}'),
+    createdAt: row.created_at,
+  })), total, page, limit) });
+}));
+
+module.exports = router;
