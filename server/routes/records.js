@@ -1,5 +1,6 @@
 const express = require('express');
 const crypto = require('node:crypto');
+const ExcelJS = require('exceljs');
 const { requireAuth, requireRoles } = require('../auth');
 const {
   HttpError,
@@ -107,8 +108,7 @@ function validateStatus(value, fallback = 'ACTIVE') {
   return status;
 }
 
-router.get('/', asyncHandler(async (req, res) => {
-  const { page, limit, offset } = pagination(req.query);
+function buildRecordFilter(req) {
   const scope = scopeCondition(req.user);
   const conditions = [scope.sql];
   const params = [...scope.params];
@@ -139,11 +139,113 @@ router.get('/', asyncHandler(async (req, res) => {
     conditions.push('r.created_at <= ?');
     params.push(String(req.query.dateTo).length === 10 ? `${req.query.dateTo}T23:59:59.999Z` : String(req.query.dateTo));
   }
-  const where = `WHERE ${conditions.join(' AND ')}`;
+  return { where: `WHERE ${conditions.join(' AND ')}`, params };
+}
+
+function slugifyFilename(value) {
+  return String(value || 'records')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '') || 'records';
+}
+
+router.get('/', asyncHandler(async (req, res) => {
+  const { page, limit, offset } = pagination(req.query);
+  const { where, params } = buildRecordFilter(req);
   const total = req.db.prepare(`SELECT COUNT(*) AS count ${recordFrom} ${where}`).get(...params).count;
   const rows = req.db.prepare(`SELECT ${recordSelect} ${recordFrom} ${where} ORDER BY r.created_at DESC LIMIT ? OFFSET ?`)
     .all(...params, limit, offset);
   res.json({ success: true, data: listData(rows.map(serializeRecord), total, page, limit) });
+}));
+
+router.get('/export', asyncHandler(async (req, res) => {
+  const { where, params } = buildRecordFilter(req);
+  const rows = req.db.prepare(`
+    SELECT ${recordSelect} ${recordFrom} ${where}
+    ORDER BY v.name, COALESCE(er.part_number, 0), COALESCE(er.serial_number, 0), r.reference
+  `).all(...params);
+
+  const workbook = new ExcelJS.Workbook();
+  workbook.creator = 'AMA Voter';
+  workbook.created = new Date();
+  const sheet = workbook.addWorksheet('Records', {
+    views: [{ state: 'frozen', ySplit: 1 }],
+  });
+
+  sheet.columns = [
+    { header: 'Serial No.', key: 'serialNumber', width: 11 },
+    { header: 'Reference / EPIC', key: 'reference', width: 18 },
+    { header: 'Name', key: 'name', width: 28 },
+    { header: 'Relation', key: 'relationLabel', width: 18 },
+    { header: 'Relation Name', key: 'relationName', width: 28 },
+    { header: 'House No.', key: 'houseNumber', width: 14 },
+    { header: 'Age', key: 'age', width: 8 },
+    { header: 'Gender', key: 'gender', width: 10 },
+    { header: 'Village', key: 'villageName', width: 20 },
+    { header: 'Village Code', key: 'villageCode', width: 16 },
+    { header: 'Gram Panchayat', key: 'panchayatName', width: 22 },
+    { header: 'Block', key: 'blockName', width: 18 },
+    { header: 'District', key: 'districtName', width: 16 },
+    { header: 'State', key: 'stateName', width: 16 },
+    { header: 'Booth', key: 'booth', width: 18 },
+    { header: 'Status', key: 'status', width: 13 },
+    { header: 'Roll Year', key: 'rollYear', width: 11 },
+    { header: 'Assembly Constituency', key: 'assemblyConstituency', width: 24 },
+    { header: 'Part No.', key: 'partNumber', width: 10 },
+    { header: 'Source', key: 'source', width: 42 },
+  ];
+
+  const headerRow = sheet.getRow(1);
+  headerRow.font = { bold: true, color: { argb: 'FFFFFFFF' } };
+  headerRow.fill = { type: 'pattern', pattern: 'solid', fgColor: { argb: 'FF176B5B' } };
+  headerRow.alignment = { vertical: 'middle', horizontal: 'left' };
+  headerRow.height = 22;
+
+  rows.forEach((row, index) => {
+    sheet.addRow({
+      serialNumber: row.serial_number ?? index + 1,
+      reference: row.reference,
+      name: row.name,
+      relationLabel: row.relation_label || '',
+      relationName: row.relation_name || '',
+      houseNumber: row.house_number || '',
+      age: row.electoral_age ?? '',
+      gender: row.electoral_gender || '',
+      villageName: row.village_name,
+      villageCode: row.village_code,
+      panchayatName: row.panchayat_name,
+      blockName: row.block_name,
+      districtName: row.district_name,
+      stateName: row.state_name,
+      booth: '',
+      status: row.status,
+      rollYear: row.roll_year ?? '',
+      assemblyConstituency: row.assembly_constituency || '',
+      partNumber: row.part_number ?? '',
+      source: row.source || '',
+    });
+  });
+
+  if (rows.length) {
+    sheet.autoFilter = {
+      from: { row: 1, column: 1 },
+      to: { row: rows.length + 1, column: sheet.columns.length },
+    };
+  }
+
+  let baseName = 'records-export';
+  if (req.query.villageId && rows.length) {
+    baseName = `${slugifyFilename(rows[0].village_name)}-records`;
+  } else if (req.query.panchayatId && rows.length) {
+    baseName = `${slugifyFilename(rows[0].panchayat_name)}-gp-records`;
+  } else if (req.query.blockId && rows.length) {
+    baseName = `${slugifyFilename(rows[0].block_name)}-block-records`;
+  }
+
+  const buffer = await workbook.xlsx.writeBuffer();
+  res.setHeader('Content-Type', 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet');
+  res.setHeader('Content-Disposition', `attachment; filename="${baseName}.xlsx"`);
+  res.send(Buffer.from(buffer));
 }));
 
 router.post('/', requireRoles(...recordWriters), asyncHandler(async (req, res) => {

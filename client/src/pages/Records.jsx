@@ -1,16 +1,127 @@
-import React, { useState } from 'react';
-import { api, queryString } from '../api';
+import React, { useMemo, useState } from 'react';
+import { api, downloadExcel, queryString } from '../api';
 import { useAsync } from '../hooks';
 import Icon from '../components/Icons';
 import { Button, EmptyState, ErrorState, Field, IconButton, Loading, Modal, PageHeader, Pagination, StatusBadge, formatDate } from '../components/UI';
 
-const levels = ['states', 'districts', 'blocks', 'panchayats', 'villages'];
 const editorRoles = ['super_admin', 'block_admin', 'panchayat_admin', 'village_coordinator'];
+const ODISHA_STATE_ID = 'state-odisha';
+const PURI_DISTRICT_ID = 'district-puri';
 
-function RecordForm({ record, villages, onClose, onSaved, notify }) {
-  const [form, setForm] = useState(record ? { name: record.name, reference: record.reference, villageId: record.villageId, source: record.source, status: record.status } : { name: '', reference: '', villageId: '', source: 'Manual entry', status: 'ACTIVE' });
+function buildHierarchyData(statesRes, districtsRes, puriRes, blocksRes, panchayatsRes, villagesRes, userRole) {
+  const states = statesRes?.items || [];
+  const odisha = states.find((s) => s.id === ODISHA_STATE_ID || s.name.toLowerCase() === 'odisha');
+  const odishaId = odisha?.id || ODISHA_STATE_ID;
+
+  // For now we are only operational for Odisha at district level.
+  const districts = (districtsRes?.items || []).filter((d) => d.stateId === odishaId);
+  const puri = districts.find((d) => d.id === PURI_DISTRICT_ID || d.name.toLowerCase() === 'puri');
+  const puriId = puri?.id || PURI_DISTRICT_ID;
+
+  const isSuperAdmin = userRole === 'super_admin';
+  const usePuriHierarchy = (puriRes?.items || []).length > 0 && isSuperAdmin;
+
+  if (usePuriHierarchy) {
+    const blocks = (puriRes.blocks || []).map((b) => ({
+      id: b.id,
+      name: b.name,
+      districtId: puriId,
+      districtName: 'Puri',
+      stateId: odishaId,
+      stateName: 'Odisha',
+    }));
+    const panchayats = puriRes.items.map((gp) => ({
+      id: gp.id,
+      name: gp.name,
+      code: gp.code,
+      blockId: gp.blockId,
+      blockName: gp.blockName,
+      districtId: puriId,
+      districtName: 'Puri',
+      stateId: odishaId,
+      stateName: 'Odisha',
+    }));
+    const villages = puriRes.items.flatMap((gp) =>
+      (gp.villages || []).map((v) => ({
+        id: v.id,
+        name: v.name,
+        code: v.code,
+        panchayatId: gp.id,
+        panchayatName: gp.name,
+        blockId: gp.blockId,
+        blockName: gp.blockName,
+        districtId: puriId,
+        districtName: 'Puri',
+        stateId: odishaId,
+        stateName: 'Odisha',
+      }))
+    );
+    return { states, districts, blocks, panchayats, villages, odishaId, puriId };
+  }
+
+  return {
+    states,
+    districts,
+    blocks: blocksRes?.items || [],
+    panchayats: panchayatsRes?.items || [],
+    villages: villagesRes?.items || [],
+    odishaId,
+    puriId,
+  };
+}
+
+function RecordForm({ record, hierarchy, onClose, onSaved, notify }) {
+  const initialStateId = record?.stateId || hierarchy.odishaId || '';
+  const initialDistrictId = record?.districtId || hierarchy.puriId || '';
+  const initialBlockId = record?.blockId || '';
+  const initialPanchayatId = record?.panchayatId || '';
+
+  const [geoSelection, setGeoSelection] = useState({
+    stateId: initialStateId,
+    districtId: initialDistrictId,
+    blockId: initialBlockId,
+    panchayatId: initialPanchayatId,
+  });
+  const [form, setForm] = useState(
+    record
+      ? { name: record.name, reference: record.reference, villageId: record.villageId, source: record.source, status: record.status }
+      : { name: '', reference: '', villageId: '', source: 'Manual entry', status: 'ACTIVE' }
+  );
   const [saving, setSaving] = useState(false);
   const [error, setError] = useState('');
+
+  const isOdisha = !geoSelection.stateId || geoSelection.stateId === hierarchy.odishaId;
+  const availableDistricts = isOdisha ? hierarchy.districts : [];
+  const isPuri = !geoSelection.districtId || geoSelection.districtId === hierarchy.puriId;
+  const availableBlocks = isOdisha && isPuri ? hierarchy.blocks : [];
+  const availablePanchayats = availableBlocks.length
+    ? hierarchy.panchayats.filter((p) => !geoSelection.blockId || p.blockId === geoSelection.blockId)
+    : [];
+  const availableVillages = availablePanchayats.length
+    ? hierarchy.villages.filter((v) => {
+        if (geoSelection.panchayatId) return v.panchayatId === geoSelection.panchayatId;
+        if (geoSelection.blockId) return v.blockId === geoSelection.blockId;
+        return true;
+      })
+    : [];
+
+  function handleStateChange(value) {
+    setGeoSelection({ stateId: value, districtId: '', blockId: '', panchayatId: '' });
+    setForm((current) => ({ ...current, villageId: '' }));
+  }
+  function handleDistrictChange(value) {
+    setGeoSelection((current) => ({ ...current, districtId: value, blockId: '', panchayatId: '' }));
+    setForm((current) => ({ ...current, villageId: '' }));
+  }
+  function handleBlockChange(value) {
+    setGeoSelection((current) => ({ ...current, blockId: value, panchayatId: '' }));
+    setForm((current) => ({ ...current, villageId: '' }));
+  }
+  function handlePanchayatChange(value) {
+    setGeoSelection((current) => ({ ...current, panchayatId: value }));
+    setForm((current) => ({ ...current, villageId: '' }));
+  }
+
   async function submit(event) {
     event.preventDefault(); setSaving(true); setError('');
     try {
@@ -23,9 +134,48 @@ function RecordForm({ record, villages, onClose, onSaved, notify }) {
   }
   return <Modal title={record ? `Edit ${record.reference}` : 'Add administrative record'} description="Only permitted administrative information should be entered." onClose={onClose} wide>
     <form onSubmit={submit} className="modal-form stack-form">
-      <div className="form-grid-two"><Field label="Record name" required htmlFor="record-name"><input id="record-name" value={form.name} onChange={(event) => setForm({ ...form, name: event.target.value })} placeholder="Enter permitted record name" required autoFocus /></Field><Field label="Reference" hint={record ? 'References cannot be changed.' : 'Optional. Generated automatically if blank.'} htmlFor="record-reference"><input id="record-reference" value={form.reference} onChange={(event) => setForm({ ...form, reference: event.target.value })} placeholder="AR-2026-0005" disabled={Boolean(record)} /></Field></div>
-      <Field label="Village" required htmlFor="record-village"><select id="record-village" value={form.villageId} onChange={(event) => setForm({ ...form, villageId: event.target.value })} required><option value="">Select a village</option>{villages.map((village) => <option key={village.id} value={village.id}>{village.name} · {village.panchayatName} · {village.blockName}</option>)}</select></Field>
-      <div className="form-grid-two"><Field label="Source of information" htmlFor="record-source"><input id="record-source" value={form.source} onChange={(event) => setForm({ ...form, source: event.target.value })} placeholder="e.g. Village survey" /></Field><Field label="Record status" htmlFor="record-status"><select id="record-status" value={form.status} onChange={(event) => setForm({ ...form, status: event.target.value })}><option value="ACTIVE">Active</option><option value="REVIEW">Review</option><option value="DEACTIVATED">Deactivated</option></select></Field></div>
+      <div className="form-grid-two">
+        <Field label="Record name" required htmlFor="record-name"><input id="record-name" value={form.name} onChange={(event) => setForm({ ...form, name: event.target.value })} placeholder="Enter permitted record name" required autoFocus /></Field>
+        <Field label="Reference" hint={record ? 'References cannot be changed.' : 'Optional. Generated automatically if blank.'} htmlFor="record-reference"><input id="record-reference" value={form.reference} onChange={(event) => setForm({ ...form, reference: event.target.value })} placeholder="AR-2026-0005" disabled={Boolean(record)} /></Field>
+      </div>
+      <div className="form-grid-two">
+        <Field label="State" htmlFor="record-state">
+          <select id="record-state" value={geoSelection.stateId} onChange={(event) => handleStateChange(event.target.value)}>
+            <option value="">Select state</option>
+            {hierarchy.states.map((state) => <option key={state.id} value={state.id}>{state.name}</option>)}
+          </select>
+        </Field>
+        <Field label="District" hint={isOdisha ? 'Operational districts in Odisha.' : 'Currently operational only in Odisha.'} htmlFor="record-district">
+          <select id="record-district" value={geoSelection.districtId} onChange={(event) => handleDistrictChange(event.target.value)} disabled={!isOdisha}>
+            <option value="">{isOdisha ? 'Select district' : 'Not operational yet'}</option>
+            {availableDistricts.map((district) => <option key={district.id} value={district.id}>{district.name}</option>)}
+          </select>
+        </Field>
+      </div>
+      <div className="form-grid-two">
+        <Field label="Block" hint={isOdisha && isPuri ? 'Blocks under Puri district.' : 'Currently operational only in Puri district.'} htmlFor="record-block">
+          <select id="record-block" value={geoSelection.blockId} onChange={(event) => handleBlockChange(event.target.value)} disabled={!availableBlocks.length}>
+            <option value="">{availableBlocks.length ? 'Select block' : 'No blocks available'}</option>
+            {availableBlocks.map((block) => <option key={block.id} value={block.id}>{block.name}</option>)}
+          </select>
+        </Field>
+        <Field label="Gram Panchayat" htmlFor="record-panchayat">
+          <select id="record-panchayat" value={geoSelection.panchayatId} onChange={(event) => handlePanchayatChange(event.target.value)} disabled={!availablePanchayats.length}>
+            <option value="">{availablePanchayats.length ? 'Select Gram Panchayat' : 'No Gram Panchayats available'}</option>
+            {availablePanchayats.map((panchayat) => <option key={panchayat.id} value={panchayat.id}>{panchayat.name}</option>)}
+          </select>
+        </Field>
+      </div>
+      <Field label="Village" required htmlFor="record-village">
+        <select id="record-village" value={form.villageId} onChange={(event) => setForm({ ...form, villageId: event.target.value })} required disabled={!availableVillages.length}>
+          <option value="">{availableVillages.length ? 'Select a village' : 'No villages available'}</option>
+          {availableVillages.map((village) => <option key={village.id} value={village.id}>{village.name} · {village.panchayatName} · {village.blockName}</option>)}
+        </select>
+      </Field>
+      <div className="form-grid-two">
+        <Field label="Source of information" htmlFor="record-source"><input id="record-source" value={form.source} onChange={(event) => setForm({ ...form, source: event.target.value })} placeholder="e.g. Village survey" /></Field>
+        <Field label="Record status" htmlFor="record-status"><select id="record-status" value={form.status} onChange={(event) => setForm({ ...form, status: event.target.value })}><option value="ACTIVE">Active</option><option value="REVIEW">Review</option><option value="DEACTIVATED">Deactivated</option></select></Field>
+      </div>
       {error && <div className="form-message form-message-error"><Icon name="alert" size={18} />{error}</div>}
       <div className="modal-actions"><Button type="button" variant="secondary" onClick={onClose}>Cancel</Button><Button type="submit" disabled={saving}>{saving ? 'Saving…' : record ? 'Save changes' : 'Create record'}</Button></div>
     </form>
@@ -87,18 +237,84 @@ function RecordDetails({ record, canEdit, onClose, onEdit, onRequest, onHistory 
 
 export default function Records({ user, notify }) {
   const geo = useAsync(async () => {
-    const responses = await Promise.all(levels.map((level) => api(`/${level}?limit=100`)));
-    return Object.fromEntries(levels.map((level, index) => [level.id, responses[index].items]));
-  }, []);
+    const [statesRes, districtsRes, puriRes, blocksRes, panchayatsRes, villagesRes] = await Promise.all([
+      api('/states?limit=100'),
+      api(`/districts?stateId=${ODISHA_STATE_ID}&limit=100`),
+      api('/puri-panchayats').catch(() => ({ items: [], blocks: [] })),
+      api('/blocks?limit=100'),
+      api('/panchayats?limit=100'),
+      api('/villages?limit=100'),
+    ]);
+    return buildHierarchyData(statesRes, districtsRes, puriRes, blocksRes, panchayatsRes, villagesRes, user.role);
+  }, [user.role]);
+
+  const hierarchy = useMemo(
+    () => geo.data || { states: [], districts: [], blocks: [], panchayats: [], villages: [], odishaId: ODISHA_STATE_ID, puriId: PURI_DISTRICT_ID },
+    [geo.data]
+  );
+
   const [filters, setFilters] = useState({ search: '', stateId: '', districtId: '', blockId: '', panchayatId: '', villageId: '', status: '', dateFrom: '', dateTo: '' });
   const [page, setPage] = useState(1);
   const records = useAsync(() => api(`/records${queryString({ ...filters, page, limit: 10 })}`), [filters, page]);
   const [modal, setModal] = useState(null);
   const [selected, setSelected] = useState(null);
+  const [exporting, setExporting] = useState(false);
   const canEdit = editorRoles.includes(user.role);
-  const villages = geo.data?.villages || [];
 
-  function updateFilter(key, value) { setFilters((current) => ({ ...current, [key]: value })); setPage(1); }
+  const isOdishaSelected = !filters.stateId || filters.stateId === hierarchy.odishaId;
+  const isPuriSelected = !filters.districtId || filters.districtId === hierarchy.puriId;
+
+  const districtOptions = isOdishaSelected ? hierarchy.districts : [];
+  const blockOptions = isOdishaSelected && isPuriSelected ? hierarchy.blocks : [];
+  const panchayatOptions = useMemo(() => {
+    if (!blockOptions.length) return [];
+    return hierarchy.panchayats.filter((item) => !filters.blockId || item.blockId === filters.blockId);
+  }, [blockOptions.length, hierarchy.panchayats, filters.blockId]);
+
+  const villageOptions = useMemo(() => {
+    if (!panchayatOptions.length) return [];
+    return hierarchy.villages.filter((item) => {
+      if (filters.panchayatId) return item.panchayatId === filters.panchayatId;
+      if (filters.blockId) return item.blockId === filters.blockId;
+      return true;
+    });
+  }, [panchayatOptions.length, hierarchy.villages, filters.panchayatId, filters.blockId]);
+
+  function updateFilter(key, value) {
+    setFilters((current) => {
+      const next = { ...current, [key]: value };
+      if (key === 'stateId') {
+        next.districtId = '';
+        next.blockId = '';
+        next.panchayatId = '';
+        next.villageId = '';
+      } else if (key === 'districtId') {
+        next.blockId = '';
+        next.panchayatId = '';
+        next.villageId = '';
+      } else if (key === 'blockId') {
+        next.panchayatId = '';
+        next.villageId = '';
+      } else if (key === 'panchayatId') {
+        next.villageId = '';
+      }
+      return next;
+    });
+    setPage(1);
+  }
+
+  async function handleExportExcel() {
+    setExporting(true);
+    try {
+      const filename = await downloadExcel(`/records/export${queryString(filters)}`);
+      notify(`Downloaded ${filename} (includes empty Booth column)`);
+    } catch (err) {
+      notify(err.message || 'Excel export failed', 'error');
+    } finally {
+      setExporting(false);
+    }
+  }
+
   function openCreate() { setSelected(null); setModal('create'); }
   function openEdit(record) { setSelected(record); setModal('edit'); }
   function closeModal() { setModal(null); setSelected(null); }
@@ -107,13 +323,51 @@ export default function Records({ user, notify }) {
   const pagination = records.data?.pagination;
 
   return <div>
-    <PageHeader eyebrow="Authorized records" title="Administrative records" description="Create, find and maintain permitted village administrative records." actions={<>{user.role === 'super_admin' && <Button variant="secondary" icon="download" onClick={() => setModal('import')}>Import electoral-roll PDF</Button>}<Button icon="plus" onClick={openCreate}>Add record</Button></>} />
-    <section className="panel filter-panel"><div className="filter-grid"><div className="search-input filter-search"><Icon name="search" size={18} /><input value={filters.search} onChange={(event) => updateFilter('search', event.target.value)} placeholder="Search reference or name…" aria-label="Search records" /></div><select value={filters.stateId} onChange={(event) => updateFilter('stateId', event.target.value)} aria-label="Filter by state"><option value="">All states</option>{(geo.data?.states || []).map((item) => <option key={item.id} value={item.id}>{item.name}</option>)}</select><select value={filters.districtId} onChange={(event) => updateFilter('districtId', event.target.value)} aria-label="Filter by district"><option value="">All districts</option>{(geo.data?.districts || []).filter((item) => !filters.stateId || item.stateId === filters.stateId).map((item) => <option key={item.id} value={item.id}>{item.name}</option>)}</select><select value={filters.blockId} onChange={(event) => updateFilter('blockId', event.target.value)} aria-label="Filter by block"><option value="">All blocks</option>{(geo.data?.blocks || []).filter((item) => !filters.districtId || item.districtId === filters.districtId).map((item) => <option key={item.id} value={item.id}>{item.name}</option>)}</select><select value={filters.panchayatId} onChange={(event) => updateFilter('panchayatId', event.target.value)} aria-label="Filter by Panchayat"><option value="">All Panchayats</option>{(geo.data?.panchayats || []).filter((item) => !filters.blockId || item.blockId === filters.blockId).map((item) => <option key={item.id} value={item.id}>{item.name}</option>)}</select><select value={filters.villageId} onChange={(event) => updateFilter('villageId', event.target.value)} aria-label="Filter by village"><option value="">All villages</option>{villages.filter((item) => !filters.panchayatId || item.panchayatId === filters.panchayatId).map((item) => <option key={item.id} value={item.id}>{item.name}</option>)}</select><select value={filters.status} onChange={(event) => updateFilter('status', event.target.value)} aria-label="Filter by status"><option value="">Any status</option><option value="ACTIVE">Active</option><option value="REVIEW">Review</option><option value="DEACTIVATED">Deactivated</option></select><button className="button button-ghost clear-filters" onClick={() => { setFilters({ search: '', stateId: '', districtId: '', blockId: '', panchayatId: '', villageId: '', status: '', dateFrom: '', dateTo: '' }); setPage(1); }}><Icon name="close" size={16} /> Reset</button></div><details className="date-filters"><summary><Icon name="filter" size={15} /> Date range</summary><div><label>From <input type="date" value={filters.dateFrom} onChange={(event) => updateFilter('dateFrom', event.target.value)} /></label><label>To <input type="date" value={filters.dateTo} onChange={(event) => updateFilter('dateTo', event.target.value)} /></label></div></details></section>
+    <PageHeader
+      eyebrow="Authorized records"
+      title="Administrative records"
+      description="Create, find and maintain permitted village administrative records."
+      actions={<>
+        <Button variant="secondary" icon="download" onClick={handleExportExcel} disabled={exporting || records.loading}>
+          {exporting ? 'Exporting…' : 'Download Excel'}
+        </Button>
+        {user.role === 'super_admin' && <Button variant="secondary" icon="download" onClick={() => setModal('import')}>Import electoral-roll PDF</Button>}
+        <Button icon="plus" onClick={openCreate}>Add record</Button>
+      </>}
+    />
+    <section className="panel filter-panel">
+      <div className="filter-grid">
+        <div className="search-input filter-search"><Icon name="search" size={18} /><input value={filters.search} onChange={(event) => updateFilter('search', event.target.value)} placeholder="Search reference or name…" aria-label="Search records" /></div>
+        <select value={filters.stateId} onChange={(event) => updateFilter('stateId', event.target.value)} aria-label="Filter by state">
+          <option value="">All Indian states</option>
+          {hierarchy.states.map((item) => <option key={item.id} value={item.id}>{item.name}</option>)}
+        </select>
+        <select value={filters.districtId} onChange={(event) => updateFilter('districtId', event.target.value)} aria-label="Filter by district" disabled={!isOdishaSelected}>
+          <option value="">{isOdishaSelected ? 'Odisha districts' : 'Odisha only'}</option>
+          {districtOptions.map((item) => <option key={item.id} value={item.id}>{item.name}</option>)}
+        </select>
+        <select value={filters.blockId} onChange={(event) => updateFilter('blockId', event.target.value)} aria-label="Filter by block" disabled={!blockOptions.length}>
+          <option value="">{blockOptions.length ? 'Puri blocks' : 'No blocks'}</option>
+          {blockOptions.map((item) => <option key={item.id} value={item.id}>{item.name}</option>)}
+        </select>
+        <select value={filters.panchayatId} onChange={(event) => updateFilter('panchayatId', event.target.value)} aria-label="Filter by Gram Panchayat" disabled={!panchayatOptions.length}>
+          <option value="">{panchayatOptions.length ? 'All Gram Panchayats' : 'No Panchayats'}</option>
+          {panchayatOptions.map((item) => <option key={item.id} value={item.id}>{item.name}</option>)}
+        </select>
+        <select value={filters.villageId} onChange={(event) => updateFilter('villageId', event.target.value)} aria-label="Filter by village" disabled={!villageOptions.length}>
+          <option value="">{villageOptions.length ? 'All villages' : 'No villages'}</option>
+          {villageOptions.map((item) => <option key={item.id} value={item.id}>{item.name}</option>)}
+        </select>
+        <select value={filters.status} onChange={(event) => updateFilter('status', event.target.value)} aria-label="Filter by status"><option value="">Any status</option><option value="ACTIVE">Active</option><option value="REVIEW">Review</option><option value="DEACTIVATED">Deactivated</option></select>
+        <button className="button button-ghost clear-filters" onClick={() => { setFilters({ search: '', stateId: '', districtId: '', blockId: '', panchayatId: '', villageId: '', status: '', dateFrom: '', dateTo: '' }); setPage(1); }}><Icon name="close" size={16} /> Reset</button>
+      </div>
+      <details className="date-filters"><summary><Icon name="filter" size={15} /> Date range</summary><div><label>From <input type="date" value={filters.dateFrom} onChange={(event) => updateFilter('dateFrom', event.target.value)} /></label><label>To <input type="date" value={filters.dateTo} onChange={(event) => updateFilter('dateTo', event.target.value)} /></label></div></details>
+    </section>
     <section className="panel table-panel"><div className="table-caption"><strong>Record register</strong><span>{pagination?.total || 0} authorized records</span></div>{records.loading ? <Loading label="Searching records…" /> : records.error ? <ErrorState message={records.error} onRetry={records.reload} /> : items.length ? <><div className="table-scroll"><table><thead><tr><th>Reference / name</th><th>Village</th><th>Panchayat</th><th>Status</th><th>Last updated</th><th className="align-right">Actions</th></tr></thead><tbody>{items.map((record) => <tr key={record.id}><td><div className="record-name-cell"><strong>{record.reference}</strong><span>{record.name}{record.duplicateFlag && <span className="duplicate-dot" title="Possible duplicate" />}</span></div></td><td><strong className="table-primary">{record.villageName}</strong><small className="table-secondary">{record.districtName}</small></td><td>{record.panchayatName}<small className="table-secondary">{record.blockName}</small></td><td><StatusBadge status={record.status} /></td><td className="muted">{formatDate(record.updatedAt)}</td><td className="align-right"><div className="row-actions"><IconButton icon="eye" label={`View ${record.reference}`} onClick={() => { setSelected(record); setModal('view'); }} />{canEdit && <IconButton icon="edit" label={`Edit ${record.reference}`} onClick={() => openEdit(record)} />}</div></td></tr>)}</tbody></table></div><Pagination pagination={pagination} onPage={setPage} /></> : <EmptyState icon="records" title="No records found" description="Try adjusting your filters or add a new authorized record." action={<Button icon="plus" onClick={openCreate}>Add record</Button>} />}</section>
-    <div className="inline-note"><Icon name="shield" size={16} /> Duplicate candidates are marked for review. Corrections and deletions always require an approval workflow.</div>
-    {modal === 'create' && <RecordForm villages={villages} onClose={closeModal} onSaved={saved} notify={notify} />}
+    <div className="inline-note"><Icon name="shield" size={16} /> Duplicate candidates are marked for review. Corrections and deletions always require an approval workflow. Excel exports include an empty Booth column for later entry.</div>
+    {modal === 'create' && <RecordForm hierarchy={hierarchy} onClose={closeModal} onSaved={saved} notify={notify} />}
     {modal === 'import' && <ElectoralRollImport onClose={closeModal} onSaved={saved} notify={notify} />}
-    {modal === 'edit' && selected && <RecordForm record={selected} villages={villages} onClose={closeModal} onSaved={saved} notify={notify} />}
+    {modal === 'edit' && selected && <RecordForm record={selected} hierarchy={hierarchy} onClose={closeModal} onSaved={saved} notify={notify} />}
     {modal === 'view' && selected && <RecordDetails record={selected} canEdit={canEdit} onClose={closeModal} onEdit={() => openEdit(selected)} onRequest={(type) => setModal(type)} onHistory={() => setModal('history')} />}
     {(modal === 'correction' || modal === 'deletion') && selected && <RequestForm record={selected} type={modal} onClose={closeModal} onSaved={saved} notify={notify} />}
     {modal === 'history' && selected && <HistoryModal record={selected} onClose={closeModal} />}

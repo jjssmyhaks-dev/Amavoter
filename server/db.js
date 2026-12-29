@@ -5,7 +5,9 @@ const { DatabaseSync } = require('node:sqlite');
 const bcrypt = require('bcryptjs');
 const puriPanchayats = require('./data/puri-panchayats.json');
 const puriVillages = require('./data/puri-villages.json');
+const indiaGeography = require('./data/india-geography.json');
 const brahmagiriElectoralRoll = require('./data/brahmagiri-electoral-roll-2027.json');
+const brahmagiriElectoralRollPart173 = require('./data/brahmagiri-electoral-roll-2027-part-173.json');
 
 const DEFAULT_DATABASE_PATH = path.join(__dirname, '..', 'data', 'ama-voter.db');
 
@@ -390,10 +392,27 @@ function seedVotingBooths(db) {
   });
 }
 
-function seedBrahmagiriElectoralRoll(db) {
+function seedIndiaAndOdishaGeography(db) {
+  const timestamp = now();
+  const insertState = db.prepare('INSERT OR IGNORE INTO states (id, name, code, active, created_at, updated_at) VALUES (?, ?, ?, 1, ?, ?)');
+  indiaGeography.states.forEach((state) => {
+    const existing = db.prepare('SELECT id FROM states WHERE name = ? OR code = ?').get(state.name, state.code);
+    if (!existing) insertState.run(state.id, state.name, state.code, timestamp, timestamp);
+  });
+
+  const odisha = db.prepare("SELECT id FROM states WHERE name = 'Odisha'").get();
+  if (!odisha) return;
+  const insertDistrict = db.prepare('INSERT OR IGNORE INTO districts (id, state_id, name, code, active, created_at, updated_at) VALUES (?, ?, ?, ?, 1, ?, ?)');
+  indiaGeography.odishaDistricts.forEach((district) => {
+    const existing = db.prepare('SELECT id FROM districts WHERE (state_id = ? AND name = ?) OR code = ?').get(odisha.id, district.name, district.code);
+    if (!existing) insertDistrict.run(district.id, odisha.id, district.name, district.code, timestamp, timestamp);
+  });
+}
+
+function seedElectoralRollDataset(db, dataset, idPrefix) {
   const admin = db.prepare('SELECT id FROM users WHERE email = ?').get('admin@amavoter.local');
-  const village = db.prepare('SELECT id FROM villages WHERE id = ?').get(brahmagiriElectoralRoll.villageId);
-  if (!admin || !village) throw new Error('Brahmagiri electoral-roll seed requires the admin user and Brahmagiri village');
+  const village = db.prepare('SELECT id FROM villages WHERE id = ?').get(dataset.villageId);
+  if (!admin || !village) throw new Error(`Electoral-roll seed for Part ${dataset.partNumber} requires the admin user and target village`);
 
   const timestamp = now();
   const insertRecord = db.prepare(`
@@ -408,13 +427,13 @@ function seedBrahmagiriElectoralRoll(db) {
     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
   `);
 
-  brahmagiriElectoralRoll.entries.forEach((entry) => {
+  dataset.entries.forEach((entry) => {
     insertRecord.run(
-      `brahmagiri-roll-${brahmagiriElectoralRoll.rollYear}-${String(entry.serialNumber).padStart(3, '0')}`,
+      `${idPrefix}-${String(entry.serialNumber).padStart(3, '0')}`,
       entry.epicNumber,
       entry.name,
       village.id,
-      brahmagiriElectoralRoll.source,
+      dataset.source,
       admin.id,
       timestamp,
       timestamp,
@@ -430,11 +449,17 @@ function seedBrahmagiriElectoralRoll(db) {
       entry.houseNumber,
       entry.age,
       entry.gender,
-      brahmagiriElectoralRoll.rollYear,
-      brahmagiriElectoralRoll.assemblyConstituency,
-      brahmagiriElectoralRoll.partNumber,
+      dataset.rollYear,
+      dataset.assemblyConstituency,
+      dataset.partNumber,
     );
   });
+}
+
+function seedBrahmagiriElectoralRoll(db) {
+  // Keep Part 174 record IDs backward compatible and add Part 173 alongside it.
+  seedElectoralRollDataset(db, brahmagiriElectoralRoll, `brahmagiri-roll-${brahmagiriElectoralRoll.rollYear}`);
+  seedElectoralRollDataset(db, brahmagiriElectoralRollPart173, `brahmagiri-roll-${brahmagiriElectoralRollPart173.rollYear}-p${brahmagiriElectoralRollPart173.partNumber}`);
 }
 
 function seedDatabase(db) {
@@ -491,6 +516,7 @@ function seedDatabase(db) {
     addVillage.run('village-d', 'panchayat-c', 'Village D', 'VIL-D', timestamp, timestamp);
   }
 
+  seedIndiaAndOdishaGeography(db);
   seedPuriGeography(db);
   seedPuriVillages(db);
   seedVotingBooths(db);

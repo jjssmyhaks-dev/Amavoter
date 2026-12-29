@@ -183,28 +183,76 @@ test('Release 1 MVP API workflow', async (t) => {
     assert.equal(forbiddenLeaders.status, 403);
   });
 
-  await t.test('Brahmagiri electoral roll is seeded in Odia with source details', async () => {
+  await t.test('Brahmagiri electoral roll parts 173 and 174 are seeded in Odia with source details', async () => {
     const imported = db.prepare(`
       SELECT r.name, r.reference, r.village_id, er.serial_number, er.relation_label,
         er.relation_name, er.house_number, er.age, er.gender, er.roll_year, er.part_number
       FROM administrative_records r
       JOIN electoral_roll_details er ON er.record_id = r.id
       WHERE r.village_id = 'puri-village-409994'
-      ORDER BY er.serial_number
+      ORDER BY er.part_number, er.serial_number
     `).all();
-    assert.equal(imported.length, 821);
-    assert.equal(imported[0].reference, 'XOL0740191');
-    assert.equal(imported[0].serial_number, 1);
-    assert.match(imported[0].name, /[\u0B00-\u0B7F]/);
-    assert.equal(imported[0].roll_year, 2027);
-    assert.equal(imported.at(-1).serial_number, 821);
-    assert.equal(imported.at(-1).part_number, 174);
+    const part173 = imported.filter((row) => row.part_number === 173);
+    const part174 = imported.filter((row) => row.part_number === 174);
+    assert.equal(imported.length, 1740);
+    assert.equal(part173.length, 919);
+    assert.equal(part174.length, 821);
+    assert.equal(part173[0].reference, 'XOL0597542');
+    assert.equal(part173[0].serial_number, 1);
+    assert.match(part173[0].name, /[\u0B00-\u0B7F]/);
+    assert.equal(part174[0].reference, 'XOL0740191');
+    assert.equal(part174[0].serial_number, 1);
+    assert.match(part174[0].name, /[\u0B00-\u0B7F]/);
+    assert.equal(part174[0].roll_year, 2027);
+    assert.equal(part174.at(-1).serial_number, 821);
+    assert.equal(part174.at(-1).part_number, 174);
 
     const record = await request(base, '/records?search=XOL0740191&villageId=puri-village-409994', { cookie: adminCookie });
     assert.equal(record.status, 200);
     assert.equal(record.body.data.pagination.total, 1);
     assert.equal(record.body.data.items[0].electoralRoll.epicNumber, 'XOL0740191');
     assert.equal(record.body.data.items[0].electoralRoll.serialNumber, 1);
+
+    const record173 = await request(base, '/records?search=XOL0597542&villageId=puri-village-409994', { cookie: adminCookie });
+    assert.equal(record173.status, 200);
+    assert.equal(record173.body.data.pagination.total, 1);
+    assert.equal(record173.body.data.items[0].electoralRoll.partNumber, 173);
+  });
+
+  await t.test('Indian states, Odisha districts, and village Excel export with empty Booth column', async () => {
+    const statesRes = await request(base, '/states?limit=100', { cookie: adminCookie });
+    assert.equal(statesRes.status, 200);
+    assert.equal(statesRes.body.data.pagination.total, 36);
+    assert.ok(statesRes.body.data.items.some((s) => s.name === 'Odisha'));
+    assert.ok(statesRes.body.data.items.some((s) => s.name === 'Maharashtra'));
+
+    const odishaDistrictsRes = await request(base, '/districts?stateId=state-odisha&limit=100', { cookie: adminCookie });
+    assert.equal(odishaDistrictsRes.status, 200);
+    assert.equal(odishaDistrictsRes.body.data.pagination.total, 30);
+    assert.ok(odishaDistrictsRes.body.data.items.some((d) => d.name === 'Puri'));
+
+    const otherStateDistrictsRes = await request(base, '/districts?stateId=state-maharashtra&limit=100', { cookie: adminCookie });
+    assert.equal(otherStateDistrictsRes.status, 200);
+    assert.equal(otherStateDistrictsRes.body.data.pagination.total, 0);
+
+    const exportRes = await fetch(`${base}/records/export?villageId=puri-village-409994`, {
+      headers: { Cookie: adminCookie },
+    });
+    assert.equal(exportRes.status, 200);
+    assert.match(exportRes.headers.get('content-type'), /spreadsheetml\.sheet/);
+    assert.match(exportRes.headers.get('content-disposition'), /brahmagiri-records\.xlsx/);
+
+    const ExcelJS = require('exceljs');
+    const wb = new ExcelJS.Workbook();
+    await wb.xlsx.load(Buffer.from(await exportRes.arrayBuffer()));
+    const sheet = wb.getWorksheet('Records');
+    assert.ok(sheet);
+    const headers = sheet.getRow(1).values.slice(1);
+    const boothColIndex = headers.indexOf('Booth') + 1;
+    assert.ok(boothColIndex > 0, 'Expected Booth column in Excel export');
+    assert.equal(sheet.rowCount, 1741); // 1 header + 1740 Brahmagiri rows
+    assert.equal(sheet.getRow(2).getCell(boothColIndex).value || '', '');
+    assert.equal(sheet.getRow(1741).getCell(boothColIndex).value || '', '');
   });
 
   await t.test('password reset invalidates old credentials', async () => {

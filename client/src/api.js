@@ -45,3 +45,24 @@ export async function downloadCsv(path, filename) {
   anchor.remove();
   URL.revokeObjectURL(url);
 }
+
+export async function downloadExcel(path, fallbackFilename = 'records-export.xlsx') {
+  const response = await fetch(`${baseUrl}${path}`, { credentials: 'include' });
+  if (!response.ok) {
+    const payload = await response.json().catch(() => null);
+    throw new Error(payload?.message || 'Excel export failed');
+  }
+  const disposition = response.headers.get('content-disposition') || '';
+  const match = disposition.match(/filename="([^"]+)"/);
+  const filename = match ? match[1] : fallbackFilename;
+  const blob = await response.blob();
+  const url = URL.createObjectURL(blob);
+  const anchor = document.createElement('a');
+  anchor.href = url;
+  anchor.download = filename;
+  document.body.appendChild(anchor);
+  anchor.click();
+  anchor.remove();
+  URL.revokeObjectURL(url);
+  return filename;
+}
