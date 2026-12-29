@@ -8,6 +8,8 @@ const puriVillages = require('./data/puri-villages.json');
 const indiaGeography = require('./data/india-geography.json');
 const brahmagiriElectoralRoll = require('./data/brahmagiri-electoral-roll-2027.json');
 const brahmagiriElectoralRollPart173 = require('./data/brahmagiri-electoral-roll-2027-part-173.json');
+const sanabandhakeraElectoralRollPart175 = require('./data/sanabandhakera-electoral-roll-2027-part-175.json');
+const badabandhakeraElectoralRollPart177 = require('./data/badabandhakera-electoral-roll-2027-part-177.json');
 
 const DEFAULT_DATABASE_PATH = path.join(__dirname, '..', 'data', 'ama-voter.db');
 
@@ -457,9 +459,11 @@ function seedElectoralRollDataset(db, dataset, idPrefix) {
 }
 
 function seedBrahmagiriElectoralRoll(db) {
-  // Keep Part 174 record IDs backward compatible and add Part 173 alongside it.
+  // Keep Part 174 record IDs backward compatible and add Parts 173, 175 and 177.
   seedElectoralRollDataset(db, brahmagiriElectoralRoll, `brahmagiri-roll-${brahmagiriElectoralRoll.rollYear}`);
   seedElectoralRollDataset(db, brahmagiriElectoralRollPart173, `brahmagiri-roll-${brahmagiriElectoralRollPart173.rollYear}-p${brahmagiriElectoralRollPart173.partNumber}`);
+  seedElectoralRollDataset(db, sanabandhakeraElectoralRollPart175, `sanabandhakera-roll-${sanabandhakeraElectoralRollPart175.rollYear}-p${sanabandhakeraElectoralRollPart175.partNumber}`);
+  seedElectoralRollDataset(db, badabandhakeraElectoralRollPart177, `badabandhakera-roll-${badabandhakeraElectoralRollPart177.rollYear}-p${badabandhakeraElectoralRollPart177.partNumber}`);
 }
 
 function seedDatabase(db) {

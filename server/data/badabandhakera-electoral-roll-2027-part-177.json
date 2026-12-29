@@ -1,0 +1,4679 @@
+{
+  "source": "2027 Draft Electoral Roll, Odisha Assembly Constituency 108 - Brahmagiri, Part 177",
+  "rollYear": 2027,
+  "assemblyConstituency": "108 - ବ୍ରହ୍ମଗିରି",
+  "partNumber": 177,
+  "villageId": "puri-village-409964",
+  "entries": [
+    {
+      "serialNumber": 1,
+      "epicNumber": "XOL0682401",
+      "name": "ଦିପ୍ତି ମୟୀ ନାୟକ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ନିଳକାନ୍ତ ନାୟକ",
+      "houseNumber": "000",
+      "age": 37,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 2,
+      "epicNumber": "XOL0255422",
+      "name": "ଲକ୍ଷ୍ମୀପ୍ରି ୟା ସାହୁ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ରୂେପନ୍ଦ୍ର ସାହୁ",
+      "houseNumber": "1",
+      "age": 35,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 3,
+      "epicNumber": "XOL0255315",
+      "name": "ବସନ୍ତ ନନ୍ଦ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "କୁମର ନନ୍ଦ",
+      "houseNumber": "1",
+      "age": 35,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 4,
+      "epicNumber": "XOL0255497",
+      "name": "ଲିଲିମଣି େଲଙ୍କା",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ଚତୁଭର୍ୁଜ ପ୍ର ଧାନ",
+      "houseNumber": "1",
+      "age": 35,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 5,
+      "epicNumber": "XOL0255588",
+      "name": "କାେବରୀ ନନ୍ଦ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ରେମଶ ନନ୍ଦ",
+      "houseNumber": "1",
+      "age": 35,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 6,
+      "epicNumber": "XOL0255471",
+      "name": "ରେମଶ ନନ୍ଦ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "କୁମର ନନ୍ଦ",
+      "houseNumber": "1",
+      "age": 35,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 7,
+      "epicNumber": "XOL1693357",
+      "name": "ରଶି୍ମତା ସାମନ୍ତ ସିଂହାର",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ବିକ୍ର ମ ପାଣି",
+      "houseNumber": "1",
+      "age": 34,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 8,
+      "epicNumber": "XOL0334169",
+      "name": "କବିତା େଲଙ୍କା",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ସେରାଜ କୁମାର େଲଙ୍କା",
+      "houseNumber": "1",
+      "age": 33,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 9,
+      "epicNumber": "XOL0334102",
+      "name": "ବିଭୁତି ମହାପାତ୍ର",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ବୃନ୍ଦ ା ବନ ମହାପାତ୍ର",
+      "houseNumber": "1",
+      "age": 33,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 10,
+      "epicNumber": "XOL1089903",
+      "name": "ସୁଶାନ୍ତ ନାୟକ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ସୁେରନ୍ଦ୍ର ନାୟକ",
+      "houseNumber": "୦୧",
+      "age": 26,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 11,
+      "epicNumber": "XOL1504893",
+      "name": "ପ୍ରଜ୍ଞ ା ନ ପ୍ରି ୟଦଶର୍ନୀ ପ୍ର ଧାନ",
+      "relationLabel": "ମାତାଙ୍କ ନାମ",
+      "relationName": "ଚତୁଭର୍ୁଜ ପ୍ର ଧାନ",
+      "houseNumber": "1",
+      "age": 21,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 12,
+      "epicNumber": "XOL1330489",
+      "name": "ଅଂକିତା ନାୟକ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଗିରିଧାରୀ ନାୟକ",
+      "houseNumber": "୦୩",
+      "age": 24,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 13,
+      "epicNumber": "XOL1669167",
+      "name": "ପଦ୍ମାବତୀ େବେହରା",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ପୁଣ୍ଣର୍ ଚନ୍ଦ୍ର େବେହରା",
+      "houseNumber": "05",
+      "age": 82,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 14,
+      "epicNumber": "XOL1535723",
+      "name": "କାେବରୀ ପାଣିଗ୍ରା ହୀ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ସଂଗ୍ରା ମ ପାଣିଗ୍ର ା ହୀ",
+      "houseNumber": "05",
+      "age": 24,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 15,
+      "epicNumber": "XOL1658822",
+      "name": "ସଦା ନାୟକ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ରାଜନ ନାୟକ",
+      "houseNumber": "07",
+      "age": 64,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 16,
+      "epicNumber": "XOL1533686",
+      "name": "ଚନ୍ଦ୍ର କଳା ପାଣି",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "କୃଷ୍ଣ ଚନ୍ଦ୍ର ପାଣି",
+      "houseNumber": "11",
+      "age": 66,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 17,
+      "epicNumber": "XOL0467498",
+      "name": "ଆରତୀ ପଲାଇ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "କବିକାର ପଲାଇ",
+      "houseNumber": "23",
+      "age": 37,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 18,
+      "epicNumber": "XOL1106384",
+      "name": "ରବୀନ୍ଦ୍ର େବେହରା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ପଶର୍ୁରାମ େବେହରା",
+      "houseNumber": "୩୬",
+      "age": 30,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 19,
+      "epicNumber": "XOL1675479",
+      "name": "ରାେକଶ କୁମାର ସାହୁ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ରାଜ କିେଶାର ସାହୁ",
+      "houseNumber": "37",
+      "age": 20,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 20,
+      "epicNumber": "XOL0605949",
+      "name": "ରାେଜଶ ମହାପାତ୍ର",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ସୁେରନ୍ଦ୍ର ମହାପାତ୍ର",
+      "houseNumber": "38",
+      "age": 31,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 21,
+      "epicNumber": "XOL1326545",
+      "name": "ପ୍ର ତିଭା ନାୟକ ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ରାେଜଶ ମହାପାତ୍ର",
+      "houseNumber": "୩୮",
+      "age": 24,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 22,
+      "epicNumber": "XOL0467167",
+      "name": "ରବିନାରାୟଣ ସାହୁ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଭିକାରି ସାହୁ",
+      "houseNumber": "47",
+      "age": 36,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 23,
+      "epicNumber": "OR/08/057/308125",
+      "name": "ଝୁମ୍ପା ସ୍ବାଇଁ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ଭିମେସନ ସ୍ବାଇଁ",
+      "houseNumber": "49",
+      "age": 80,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 24,
+      "epicNumber": "OR/08/057/308126",
+      "name": "କୁମର ସ୍ବାଇଁ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଭୀମ ସ୍ବାଇଁ",
+      "houseNumber": "49",
+      "age": 52,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 25,
+      "epicNumber": "XOL1699586",
+      "name": "ସଂକଷର୍ଣ ସ୍ବାଇଁ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "କୁେବର ସ୍ବାଇଁ",
+      "houseNumber": "49",
+      "age": 50,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 26,
+      "epicNumber": "XOL1112150",
+      "name": "େଦବାଶିଷ ସ୍ଵ ା ଇଁ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "କୁମାର ସ୍ଵ ା ଇଁ",
+      "houseNumber": "୪୯",
+      "age": 27,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 27,
+      "epicNumber": "XOL1615426",
+      "name": "ଝରଣା ସ୍ବାଇଁ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "କୁମର ସ୍ବାଇଁ",
+      "houseNumber": "49",
+      "age": 20,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 28,
+      "epicNumber": "OR/08/057/308120",
+      "name": "କୁେବର ସ୍ବାଇଁ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଫକିର ସ୍ବାଇଁ",
+      "houseNumber": "50",
+      "age": 75,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 29,
+      "epicNumber": "OR/08/057/308121",
+      "name": "କୁନ୍ତ ଳା ସ୍ବାଇଁ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "କୁେବର ସ୍ବାଇଁ",
+      "houseNumber": "50",
+      "age": 70,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 30,
+      "epicNumber": "XOL1502640",
+      "name": "ସୁବଳ ସ୍ବାଇଁ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଫକିର ସ୍ବାଇଁ",
+      "houseNumber": "50",
+      "age": 64,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 31,
+      "epicNumber": "OR/08/057/308123",
+      "name": "ମଲୀ ସ୍ବାଇଁ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ସୁବଳ ସ୍ବାଇଁ",
+      "houseNumber": "50",
+      "age": 60,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 32,
+      "epicNumber": "OR/08/057/308114",
+      "name": "ରବିନ୍ଦ୍ର କୁମାର ନାୟକ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଗଙ୍ଗ ା ଧର ନାୟକ",
+      "houseNumber": "51",
+      "age": 58,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 33,
+      "epicNumber": "OR/08/057/308115",
+      "name": "ତିେଳାତ୍ତ ମା ନାୟକ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ରବିନ୍ଦ୍ର କୁମାର ନାୟକ",
+      "houseNumber": "51",
+      "age": 53,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 34,
+      "epicNumber": "OR/08/057/308116",
+      "name": "ଦୁଃଶାସନ ନାୟକ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଗଙ୍ଗ ା ଧର ନାୟକ",
+      "houseNumber": "51",
+      "age": 53,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 35,
+      "epicNumber": "XOL0101758",
+      "name": "ସତ୍ୟ ଭାମା ନାୟକ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ଦୁଃଶାମନ ନାୟକ",
+      "houseNumber": "51",
+      "age": 47,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 36,
+      "epicNumber": "XOL0201616",
+      "name": "ଭଗବାନ ନାୟକ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଗଂଗାଧର ନାୟକ",
+      "houseNumber": "51",
+      "age": 43,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 37,
+      "epicNumber": "XOL1663251",
+      "name": "ଜଟାଧାରୀ େଲଙ୍କା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "େଗୗରାଙ୍ଗ େଲଙ୍କା",
+      "houseNumber": "52",
+      "age": 67,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 38,
+      "epicNumber": "XOL1662808",
+      "name": "କୁମାରୀ େଲଙ୍କା",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ଜଟାଧାରୀ େଲଙ୍କ ା",
+      "houseNumber": "52",
+      "age": 57,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 39,
+      "epicNumber": "KRK1552355",
+      "name": "ଜଗବଂଧୁ େଲଙ୍କା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "େଗାରାଙ୍ଗ େଲଙ୍କ ା",
+      "houseNumber": "52",
+      "age": 55,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 40,
+      "epicNumber": "KRK1552348",
+      "name": "ପ୍ର ମିଳା େଲଙ୍କା",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ଜଗବନ୍ଧୁ େଲଙ୍କା",
+      "houseNumber": "52",
+      "age": 50,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 41,
+      "epicNumber": "XOL0467092",
+      "name": "ବାବୁଲି କୁମାର େଲଙ୍କା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଜଟାଧାରି େଲଙ୍କା",
+      "houseNumber": "52",
+      "age": 32,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 42,
+      "epicNumber": "XOL0682823",
+      "name": "ମେନାଜ େଲଙ୍କ ା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଜଗବନ୍ଧୁ ଲଙ୍କା",
+      "houseNumber": "52",
+      "age": 31,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 43,
+      "epicNumber": "XOL1132885",
+      "name": "ବୀଣା େଲଙ୍କା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଜଗବନ୍ଧୁ େଲଙ୍କା",
+      "houseNumber": "୫୨",
+      "age": 28,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 44,
+      "epicNumber": "XOL1368919",
+      "name": "ସରସ୍ବତୀ େଲଙ୍କା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଜଟାଧାରୀ େଲଙ୍କା",
+      "houseNumber": "52",
+      "age": 23,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 45,
+      "epicNumber": "OR/08/057/308101",
+      "name": "ବାନାମ୍ବ ର ପ୍ର ଧାନ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଶ୍ୟା ମ ପ୍ର ଧାନ",
+      "houseNumber": "53",
+      "age": 79,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 46,
+      "epicNumber": "OR/08/057/308103",
+      "name": "ବ୍ର ଜବନ୍ଧୁ ପ୍ର ଧାନ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଶ୍ୟା ମ ପ୍ର ଧାନ",
+      "houseNumber": "53",
+      "age": 65,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 47,
+      "epicNumber": "XOL0379271",
+      "name": "କାମେଦବ ପ୍ର ଧାନ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ବ୍ର ଜବନ୍ଧୁ ପ୍ର ଧାନ",
+      "houseNumber": "53",
+      "age": 41,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 48,
+      "epicNumber": "XOL0101782",
+      "name": "େଦବଯାନି ପ୍ର ଧାନ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "େଶଷେଦବ ପ୍ର ଧାନ",
+      "houseNumber": "53",
+      "age": 40,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 49,
+      "epicNumber": "XOL0286278",
+      "name": "ଜୟେଦବ ପ୍ର ଧାନ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ବାନାମ୍ବ ର ପ୍ର ଧାନ",
+      "houseNumber": "53",
+      "age": 39,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 50,
+      "epicNumber": "XOL0379453",
+      "name": "ପ୍ରି ୟଙ୍କା ପ୍ର ଧାନ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "କାମେଦବ ପ୍ର ଧାନ",
+      "houseNumber": "53",
+      "age": 34,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 51,
+      "epicNumber": "XOL0379289",
+      "name": "ସୁକେଦବ ପ୍ର ଧାନ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ବ୍ର ଜବନ୍ଧୁ ପ୍ର ଧାନ",
+      "houseNumber": "53",
+      "age": 34,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 52,
+      "epicNumber": "XOL1328467",
+      "name": "େରଶ୍ମା ପ୍ର ଧାନ ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ଜୟେଦବ ପ୍ର ଧାନ",
+      "houseNumber": "୫୩",
+      "age": 27,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 53,
+      "epicNumber": "XOL0201632",
+      "name": "କୁମର ନନ୍ଦ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "େକଳୁ ନନ୍ଦ",
+      "houseNumber": "54",
+      "age": 67,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 54,
+      "epicNumber": "XOL0201640",
+      "name": "ରଙ୍ଗ ଲତା ନନ୍ଦ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "କୁମର ନନ୍ଦ",
+      "houseNumber": "54",
+      "age": 57,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 55,
+      "epicNumber": "XOL0201624",
+      "name": "ସେନ୍ତା ଷ କୁମାର େଭାଳ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଶ୍ର ୀ ନାଥ େଭାଳ",
+      "houseNumber": "54",
+      "age": 44,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 56,
+      "epicNumber": "XOL0379479",
+      "name": "ସେରାଜିନୀ େଭାଳ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ସେନ୍ତା ଷ େଭାଳ",
+      "houseNumber": "54",
+      "age": 34,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 57,
+      "epicNumber": "OR/08/057/308090",
+      "name": "ବାନାମ୍ବ ର ପାଣିଗ୍ର ା ହୀ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଜଗନ୍ନ ା ଥ ପାଣିଗ୍ରା ହୀ",
+      "houseNumber": "55",
+      "age": 83,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 58,
+      "epicNumber": "OR/08/057/308091",
+      "name": "ଲକ୍ଷ୍ମୀ ଧର ପାଣିଗ୍ରା ହୀ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ବାନାମ୍ବ ର ପାଣିଗ୍ରା ହୀ",
+      "houseNumber": "55",
+      "age": 63,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 59,
+      "epicNumber": "OR/08/057/308093",
+      "name": "ସାବିତ୍ରୀ ପାଣିଗ୍ରା ହୀ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ଲକ୍ଷ୍ମୀ ଧର ପାଣିଗ୍ରା ହୀ",
+      "houseNumber": "55",
+      "age": 58,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 60,
+      "epicNumber": "OR/08/057/308092",
+      "name": "ସୁେରନ୍ଦ୍ର ପାଣିଗ୍ର ା ହୀ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ବାନାମ୍ବ ର ପାଣିଗ୍ର ା ହୀ",
+      "houseNumber": "55",
+      "age": 56,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 61,
+      "epicNumber": "XOL1703222",
+      "name": "ଗାୟତ୍ର ୀ ପାଣିଗ୍ରା ହୀ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ସୁେରନ୍ଦ୍ର ପାଣିଗ୍ରା ହି",
+      "houseNumber": "55",
+      "age": 53,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 62,
+      "epicNumber": "OR/08/057/308095",
+      "name": "ମେହଶ୍ବର ପାଣିଗ୍ରା ହୀ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ବାନାମ୍ବ ର ପାଣିଗ୍ର ା ହୀ",
+      "houseNumber": "55",
+      "age": 52,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 63,
+      "epicNumber": "KRK2317287",
+      "name": "ଧରିତ୍ର ୀ ପାଣିଗ୍ର ା ହୀ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ମେହଶ୍ବର ପାଣିଗ୍ର ା ହୀ",
+      "houseNumber": "55",
+      "age": 39,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 64,
+      "epicNumber": "XOL0706366",
+      "name": "ସମୀର ପାଣିଗ୍ରା ହୀ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ସୁେରନ୍ଦ୍ର ପାଣିଗ୍ରା ହି",
+      "houseNumber": "55",
+      "age": 34,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 65,
+      "epicNumber": "XOL1329432",
+      "name": "ମାମାଲି ପାଣିଗ୍ରା ହୀ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ସୁେରନ୍ଦ୍ର ପାଣିଗ୍ର ା ହୀ",
+      "houseNumber": "୫୫",
+      "age": 29,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 66,
+      "epicNumber": "XOL1025501",
+      "name": "ସଂଗ୍ରା ମ ପାଣିଗ୍ର ା ହୀ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ସୁେରନ୍ଦ୍ର ପାଣିଗ୍ର ା ହୀ",
+      "houseNumber": "୫୫",
+      "age": 26,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 67,
+      "epicNumber": "OR/08/057/308086",
+      "name": "ଯମୁନାମଣି ନାୟକ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "େବୖରାଗି ନାୟକ",
+      "houseNumber": "56",
+      "age": 75,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 68,
+      "epicNumber": "XOL0682815",
+      "name": "ପ୍ର ମିଳା ନାୟକ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଅରକ୍ଷ୍ଡ ନାୟକ",
+      "houseNumber": "56",
+      "age": 65,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 69,
+      "epicNumber": "OR/08/057/308566",
+      "name": "ବିଜୟ କୁମାର ନାୟକ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "େବୖରାଗି ନାୟକ",
+      "houseNumber": "56",
+      "age": 47,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 70,
+      "epicNumber": "XOL1331081",
+      "name": "ଲକ୍ଷ୍ମୀପ୍ରି ୟା ନାୟକ ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ବିଜୟ କୁମାର ନାୟକ",
+      "houseNumber": "୫୬",
+      "age": 47,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 71,
+      "epicNumber": "KRK1552249",
+      "name": "ସଞ୍ଜ ୟ କୁମାର ନାୟକ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "େବୖରାଗି ନାୟକ",
+      "houseNumber": "56",
+      "age": 45,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 72,
+      "epicNumber": "XOL0101790",
+      "name": "ସମ୍ଭୁ ନାୟକ",
+      "relationLabel": "ମାତାଙ୍କ ନାମ",
+      "relationName": "ଉତ୍ତ ମ େବୱା",
+      "houseNumber": "56",
+      "age": 40,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 73,
+      "epicNumber": "XOL0797696",
+      "name": "ସୁଷମା ନାୟକ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ସଞ୍ଜ ୟ କୁମାର ନାୟକ",
+      "houseNumber": "56",
+      "age": 37,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 74,
+      "epicNumber": "XOL0467225",
+      "name": "ଡଲି ନାୟକ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ସମ୍ଭୁ ନାୟକ",
+      "houseNumber": "56",
+      "age": 37,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 75,
+      "epicNumber": "XOL1499300",
+      "name": "ବିଶ୍ଵ ଜିତ ନାୟକ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ବିଜୟ କୁମାର ନାୟକ",
+      "houseNumber": "56",
+      "age": 22,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 76,
+      "epicNumber": "OR/08/057/308074",
+      "name": "ମଲି େବୱା",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ଦିବ୍ୟ ସିଂହ ନାୟକ",
+      "houseNumber": "57",
+      "age": 90,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 77,
+      "epicNumber": "OR/08/057/308078",
+      "name": "ଲତା ନାୟକ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ଭାଗୀରଥି ନାୟକ",
+      "houseNumber": "57",
+      "age": 62,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 78,
+      "epicNumber": "KRK2110229",
+      "name": "ପ୍ର ଭାକର ନାୟକ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଦିବ୍ୟ ସିଂହ ନାୟକ",
+      "houseNumber": "57",
+      "age": 55,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 79,
+      "epicNumber": "XOL0643635",
+      "name": "ଭାସ୍କ ର ନାୟକ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଦିବ୍ୟ ସିଂହ ନାୟକ",
+      "houseNumber": "57",
+      "age": 49,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 80,
+      "epicNumber": "KRK2316776",
+      "name": "ରଶି୍ମତା ନାୟକ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ପ୍ର ଭାକର ନାୟକ",
+      "houseNumber": "57",
+      "age": 42,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 81,
+      "epicNumber": "XOL1181486",
+      "name": "ସୁମିତ୍ରା ନାୟକ ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ଭାସ୍କ ର ନାୟକ",
+      "houseNumber": "୫୭",
+      "age": 39,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 82,
+      "epicNumber": "XOL0333955",
+      "name": "ଚନ୍ଦ ନ ନାୟକ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଭାଗିରଥି ନାୟକ",
+      "houseNumber": "57",
+      "age": 38,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 83,
+      "epicNumber": "XOL0286468",
+      "name": "ଚିତ୍ର େସନ ନାୟକ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଭାଗିରଥି ନାୟକ",
+      "houseNumber": "57",
+      "age": 34,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 84,
+      "epicNumber": "XOL0467118",
+      "name": "ରାେଜଶ ନାୟକ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଲତା ନାୟକ",
+      "houseNumber": "57",
+      "age": 33,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 85,
+      "epicNumber": "OR/08/057/308075",
+      "name": "ନାରାୟଣ ନାୟକ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ରାଜନ ନାୟକ",
+      "houseNumber": "58",
+      "age": 83,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 86,
+      "epicNumber": "XOL0101808",
+      "name": "େମାହନ ନାୟକ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "େଧାବା ନାୟକ",
+      "houseNumber": "59",
+      "age": 81,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 87,
+      "epicNumber": "OR/08/057/308066",
+      "name": "ସୁନ୍ଦ ରୀ ନାୟକ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ଜଳନ୍ଧ ର ନାୟକ",
+      "houseNumber": "59",
+      "age": 75,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 88,
+      "epicNumber": "XOL1124031",
+      "name": "ସକୁନ୍ତ ଳା ନାୟକ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ଚକ୍ର ଧର ନାୟକ",
+      "houseNumber": "59",
+      "age": 66,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 89,
+      "epicNumber": "XOL0101816",
+      "name": "ବାଲୁେକଶ୍ବର ନାୟକ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "େମାହନ ନାୟକ",
+      "houseNumber": "59",
+      "age": 45,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 90,
+      "epicNumber": "KRK2264935",
+      "name": "ଅକ୍ଷ ୟ ନାୟକ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଜଳନ୍ଧ ର ନାୟକ",
+      "houseNumber": "59",
+      "age": 41,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 91,
+      "epicNumber": "XOL0467191",
+      "name": "ବଷର୍ାରାଣୀ ନାୟକ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ବାଲୁେଙ୍କ ଶ୍ବର ନାୟକ",
+      "houseNumber": "59",
+      "age": 39,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 92,
+      "epicNumber": "XOL0379222",
+      "name": "ଅନନ୍ତ ନାୟକ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଜଳନ୍ଧ ର",
+      "houseNumber": "59",
+      "age": 35,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 93,
+      "epicNumber": "OR/08/057/308053",
+      "name": "ପୁଣ୍ଣର୍ ଚନ୍ଦ୍ର ନାୟକ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଉଦ୍ୟ ନାଥ ନାୟକ",
+      "houseNumber": "60",
+      "age": 68,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 94,
+      "epicNumber": "OR/08/057/308058",
+      "name": "ମମତା ନାୟକ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ହଜାରୀ ନାୟକ",
+      "houseNumber": "60",
+      "age": 61,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 95,
+      "epicNumber": "XOL0333971",
+      "name": "ଗିରିଧାରୀ ନାୟକ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଉଦ୍ୟ ନାଥ ନାୟକ",
+      "houseNumber": "60",
+      "age": 58,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 96,
+      "epicNumber": "OR/08/057/308054",
+      "name": "ରଙ୍ଗ ନାୟକ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ପୁଣ୍ଣର୍ ଚନ୍ଦ୍ର ନାୟକ",
+      "houseNumber": "60",
+      "age": 57,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 97,
+      "epicNumber": "KRK2264992",
+      "name": "ବବିତା ନାୟକ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ଗିରିଧାରୀ ନାୟକ",
+      "houseNumber": "60",
+      "age": 55,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 98,
+      "epicNumber": "XOL0605865",
+      "name": "ବିଦ୍ୟା ଧର ନାୟକ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଗିରିଧାରୀ ନାୟକ",
+      "houseNumber": "60",
+      "age": 31,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 99,
+      "epicNumber": "XOL0605857",
+      "name": "ଗୀତାଞ୍ଜ ଳୀ ନାୟକ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଗିରିଧାରୀ ନାୟକ",
+      "houseNumber": "60",
+      "age": 31,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 100,
+      "epicNumber": "XOL0605873",
+      "name": "େମାନଜକୁମାର ନାୟକ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ହଜାରୀ ନାୟକ",
+      "houseNumber": "60",
+      "age": 31,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 101,
+      "epicNumber": "XOL1025287",
+      "name": "େସାନିତା ନାୟକ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଗିରିଧାରି ନାୟକ",
+      "houseNumber": "୬୦",
+      "age": 29,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 102,
+      "epicNumber": "XOL1329457",
+      "name": "ମନ୍ମଥ ନାୟକ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ହଜାରି ନାୟକ",
+      "houseNumber": "୬୦",
+      "age": 28,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 103,
+      "epicNumber": "XOL1197946",
+      "name": "ଗୁରୁେଦବ ନାୟକ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ନିଳମଣି ନାୟକ",
+      "houseNumber": "୬୧",
+      "age": 24,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 104,
+      "epicNumber": "OR/08/057/308060",
+      "name": "ଗୁଣନିଧି ନାୟକ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ନଟବର ନାୟକ",
+      "houseNumber": "62",
+      "age": 67,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 105,
+      "epicNumber": "OR/08/057/308061",
+      "name": "ସୀତା ନାୟକ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ଗୁଣନିଧି ନାୟକ",
+      "houseNumber": "62",
+      "age": 63,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 106,
+      "epicNumber": "XOL1326602",
+      "name": "ମାଧବ ଚନ୍ଦ୍ର ନାୟକ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଗୁଣାନିଧି ନାୟକ",
+      "houseNumber": "୬୨",
+      "age": 29,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 107,
+      "epicNumber": "OR/08/057/308564",
+      "name": "ମାଗୁଣି ପାଣିଗ୍ରା ହି",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଦାେମାଦର ପାଣିଗ୍ର ା ହି",
+      "houseNumber": "63",
+      "age": 77,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 108,
+      "epicNumber": "OR/08/057/308047",
+      "name": "ଶାନ୍ତି ଲତା ପାଣିଗ୍ର ା ହୀ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ମାଗୁଣି ପାଣିଗ୍ର ା ହୀ",
+      "houseNumber": "63",
+      "age": 73,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 109,
+      "epicNumber": "OR/08/057/308052",
+      "name": "ବସନ୍ତ ପାଣିଗ୍ରା ହୀ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ମାଗୁଣି ପାଣିଗ୍ରା ହୀ",
+      "houseNumber": "63",
+      "age": 54,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 110,
+      "epicNumber": "KRK2317303",
+      "name": "ସବିତା ପାଣିଗ୍ରା ହୀ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ବସନ୍ତ ପାଣିଗ୍ର ା ହୀ",
+      "houseNumber": "63",
+      "age": 49,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 111,
+      "epicNumber": "KRK2265064",
+      "name": "ଶୁଶାନ୍ତ କୁମାର ପାଣିଗ୍ର ା ହି",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ମାଗୁଣି ପାଣିଗ୍ର ା ହି",
+      "houseNumber": "63",
+      "age": 40,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 112,
+      "epicNumber": "XOL0101824",
+      "name": "ଶ୍ର ୀ ମନ୍ତ ପାଣିଗ୍ରା ହୀ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ମଦନ ପାଣିଗ୍ର ା ହୀ",
+      "houseNumber": "63",
+      "age": 37,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 113,
+      "epicNumber": "XOL0379347",
+      "name": "ସୂଯର୍୍ୟ କାନ୍ତ ପାଣିଗ୍ର ା ହୀ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ମଦନ ପାଣିଗ୍ର ା ହୀ",
+      "houseNumber": "63",
+      "age": 32,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 114,
+      "epicNumber": "XOL1627306",
+      "name": "ସଖି ନାୟକ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ନରସିଂହ ନାୟକ",
+      "houseNumber": "64",
+      "age": 81,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 115,
+      "epicNumber": "XOL0286492",
+      "name": "ସେବର୍ଶ୍ବର ନାୟକ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ନୃସିଂହ ଚରଣ ନାୟକ",
+      "houseNumber": "64",
+      "age": 47,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 116,
+      "epicNumber": "KRK2316982",
+      "name": "ସଂଯୁକ୍ତା ନାୟକ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ସେବର୍ଶ୍ବର ନାୟକ",
+      "houseNumber": "64",
+      "age": 46,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 117,
+      "epicNumber": "XOL1627397",
+      "name": "ଟିକିନା େବେହରା",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ନକୁଳ େବେହରା",
+      "houseNumber": "65",
+      "age": 84,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 118,
+      "epicNumber": "OR/08/057/308045",
+      "name": "ବ୍ରହ୍ମ ଚାରୀ େବେହରା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ନକୁଳ େବେହରା",
+      "houseNumber": "65",
+      "age": 58,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 119,
+      "epicNumber": "OR/08/057/308597",
+      "name": "େକାଠାରି େବେହରା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ନକୁଳ େବେହରା",
+      "houseNumber": "65",
+      "age": 51,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 120,
+      "epicNumber": "XOL0334151",
+      "name": "ରୁନି େବେହରା",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "େକାଠାରୀ େବେହରା",
+      "houseNumber": "65",
+      "age": 38,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 121,
+      "epicNumber": "XOL1463439",
+      "name": "ଝରଣା େବେହରା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ବ୍ରହ୍ମ ଚାରୀ େବେହରା",
+      "houseNumber": "65",
+      "age": 23,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 122,
+      "epicNumber": "OR/08/057/308042",
+      "name": "ଅଧିକାରି େବେହରା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଅଜ୍ଜର୍ୁନ େବେହରା",
+      "houseNumber": "66",
+      "age": 65,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 123,
+      "epicNumber": "OR/08/057/308043",
+      "name": "ସୁକାନ୍ତି େବେହରା",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ଅଧିକାରୀ େବେହରା",
+      "houseNumber": "66",
+      "age": 60,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 124,
+      "epicNumber": "XOL1197920",
+      "name": "ଅଶ୍ଵି ନୀ େବେହରା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଅଧିକାରୀ େବେହରା",
+      "houseNumber": "୬୬",
+      "age": 24,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 125,
+      "epicNumber": "OR/08/057/308040",
+      "name": "ଗିରୀଧାରି େବେହରା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଭୀମ େବେହରା",
+      "houseNumber": "67",
+      "age": 71,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 126,
+      "epicNumber": "XOL1571991",
+      "name": "ଦଇତାରୀ େବେହରା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଭୀମ େବେହରା",
+      "houseNumber": "67",
+      "age": 66,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 127,
+      "epicNumber": "OR/08/057/308041",
+      "name": "ଶାନ୍ତି ଲତା େବେହରା",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ଗିରିଧାରି େବେହରା",
+      "houseNumber": "67",
+      "age": 65,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 128,
+      "epicNumber": "XOL1197953",
+      "name": "ବସନ୍ତ େବେହରା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଦଇତାରି େବେହରା",
+      "houseNumber": "୬୭",
+      "age": 24,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 129,
+      "epicNumber": "OR/08/057/308031",
+      "name": "େଗାପିନାଥ େବେହରା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "େଡାମା େବେହରା",
+      "houseNumber": "68",
+      "age": 75,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 130,
+      "epicNumber": "OR/08/057/308032",
+      "name": "େପାହଳି େବେହରା",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "େଗାପିନାଥ େବେହରା",
+      "houseNumber": "68",
+      "age": 73,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 131,
+      "epicNumber": "OR/08/057/308033",
+      "name": "ଦିଜବର େବେହରା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "େଗାପିନାଥ େବେହରା",
+      "houseNumber": "68",
+      "age": 55,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 132,
+      "epicNumber": "OR/08/057/308034",
+      "name": "ପ୍ର ଭାସିନି େବେହରା",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ଦିଜବର େବେହରା",
+      "houseNumber": "68",
+      "age": 52,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 133,
+      "epicNumber": "XOL0467175",
+      "name": "କମଳିନି େବେହରା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଦୁେଯର୍୍ୟା ଧନ େବେହରା",
+      "houseNumber": "68",
+      "age": 32,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 134,
+      "epicNumber": "XOL0797688",
+      "name": "ପ୍ର ଦିପ େବେହରା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଦିଜବର େବେହରା",
+      "houseNumber": "68",
+      "age": 29,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 135,
+      "epicNumber": "XOL0913707",
+      "name": "ଦୀପକ େବେହରା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଦ୍ଵି ଜବର େବେହରା",
+      "houseNumber": "68",
+      "age": 27,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 136,
+      "epicNumber": "KRK2110211",
+      "name": "ଚାରୁଲତା େବେହରା",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ଅେଲଖ େବେହରା",
+      "houseNumber": "69",
+      "age": 67,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 137,
+      "epicNumber": "OR/08/057/308030",
+      "name": "ଅେଲଖ େବେହରା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ସହେଦବ େବେହରା",
+      "houseNumber": "69",
+      "age": 55,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 138,
+      "epicNumber": "XOL0914390",
+      "name": "ଦିଲ୍ଲି ପ େବେହରା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଅେଲଖ େବେହରା",
+      "houseNumber": "69",
+      "age": 30,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 139,
+      "epicNumber": "XOL1331149",
+      "name": "ଅଚୁ୍ୟ ତ େବେହରା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଅେଲଖ େବେହରା",
+      "houseNumber": "୬୯",
+      "age": 25,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 140,
+      "epicNumber": "XOL1373232",
+      "name": "ପୁଜା େବେହରା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଅେଲଖ େବେହରା",
+      "houseNumber": "69",
+      "age": 24,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 141,
+      "epicNumber": "XOL1628395",
+      "name": "ଝୁଲ ପଲାଇ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ମଧୁ ପଲାଇ",
+      "houseNumber": "70",
+      "age": 87,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 142,
+      "epicNumber": "XOL1626670",
+      "name": "ବାଜି ପଲାଇ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ତ୍ରି ନାଥ ପଲାଇ",
+      "houseNumber": "70",
+      "age": 84,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 143,
+      "epicNumber": "XOL1630284",
+      "name": "ରବି ପଲାଇ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ମଧୁ ପଲାଇ",
+      "houseNumber": "70",
+      "age": 67,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 144,
+      "epicNumber": "XOL1470616",
+      "name": "ତ୍ରି ନାଥ ପଲାଇ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ରାମଚନ୍ଦ୍ର ପଲାଇ",
+      "houseNumber": "70",
+      "age": 66,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 145,
+      "epicNumber": "XOL0286484",
+      "name": "ଚିତ୍ର େସନ ପଲାଇ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ତ୍ରି ନାଥ ପଲାଇ",
+      "houseNumber": "70",
+      "age": 34,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 146,
+      "epicNumber": "XOL0379248",
+      "name": "ଦୁେଯର୍୍ୟା ଧନ ପଲାଇ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ତ୍ରି ନାଥ ପଲାଇ",
+      "houseNumber": "70",
+      "age": 32,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 147,
+      "epicNumber": "XOL0682500",
+      "name": "ନିରଞ୍ଜ ନ ପଳାଇ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ତ୍ରି ନାଥ ପଳାଇ",
+      "houseNumber": "70",
+      "age": 30,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 148,
+      "epicNumber": "XOL1504794",
+      "name": "ବାସନ୍ତୀ ମହାପାତ୍ର",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ନିରଞ୍ଜ ନ ପଲାଇ",
+      "houseNumber": "70",
+      "age": 28,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 149,
+      "epicNumber": "XOL0915512",
+      "name": "ଦିପକ ପଲାଇ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ରବୀନ୍ଦ୍ର ପଲାଇ",
+      "houseNumber": "70",
+      "age": 27,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 150,
+      "epicNumber": "OR/08/057/308019",
+      "name": "ଏକାଦଶୀ ପେଲଇ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "େକ୍ଷତ୍ର ବାସି ପେଲଇ",
+      "houseNumber": "71",
+      "age": 68,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 151,
+      "epicNumber": "KRK2110203",
+      "name": "େଗାଲାପ ପଲାଇ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ରଙ୍କ ନିଧି ପଲାଇ",
+      "houseNumber": "71",
+      "age": 46,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 152,
+      "epicNumber": "XOL0643585",
+      "name": "ସୂଯର୍୍ୟ କାନ୍ତ ପଲାଇ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଏକାଦଶୀ ପଲାଇ",
+      "houseNumber": "71",
+      "age": 40,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 153,
+      "epicNumber": "XOL0101832",
+      "name": "ସୁକାନ୍ତ ପଲାଇ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଏକାଦଶି ପଲାଇ",
+      "houseNumber": "71",
+      "age": 40,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 154,
+      "epicNumber": "XOL1464155",
+      "name": "ରୀତା ପଲାଇ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ସୁକାନ୍ତ ପଲାଇ",
+      "houseNumber": "71",
+      "age": 35,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 155,
+      "epicNumber": "XOL0286476",
+      "name": "ବସନ୍ତ ପଲାଇ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଏକାଦଶି ପଲାଇ",
+      "houseNumber": "71",
+      "age": 35,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 156,
+      "epicNumber": "XOL0605832",
+      "name": "ବିକାଶ ପଲାଇ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଏକାଦଶୀ ପଲାଇ",
+      "houseNumber": "71",
+      "age": 32,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 157,
+      "epicNumber": "XOL1571959",
+      "name": "େଗାଲାପ ପାଣି",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ଲକ୍ଷ୍ମୀ ଧର ପାଣି",
+      "houseNumber": "72",
+      "age": 67,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 158,
+      "epicNumber": "OR/08/057/308010",
+      "name": "ଲକ୍ଷ୍ମୀ ଧର ପାଣି",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଶ୍ର ୀ ବତ୍ସ ପାଣି",
+      "houseNumber": "72",
+      "age": 65,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 159,
+      "epicNumber": "OR/08/057/308014",
+      "name": "ଗଙ୍ଗ ା ଧର ପାଣି",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ସିଖର ପାଣି",
+      "houseNumber": "72",
+      "age": 64,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 160,
+      "epicNumber": "OR/08/057/308012",
+      "name": "ମେହଶ୍ବର ପାଣି",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଶ୍ର ୀ ବତ୍ସ ପାଣି",
+      "houseNumber": "72",
+      "age": 63,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 161,
+      "epicNumber": "OR/08/057/308015",
+      "name": "କୁମାରୀ ପାଣି",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ଗଙ୍ଗ ା ଧର ପାଣି",
+      "houseNumber": "72",
+      "age": 58,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 162,
+      "epicNumber": "OR/08/057/308609",
+      "name": "ରଞ୍ଜୁ ଲତା ପାଣି",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ମେହଶ୍ବର ପାଣି",
+      "houseNumber": "72",
+      "age": 55,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 163,
+      "epicNumber": "OR/08/057/308574",
+      "name": "ସଂଯୁକ୍ତା ପାଣି",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ଗଦାଧର ପାଣି",
+      "houseNumber": "72",
+      "age": 54,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 164,
+      "epicNumber": "KRK2317386",
+      "name": "ବିରଞ୍ଚି ନାରାୟଣ ପାଣି",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଗଙ୍ଗ ା ଧର ପାଣି",
+      "houseNumber": "72",
+      "age": 42,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 165,
+      "epicNumber": "KRK2317097",
+      "name": "ବିକ୍ର ମ ପାଣି",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଲକ୍ଷ୍ମୀ ଧର ପାଣି",
+      "houseNumber": "72",
+      "age": 41,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 166,
+      "epicNumber": "KRK2317022",
+      "name": "ବିନାୟକ ପାଣି",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଲକ୍ଷ୍ମୀ ଧର ପାଣି",
+      "houseNumber": "72",
+      "age": 40,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 167,
+      "epicNumber": "XOL0913699",
+      "name": "କଲ୍ୟା ଣୀ ପାଣୀ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ବିରଞ୍ଚି ନାରାୟଣ ପାଣୀ",
+      "houseNumber": "72",
+      "age": 39,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 168,
+      "epicNumber": "XOL0467084",
+      "name": "ପେରଶ କୁମାର ପାଣି",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଗଦାଧର ପାଣି",
+      "houseNumber": "72",
+      "age": 33,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 169,
+      "epicNumber": "XOL0914846",
+      "name": "ରୂବୀ ପାଣୀ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ଲୀଟୁନା ପାଣୀ",
+      "houseNumber": "72",
+      "age": 32,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 170,
+      "epicNumber": "XOL0605808",
+      "name": "ଲିଟୁନା ପାଣି",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଗଂଗାଧର ପାଣି",
+      "houseNumber": "72",
+      "age": 32,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 171,
+      "epicNumber": "XOL0605816",
+      "name": "ଅମରସମ୍ବୂ ପାଣି",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଗଗାଧର ପାଣି",
+      "houseNumber": "72",
+      "age": 31,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 172,
+      "epicNumber": "XOL0797639",
+      "name": "ବିଭୂଦତ୍ତ ପାଣି",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଲକ୍ଷ୍ମୀ ଧର ପାଣି",
+      "houseNumber": "72",
+      "age": 31,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 173,
+      "epicNumber": "XOL0797472",
+      "name": "ଅବିନାଶ ପାଣି",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ମେହଶ୍ବର ପାଣି",
+      "houseNumber": "72",
+      "age": 31,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 174,
+      "epicNumber": "XOL0914440",
+      "name": "ସୁଭସ୍ମୀ ତା ପାଣୀ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଗଦାଧର ପାଣୀ",
+      "houseNumber": "72",
+      "age": 30,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 175,
+      "epicNumber": "XOL0797662",
+      "name": "ବିଶ୍ବଜିତ ପାଣି",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ମେହଶ୍ବର ପାଣି",
+      "houseNumber": "72",
+      "age": 30,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 176,
+      "epicNumber": "XOL1117522",
+      "name": "ମେନାଜ ପାଣି",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଗଙ୍ଗ ା ଧର ପାଣି",
+      "houseNumber": "୭୨",
+      "age": 28,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 177,
+      "epicNumber": "XOL1292622",
+      "name": "ସୁଚିତ୍ରା ସାହୂ ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ମେନାଜ ପାଣୀ",
+      "houseNumber": "72",
+      "age": 28,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 178,
+      "epicNumber": "OR/08/057/308001",
+      "name": "ପାଣ୍ଡ ବ ପାଣି",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଉଦ୍ୟ ନାଥ ପାଣି",
+      "houseNumber": "73",
+      "age": 75,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 179,
+      "epicNumber": "OR/08/057/308003",
+      "name": "ସିଶୁଳା େବୱା",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ରଘୁନାଥ ପାଣି",
+      "houseNumber": "73",
+      "age": 71,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 180,
+      "epicNumber": "OR/08/057/308004",
+      "name": "କୃଷ୍ଣ ଚନ୍ଦ୍ର ପାଣି",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଉଦ୍ୟ ନାଥ ପାଣି",
+      "houseNumber": "73",
+      "age": 65,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 181,
+      "epicNumber": "OR/08/057/308002",
+      "name": "ପ୍ର ମିଳା ପାଣି",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ପାଣ୍ଡ ବ ପାଣି",
+      "houseNumber": "73",
+      "age": 65,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 182,
+      "epicNumber": "XOL0333989",
+      "name": "ସତ୍ୟ ଭାମା ପାଣି",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ଅଜୟ ପାଣି",
+      "houseNumber": "73",
+      "age": 49,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 183,
+      "epicNumber": "KRK1552330",
+      "name": "ସଂଜୟ ପାଣି",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "କୃଷ୍ଣର୍ ଚନ୍ଦ୍ର ପାଣି",
+      "houseNumber": "73",
+      "age": 47,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 184,
+      "epicNumber": "KRK1501931",
+      "name": "ଅକ୍ଷ ୟ ପାଣି",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ରଘୁନାଥ ପାଣି",
+      "houseNumber": "73",
+      "age": 46,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 185,
+      "epicNumber": "KRK2317261",
+      "name": "ରଞ୍ଜ ନ କୁମାର ପାଣି",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "କୃଷ୍ଣର୍ ଚନ୍ଦ୍ର ପାଣି",
+      "houseNumber": "73",
+      "age": 45,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 186,
+      "epicNumber": "KRK2316966",
+      "name": "ପୂଣ୍ଣର୍ ଚନ୍ଦ୍ର ପାଣି",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "କୃଷ୍ଣ ଚନ୍ଦ୍ର ପାଣି",
+      "houseNumber": "73",
+      "age": 41,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 187,
+      "epicNumber": "KRK2317253",
+      "name": "ଆେଲାକ ପାଣି",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "କୃଷ୍ଣ ଚନ୍ଦ୍ର ପାଣି",
+      "houseNumber": "73",
+      "age": 40,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 188,
+      "epicNumber": "KRK2317279",
+      "name": "ବିଳାସୀନି ପାଣୀ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ବିଜୟ ପାଣୀ",
+      "houseNumber": "73",
+      "age": 40,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 189,
+      "epicNumber": "XOL0101840",
+      "name": "େସାନାଲି ପାଣି",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ସଞ୍ଜ ୟ ପାଣି",
+      "houseNumber": "73",
+      "age": 38,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 190,
+      "epicNumber": "XOL0334177",
+      "name": "କବିତା ପାଣି",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ଅେଶାକ ପାଣି",
+      "houseNumber": "73",
+      "age": 38,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 191,
+      "epicNumber": "XOL0101857",
+      "name": "ରୁପାଲି ପାଣି",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ରଞ୍ଜ ନ ପାଣି",
+      "houseNumber": "73",
+      "age": 38,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 192,
+      "epicNumber": "XOL0379305",
+      "name": "ଦିଲ୍ଲି ପ କୁମାର ପାଣି",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ପାଣ୍ଡ ବ ପାଣି",
+      "houseNumber": "73",
+      "age": 37,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 193,
+      "epicNumber": "XOL0379461",
+      "name": "ଅନୁପମା ପାଣି",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ଅକ୍ଷ ୟ ପାଣି",
+      "houseNumber": "73",
+      "age": 34,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 194,
+      "epicNumber": "XOL0286328",
+      "name": "ଜଗନ୍ନା ଥ ପାଣି",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "କୃଷ୍ଣ ଚନ୍ଦ୍ର ପାଣି",
+      "houseNumber": "73",
+      "age": 34,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 195,
+      "epicNumber": "XOL1331115",
+      "name": "ସୁମିତ୍ରା ପାଣି ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ଦିଲ୍ଲ ୀ ପ କୁମାର ପାଣି",
+      "houseNumber": "୭୩",
+      "age": 31,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 196,
+      "epicNumber": "XOL0914804",
+      "name": "ରଶ୍ମୀତା ପାଣୀ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ପୂଣ୍ଣର୍ ଚନ୍ଦ୍ର ପାଣୀ",
+      "houseNumber": "73",
+      "age": 31,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 197,
+      "epicNumber": "XOL0914853",
+      "name": "ଦୀପାଲୀ ପାଣି",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ଆେଲାକ ପାଣି",
+      "houseNumber": "73",
+      "age": 29,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 198,
+      "epicNumber": "XOL1133180",
+      "name": "ରାେଜଶ ପାଣି",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଅଜୟ କୁମାର ପାଣି",
+      "houseNumber": "୭୩",
+      "age": 25,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 199,
+      "epicNumber": "OR/08/057/308240",
+      "name": "ରମା େବୱା",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "େଯାେଗନ୍ଦ୍ର େବେହରା",
+      "houseNumber": "74",
+      "age": 60,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 200,
+      "epicNumber": "KRK2110179",
+      "name": "ସୁଧୀର େବେହରା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "େକଳୁ େବେହରା",
+      "houseNumber": "74",
+      "age": 45,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 201,
+      "epicNumber": "KRK2317394",
+      "name": "ସୁସାନ୍ତ େବେହରା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "େକଳୁ େବେହରା",
+      "houseNumber": "74",
+      "age": 40,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 202,
+      "epicNumber": "XOL1348127",
+      "name": "ସଜନୀ େବେହରା",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ସୁଧୀର େବେହରା",
+      "houseNumber": "74",
+      "age": 38,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 203,
+      "epicNumber": "XOL0286286",
+      "name": "ବସନ୍ତ େବେହରା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "େକଳୁ େବେହରା",
+      "houseNumber": "74",
+      "age": 35,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 204,
+      "epicNumber": "XOL0286344",
+      "name": "ଅନନ୍ତ କୁମାର େବେହରା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "େଯାେଗନ୍ଦ୍ର େବେହରା",
+      "houseNumber": "74",
+      "age": 35,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 205,
+      "epicNumber": "XOL0379362",
+      "name": "ପ୍ର ଭାତୀ େବେହରା",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ସୁଶାନ୍ତ େବେହରା",
+      "houseNumber": "74",
+      "age": 34,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 206,
+      "epicNumber": "XOL0379198",
+      "name": "େହମନ୍ତ େବେହରା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "େକଳୁ େବେହରା",
+      "houseNumber": "74",
+      "age": 33,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 207,
+      "epicNumber": "XOL0890947",
+      "name": "ସସ୍ମୀ ତା ଦାସ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ଅନନ୍ତ କୁମାର େବେହରା",
+      "houseNumber": "74",
+      "age": 31,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 208,
+      "epicNumber": "XOL1326628",
+      "name": "ମିନିକା େବେହରା ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ବସନ୍ତ େବେହରା",
+      "houseNumber": "୭୪",
+      "age": 27,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 209,
+      "epicNumber": "XOL1628387",
+      "name": "ପୁଣ୍ଣର୍ ଚନ୍ଦ୍ର େବେହରା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ମାଗା େବେହରା",
+      "houseNumber": "75",
+      "age": 86,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 210,
+      "epicNumber": "XOL1649409",
+      "name": "େଗାଲଖ େବେହରା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ମାଗା େବେହରା",
+      "houseNumber": "75",
+      "age": 82,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 211,
+      "epicNumber": "OR/08/057/308235",
+      "name": "ଶିଶୁଳା େବେହରା",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "େଗାଲକ େବେହରା",
+      "houseNumber": "75",
+      "age": 65,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 212,
+      "epicNumber": "OR/08/057/308236",
+      "name": "ପଶର୍ୁରାମ େବେହରା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ପୁଣ୍ଣର୍ ଚନ୍ଦ୍ର େବେହରା",
+      "houseNumber": "75",
+      "age": 55,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 213,
+      "epicNumber": "OR/08/057/308237",
+      "name": "ମିନାମଣି େବେହରା",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ପଶର୍ୁରାମ େବେହରା",
+      "houseNumber": "75",
+      "age": 53,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 214,
+      "epicNumber": "KRK2110278",
+      "name": "ସୁେରନ୍ଦ୍ର େବେହରା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "େଗାଲକ େବେହରା",
+      "houseNumber": "75",
+      "age": 50,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 215,
+      "epicNumber": "KRK2317212",
+      "name": "ଅଖାରୀ େବେହରା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ପୂଣ୍ଣର୍ ଚନ୍ଦ୍ର େବେହରା",
+      "houseNumber": "75",
+      "age": 48,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 216,
+      "epicNumber": "XOL0379511",
+      "name": "ସୁକାନ୍ତୀ େବେହରା",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ଅଖାରୀ େବେହରା",
+      "houseNumber": "75",
+      "age": 34,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 217,
+      "epicNumber": "XOL0682260",
+      "name": "ଦିପକ େବେହରା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ପସର୍ୁରମ େବେହରା",
+      "houseNumber": "75",
+      "age": 33,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 218,
+      "epicNumber": "XOL1331131",
+      "name": "ବାଦଲ େବେହରା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ସୁେରନ୍ଦ୍ର େବେହରା",
+      "houseNumber": "୭୫",
+      "age": 25,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 219,
+      "epicNumber": "XOL0643593",
+      "name": "ନଳିନୀ ମହାପାତ୍ର",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ରେମଶ ମହାପାତ୍ର",
+      "houseNumber": "76",
+      "age": 70,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 220,
+      "epicNumber": "XOL1577857",
+      "name": "ପ୍ର ଫୁଲ ମହାପାତ୍ର",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ବାନାମ୍ବ ର ମହାପାତ୍ର",
+      "houseNumber": "77",
+      "age": 67,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 221,
+      "epicNumber": "OR/08/057/308639",
+      "name": "େସ୍ନ ହଲତା ମହାପାତ୍ର",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ପ୍ର ଫୁଲ ମହାପାତ୍ର",
+      "houseNumber": "77",
+      "age": 55,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 222,
+      "epicNumber": "XOL0643650",
+      "name": "ବାବୁଲି ମହାପାତ୍ର",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ଶଙ୍କ ର ମହାପାତ୍ର",
+      "houseNumber": "77",
+      "age": 37,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 223,
+      "epicNumber": "XOL0333997",
+      "name": "ହରପ୍ରି ୟା ମହାପାତ୍ର",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ଗେଣଶ ମହାପାତ୍ର",
+      "houseNumber": "77",
+      "age": 36,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 224,
+      "epicNumber": "OR/08/057/308219",
+      "name": "ଗେଣଶ ମହାପାତ୍ର",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଗଙ୍ଗ ା ଧର ମହାପାତ୍ର",
+      "houseNumber": "78",
+      "age": 49,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 225,
+      "epicNumber": "XOL1594829",
+      "name": "ସୁେରନ୍ଦ୍ର ନାଥ ମହାପାତ୍ର",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଉଦ୍ୟ ନାଥ ମହାପାତ୍ର",
+      "houseNumber": "79",
+      "age": 65,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 226,
+      "epicNumber": "OR/08/057/308214",
+      "name": "ତ୍ରି ନାଥ ମହାପାତ୍ର",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଉଦ୍ୟ ନାଥ ମହାପାତ୍ର",
+      "houseNumber": "79",
+      "age": 65,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 227,
+      "epicNumber": "OR/08/057/308215",
+      "name": "ଟୁନିମଣି ମହାପାତ୍ର",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ତ୍ରି ନାଥ ମହାପାତ୍ର",
+      "houseNumber": "79",
+      "age": 63,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 228,
+      "epicNumber": "XOL0797720",
+      "name": "ଲିଙ୍ଗ ରାଜ ମହାପାତ୍ର",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ତ୍ରି ନାଥ ମହାପାତ୍ର",
+      "houseNumber": "79",
+      "age": 29,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 229,
+      "epicNumber": "XOL1133354",
+      "name": "ଶ୍ରଦ୍ଧ ାଞ୍ଜ ଳି ନାୟକ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ଲିଙ୍ଗ ରାଜ େମାହାପାତ୍ର",
+      "houseNumber": "୭୯",
+      "age": 28,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 230,
+      "epicNumber": "XOL1025139",
+      "name": "ରାେକଶ ମହାପାତ୍ର",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ସୁେରନ୍ଦ୍ର ମହାପାତ୍ର",
+      "houseNumber": "୭୯",
+      "age": 26,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 231,
+      "epicNumber": "OR/08/057/308210",
+      "name": "ରାମଚନ୍ଦ୍ର ମହାପାତ୍ର",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ନକୁଳ ମହାପାତ୍ର",
+      "houseNumber": "80",
+      "age": 70,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 232,
+      "epicNumber": "XOL0682831",
+      "name": "ସେରାଜିନୀ େମାହାପାତ୍ର",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ରାମଚନ୍ଦ୍ର େମାହାପାତ୍ର",
+      "houseNumber": "80",
+      "age": 63,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 233,
+      "epicNumber": "KRK2316784",
+      "name": "ନିରଞ୍ଜ ନ ମହାପାତ୍ର",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ରାମଚନ୍ଦ୍ର ମହାପାତ୍ର",
+      "houseNumber": "80",
+      "age": 41,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 234,
+      "epicNumber": "XOL1117589",
+      "name": "ତପସ୍ଵି ନୀ ମହାପାତ୍ର",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ଜ୍ଞ ା ନରଞ୍ଜ ନ ମହାପାତ୍ର",
+      "houseNumber": "୮୦",
+      "age": 34,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 235,
+      "epicNumber": "XOL0286302",
+      "name": "ଜ୍ଞ ା ନ ରଞ୍ଜ ନ ମହାପାତ୍ର",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ରାମଚନ୍ଦ୍ର ମହାପାତ୍ର",
+      "houseNumber": "80",
+      "age": 34,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 236,
+      "epicNumber": "XOL1117563",
+      "name": "ସୁମିତ୍ରା ମହାପାତ୍ର",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ନିରଞ୍ଜ ନ ମହାପାତ୍ର",
+      "houseNumber": "୮୦",
+      "age": 33,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 237,
+      "epicNumber": "OR/08/057/308204",
+      "name": "ନାରାୟଣ ମହାପାତ୍ର",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଭିମେସନ ମହାପାତ୍ର",
+      "houseNumber": "81",
+      "age": 61,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 238,
+      "epicNumber": "KRK2110260",
+      "name": "ନିରଞ୍ଜ ନ ମହାପାତ୍ର",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଗଂଗାଧର ମହାପାତ୍ର",
+      "houseNumber": "81",
+      "age": 57,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 239,
+      "epicNumber": "KRK2317121",
+      "name": "ବାସନ୍ତି ମହାପାତ୍ର",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ନିରଞ୍ଜ ନ ମହାପାତ୍ର",
+      "houseNumber": "81",
+      "age": 46,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 240,
+      "epicNumber": "XOL0379230",
+      "name": "ଜୟକୃଷ୍ଣ େଜନା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ସଠିଆ େଜନା",
+      "houseNumber": "82",
+      "age": 67,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 241,
+      "epicNumber": "OR/08/057/308575",
+      "name": "ମଞ୍ଜୁ ଲତା େଯନା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଜୟକୃଷ୍ଣ େଯନା",
+      "houseNumber": "82",
+      "age": 55,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 242,
+      "epicNumber": "XOL0682492",
+      "name": "ପ୍ର କାଶ େଜନା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଜୟକୃଷ୍ଣ େଜନା",
+      "houseNumber": "82",
+      "age": 32,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 243,
+      "epicNumber": "XOL0914382",
+      "name": "ଦୀନୁମଣୀ େଜନା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଜୟକୃଷ୍ଣ େଜନା",
+      "houseNumber": "82",
+      "age": 28,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 244,
+      "epicNumber": "OR/08/057/308197",
+      "name": "ଗଦାଧର ଷଢଙ୍ଗୀ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ରାମଚନ୍ଦ୍ର ଷଢଙ୍ଗୀ",
+      "houseNumber": "83",
+      "age": 67,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 245,
+      "epicNumber": "OR/08/057/308196",
+      "name": "ଚମ୍ପ ା ବତୀ ଷଢଙ୍ଗୀ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ଅନନ୍ତ ଷଡଙ୍ଗୀ",
+      "houseNumber": "83",
+      "age": 67,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 246,
+      "epicNumber": "XOL1502632",
+      "name": "ପଦ୍ମାବତୀ ଷଢଙ୍ଗ ୀ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ଗଦାଧର ଷଢଙ୍ଗୀ",
+      "houseNumber": "83",
+      "age": 65,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 247,
+      "epicNumber": "XOL0101873",
+      "name": "ସୁଶାନ୍ତ କୁମାର ଷଢଙ୍ଗି",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଅନନ୍ତ ଚରଣ ଷଢଙ୍ଗି",
+      "houseNumber": "83",
+      "age": 47,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 248,
+      "epicNumber": "XOL0334029",
+      "name": "ଲିପସା ଷଡଙ୍ଗ ୀ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ସୁଶାନ୍ତ କୁମାର ଷଡଙ୍ଗ ୀ",
+      "houseNumber": "83",
+      "age": 41,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 249,
+      "epicNumber": "XOL0334003",
+      "name": "ପ୍ର ସାନ୍ତ କୁମାର ସଡଙ୍ଗି",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଅନନ୍ତ ଚରଣ ସଡଙ୍ଗି",
+      "houseNumber": "83",
+      "age": 40,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 250,
+      "epicNumber": "XOL0286310",
+      "name": "ରଞ୍ଜ ନ କୁମାର ଷଢଙ୍ଗ ୀ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଗଦାଧର ଷଢଙ୍ଗୀ",
+      "houseNumber": "83",
+      "age": 38,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 251,
+      "epicNumber": "XOL0286294",
+      "name": "େହମନ୍ତ କୁମାର ଷଞଙ୍ଗ ୀ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଅନନ୍ତ ଚରଣ ଷଞଙ୍ଗୀ",
+      "houseNumber": "83",
+      "age": 38,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 252,
+      "epicNumber": "XOL0334011",
+      "name": "ମେନାଜ କୁମାର ଷଡଙ୍ଗ ୀ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଗଦାଧର ଷଡଙ୍ଗ ୀ",
+      "houseNumber": "83",
+      "age": 35,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 253,
+      "epicNumber": "XOL1609502",
+      "name": "େରାଜାଲିନ ସରଂଗୀ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ମେନାଜ କୁମାର ସରଂଗୀ",
+      "houseNumber": "83",
+      "age": 28,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 254,
+      "epicNumber": "XOL1189943",
+      "name": "ମନୀଷା ଷଡଙ୍ଗ ୀ ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ରଞ୍ଜ ନ କୁମାର ଷଡଙ୍ଗ ୀ",
+      "houseNumber": "୮୩",
+      "age": 25,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 255,
+      "epicNumber": "XOL1628650",
+      "name": "ରତନି େବୱା",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ପ୍ର ଭାକର ମହାପାତ୍ର",
+      "houseNumber": "84",
+      "age": 82,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 256,
+      "epicNumber": "OR/08/057/308616",
+      "name": "ଦୁଖିଶ୍ୟା ମ ମହାପାତ୍ର",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ପ୍ର ଭାକର ମହାପାତ୍ର",
+      "houseNumber": "84",
+      "age": 51,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 257,
+      "epicNumber": "XOL0101915",
+      "name": "ସ୍ବପନାରାଣୀ ମହାପାତ୍ର",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ଦୁଃଖିଶ୍ୟା ମ ମହାପାତ୍ର",
+      "houseNumber": "84",
+      "age": 48,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 258,
+      "epicNumber": "OR/08/057/308193",
+      "name": "ଅହଲ୍ୟା ମହାପାତ୍ର",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ଗଦାଧର ମହାପାତ୍ର",
+      "houseNumber": "85",
+      "age": 77,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 259,
+      "epicNumber": "OR/08/057/308194",
+      "name": "ଜଟକିେସାର ମହାପାତ୍ର",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଗଦାଧର ମହାପାତ୍ର",
+      "houseNumber": "85",
+      "age": 52,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 260,
+      "epicNumber": "XOL1025444",
+      "name": "ଶୁଭଶ୍ରୀ ମହାପାତ୍ର",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଜଟକିେଶାର ମହାପାତ୍ର",
+      "houseNumber": "୮୫",
+      "age": 27,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 261,
+      "epicNumber": "XOL1502657",
+      "name": "କରୁଣା େଭାଳ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "କଣ୍ଡୁରୀ େଭାଳ",
+      "houseNumber": "86",
+      "age": 71,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 262,
+      "epicNumber": "OR/08/057/308099",
+      "name": "ଗିରିଧାରୀ େଭାଳ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "କଣ୍ଡୁରି େଭାଳ",
+      "houseNumber": "86",
+      "age": 64,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 263,
+      "epicNumber": "OR/08/057/308190",
+      "name": "ସାଗର େଭାଳ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "କଣ୍ଡୁରୀ େଭାଳ",
+      "houseNumber": "86",
+      "age": 59,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 264,
+      "epicNumber": "XOL1430297",
+      "name": "ତିଳତମା େଭାଳ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "କରୁଣା େଭାଳ",
+      "houseNumber": "86",
+      "age": 54,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 265,
+      "epicNumber": "OR/08/057/308572",
+      "name": "ମଣିମା େଭାଳ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ସାଗର େଭାଳ",
+      "houseNumber": "86",
+      "age": 54,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 266,
+      "epicNumber": "XOL0101949",
+      "name": "ବସନ୍ତ େଭାଳ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "କରୁଣା େଭାଳ",
+      "houseNumber": "86",
+      "age": 38,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 267,
+      "epicNumber": "XOL0334037",
+      "name": "ଜଟ କିେଶାର େଭାଳ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "କରୁଣାକର େଭାଳ",
+      "houseNumber": "86",
+      "age": 38,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 268,
+      "epicNumber": "XOL0379255",
+      "name": "ସୁମନ୍ତ କୁମାର େଭାଳ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଗିରିଧାରୀ େଭାଳ",
+      "houseNumber": "86",
+      "age": 35,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 269,
+      "epicNumber": "XOL0379354",
+      "name": "ପ୍ର ତାପ େଭାଳ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଗିରିଧାରି",
+      "houseNumber": "86",
+      "age": 34,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 270,
+      "epicNumber": "XOL0467241",
+      "name": "ଶଶୀମଣୀ େଭାଳ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ସୁମନ୍ତ କୁମାର େଭାଳ",
+      "houseNumber": "86",
+      "age": 34,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 271,
+      "epicNumber": "XOL1025188",
+      "name": "କାେବରୀ େଭାଳ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ବସନ୍ତ େଭାଳ",
+      "houseNumber": "୮୬",
+      "age": 33,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 272,
+      "epicNumber": "XOL0379487",
+      "name": "ସୁଜାତା େଭାଳ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ଜଟ କିେଶାର େଭାଳ",
+      "houseNumber": "86",
+      "age": 33,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 273,
+      "epicNumber": "XOL0797480",
+      "name": "ପ୍ର େମାଦ େଭାଳ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଗିରିଧାରୀ େଭାଳ",
+      "houseNumber": "86",
+      "age": 30,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 274,
+      "epicNumber": "XOL1331156",
+      "name": "େକୗଶଲ୍ୟା ପ୍ର ଧାନ ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ପ୍ର ତାପ େଭାଳ",
+      "houseNumber": "୮୬",
+      "age": 28,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 275,
+      "epicNumber": "XOL1133149",
+      "name": "ସମୀର େଭାଳ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ସାଗର େଭାଳ",
+      "houseNumber": "୮୬",
+      "age": 27,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 276,
+      "epicNumber": "XOL1609437",
+      "name": "ଲିପସା େଭାଳ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ସାଗର େଭାଳ",
+      "houseNumber": "86",
+      "age": 20,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 277,
+      "epicNumber": "XOL1699594",
+      "name": "ଭିକାରୀ ସ୍ବାଇଁ ଚ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଉଛବ ସାହୁ",
+      "houseNumber": "87",
+      "age": 82,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 278,
+      "epicNumber": "OR/08/057/308183",
+      "name": "ପ୍ର ଫୁଲ୍ଲ ସାହୁ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଚିନ୍ତ ା ସାହୁ",
+      "houseNumber": "87",
+      "age": 65,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 279,
+      "epicNumber": "OR/08/057/308181",
+      "name": "ଶାନ୍ତି ସାହୁ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ଭିକାରୀ ସାହୁ",
+      "houseNumber": "87",
+      "age": 65,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 280,
+      "epicNumber": "OR/08/057/308184",
+      "name": "ବାସନ୍ତି ସାହୁ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ପ୍ର ଫୁଲ କୁମାର ସାହୁ",
+      "houseNumber": "87",
+      "age": 60,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 281,
+      "epicNumber": "OR/08/057/308185",
+      "name": "ଅମୁଲ୍ୟ ସାହୁ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଉଛବ ସାହୁ",
+      "houseNumber": "87",
+      "age": 60,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 282,
+      "epicNumber": "OR/08/057/308610",
+      "name": "କୁମାରୀ ସାହୁ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ଅମୁଲ୍ୟ କୁମାର ସାହୁ",
+      "houseNumber": "87",
+      "age": 52,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 283,
+      "epicNumber": "XOL0201665",
+      "name": "ରାଜ କିେଶାର ସାହୁ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "େବୖକୁଣ୍ଠ ନାଥ ସାହୁ",
+      "houseNumber": "87",
+      "age": 51,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 284,
+      "epicNumber": "XOL0201657",
+      "name": "ଲକ୍ଷ୍ମୀପ୍ରି ୟା ସାହୁ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ରାଜ କିେଶାର ସାହୁ",
+      "houseNumber": "87",
+      "age": 47,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 285,
+      "epicNumber": "KRK2074500",
+      "name": "ବିରଞ୍ଚି ନାରାୟଣ ସାହୁ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଭିକାରି ସାହୁ",
+      "houseNumber": "87",
+      "age": 37,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 286,
+      "epicNumber": "XOL0101956",
+      "name": "ବାବୁନାରାୟଣ ସାହୁ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ପ୍ର ଫୁଲ ସାହୁ",
+      "houseNumber": "87",
+      "age": 35,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 287,
+      "epicNumber": "XOL0797548",
+      "name": "ବୀଣାପାଣି ସାହୁ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ବିରଞ୍ଚି ନାରାୟଣ ସାହୁ",
+      "houseNumber": "87",
+      "age": 31,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 288,
+      "epicNumber": "XOL0797530",
+      "name": "ଲିଟୁନାରାୟଣ ସାହୁ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ପ୍ର ଫୁଲ୍ଲ ସାହୁ",
+      "houseNumber": "87",
+      "age": 30,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 289,
+      "epicNumber": "XOL0890962",
+      "name": "ଯୁଧୀଷ୍ଟି ର ସାହୁ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଅମୂଲ୍ୟ ସାହୁ",
+      "houseNumber": "87",
+      "age": 28,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 290,
+      "epicNumber": "XOL1189950",
+      "name": "େସାନାଳୀ ସାହୁ ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ବାବୁ ନାରାୟଣ ସାହୁ",
+      "houseNumber": "୮୭",
+      "age": 26,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 291,
+      "epicNumber": "XOL0379420",
+      "name": "ଜଟି ସାହୁ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ଗୁଣ୍ଡୁଚି ସାହୁ",
+      "houseNumber": "88",
+      "age": 87,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 292,
+      "epicNumber": "OR/08/057/308172",
+      "name": "ରମା ସାହୁ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ଭ୍ର ମର ସାହୁ",
+      "houseNumber": "89",
+      "age": 62,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 293,
+      "epicNumber": "XOL0913681",
+      "name": "ଲିପିକା ସାହୂ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଭ୍ର ମର ସାହୂ",
+      "houseNumber": "89",
+      "age": 28,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 294,
+      "epicNumber": "OR/08/057/308178",
+      "name": "କୁମର ସାହୁ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "କାତ୍ତିର୍ କ ସାହୁ",
+      "houseNumber": "90",
+      "age": 53,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 295,
+      "epicNumber": "XOL0201673",
+      "name": "ସୁେରନ୍ଦ୍ର ସାହୁ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "କାତ୍ତିର୍ କ ସାହୁ",
+      "houseNumber": "90",
+      "age": 51,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 296,
+      "epicNumber": "OR/08/057/308598",
+      "name": "ରୁେପନ୍ଦ୍ର ସାହୁ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "କାତ୍ତର୍ ୀକ ସାହୁ",
+      "houseNumber": "90",
+      "age": 49,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 297,
+      "epicNumber": "XOL0379164",
+      "name": "ଦମୟନ୍ତୀ ସାହୁ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "କୁମର ସାହୁ",
+      "houseNumber": "90",
+      "age": 47,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 298,
+      "epicNumber": "XOL0201681",
+      "name": "କୁମାରୀ ସାହୁ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ସୁେରନ୍ଦ୍ର ସାହୁ",
+      "houseNumber": "90",
+      "age": 40,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 299,
+      "epicNumber": "XOL1197979",
+      "name": "ଦିଲିପ ସାହୁ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "କୁମର ସାହୁ",
+      "houseNumber": "୯୦",
+      "age": 24,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 300,
+      "epicNumber": "XOL1368877",
+      "name": "ଆେଲାକ ସାହୂ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "କୁମର ସାହୂ",
+      "houseNumber": "90",
+      "age": 23,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 301,
+      "epicNumber": "KRK2316768",
+      "name": "ବିଦ୍ୟା ଧର େଲଙ୍କା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଜୟକୃଷ୍ଣ େଲଙ୍କା",
+      "houseNumber": "91",
+      "age": 47,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 302,
+      "epicNumber": "XOL0379503",
+      "name": "ସଞ୍ଜୁକ୍ତ ା େଲଙ୍କା",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ବିଦ୍ୟା ଧର େଲଙ୍କା",
+      "houseNumber": "91",
+      "age": 34,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 303,
+      "epicNumber": "OR/08/057/308167",
+      "name": "ମଲୀ େଲଙ୍କ ା",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ନିତ୍ୟା ନନ୍ଦ େଲଙ୍କ ା",
+      "houseNumber": "92",
+      "age": 80,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 304,
+      "epicNumber": "OR/08/057/308599",
+      "name": "ବିଜୟ କୁମାର େଲଙ୍କା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ନିତ୍ୟା ନନ୍ଦ େଲଙ୍କା",
+      "houseNumber": "92",
+      "age": 51,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 305,
+      "epicNumber": "KRK2316842",
+      "name": "ପ୍ର ତିମା େଲଙ୍କା",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ବିଜୟ େଲଙ୍କ ା",
+      "houseNumber": "92",
+      "age": 43,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 306,
+      "epicNumber": "KRK2110195",
+      "name": "ସେରାଜ କୁମାର େଲଙ୍କା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ନିତ୍ୟା ନନ୍ଦ େଲଙ୍କ ା",
+      "houseNumber": "92",
+      "age": 39,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 307,
+      "epicNumber": "XOL1604297",
+      "name": "ସତ୍ୟ ଭାମା େଲଙ୍କା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ବିଜୟ େଲଙ୍କା",
+      "houseNumber": "92",
+      "age": 21,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 308,
+      "epicNumber": "OR/08/057/308164",
+      "name": "ବିମଳା ପରିଡା",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ମହାେଦବ ପରିଡା",
+      "houseNumber": "93",
+      "age": 55,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 309,
+      "epicNumber": "KRK2265080",
+      "name": "ଗେଣଶ ପରିଡା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ମହାେଦବ ପରିଡା",
+      "houseNumber": "93",
+      "age": 41,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 310,
+      "epicNumber": "XOL0379396",
+      "name": "ଭାରତୀ ପରିଡା",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ଗେଣଷ",
+      "houseNumber": "93",
+      "age": 33,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 311,
+      "epicNumber": "XOL0286336",
+      "name": "କାତ୍ତିର୍ କ ପରିଡା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ମହାେଦବ ପରିଡା",
+      "houseNumber": "93",
+      "age": 33,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 312,
+      "epicNumber": "XOL1612530",
+      "name": "ଭୁମିକା ପରିଡା",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "କାତ୍ତିର୍ କ ପରିଡା",
+      "houseNumber": "93",
+      "age": 30,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 313,
+      "epicNumber": "OR/08/057/308158",
+      "name": "ଇନ୍ଦୁ ମଣୀ ପରିଡା",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "କମ୍ଭୁ ପରିଡା",
+      "houseNumber": "94",
+      "age": 68,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 314,
+      "epicNumber": "XOL0201699",
+      "name": "ସହେଦବ ପରିଡା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "କମ୍ଭୁ ପରିଡା",
+      "houseNumber": "94",
+      "age": 46,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 315,
+      "epicNumber": "KRK2264950",
+      "name": "ସତ୍ୟ ଭାମା ପରିଡା",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ବିମ୍ବ ା ଧର ପରିଡା",
+      "houseNumber": "95",
+      "age": 60,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 316,
+      "epicNumber": "OR/08/057/308151",
+      "name": "ଟିକିନା େଲଙ୍କା",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ଗଦାଧର େଲଙ୍କା",
+      "houseNumber": "96",
+      "age": 75,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 317,
+      "epicNumber": "XOL1264548",
+      "name": "ତ୍ରି େଲାଚନ େଲଙ୍କା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଲକ୍ଷ୍ମ ଣ େଲଙ୍କା",
+      "houseNumber": "96",
+      "age": 71,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 318,
+      "epicNumber": "OR/08/057/308154",
+      "name": "ରାଧାମଣି େଲଙ୍କ ା",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ତ୍ରି େଲାଚନ େଲଙ୍କା",
+      "houseNumber": "96",
+      "age": 65,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 319,
+      "epicNumber": "XOL1502665",
+      "name": "ଶରତ କୁମାର େଲଙ୍କା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଗଦାଧର େଲଙ୍କା",
+      "houseNumber": "96",
+      "age": 53,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 320,
+      "epicNumber": "XOL1444546",
+      "name": "ବସନ୍ତ େଲଙ୍କା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଗଦାଧର େଲଙ୍କ ା",
+      "houseNumber": "96",
+      "age": 52,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 321,
+      "epicNumber": "OR/08/057/308619",
+      "name": "ସୁେଲାଚନା େଲଙ୍କ ା",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ରଣଜିତ େଲଙ୍କା",
+      "houseNumber": "96",
+      "age": 50,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 322,
+      "epicNumber": "OR/08/057/308568",
+      "name": "େହମନ୍ତ କୁମାର େଲଙ୍କା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଗଦାଧର େଲଙ୍କା",
+      "houseNumber": "96",
+      "age": 48,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 323,
+      "epicNumber": "KRK2317378",
+      "name": "ପ୍ର ତିମା େଲଙ୍କା",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "େହମନ୍ତ କୁମାର େଲଙ୍କା",
+      "houseNumber": "96",
+      "age": 45,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 324,
+      "epicNumber": "XOL0255612",
+      "name": "ମେନାରମା େଲଙ୍କ ା",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ବସନ୍ତ େଲଙ୍କ ା",
+      "houseNumber": "96",
+      "age": 39,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 325,
+      "epicNumber": "XOL1025543",
+      "name": "େସୗମ୍ୟ ରଞ୍ଜ ନ େଲଙ୍କା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଶରତ କୁମାର େଲଙ୍କା",
+      "houseNumber": "୯୬",
+      "age": 27,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 326,
+      "epicNumber": "XOL1504802",
+      "name": "ବଷର୍ା ପ୍ରି ୟଦଶର୍ନୀ େଲଙ୍କା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଶରତ କୁମାର େଲଙ୍କା",
+      "houseNumber": "96",
+      "age": 21,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 327,
+      "epicNumber": "XOL1504760",
+      "name": "ନିହାର ରଂଜନ େଲଙ୍କା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "େହମନ୍ତ େଲଙ୍କା",
+      "houseNumber": "96",
+      "age": 21,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 328,
+      "epicNumber": "OR/08/057/308143",
+      "name": "ହାଡି ପରିଡା",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ଶତୃଘନ ପରିଡା",
+      "houseNumber": "97",
+      "age": 85,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 329,
+      "epicNumber": "OR/08/057/308145",
+      "name": "ରଙ୍ଗ ଲତା ପରିଡା",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ଲକ୍ଷ୍ମ ଣ ପରିଡା",
+      "houseNumber": "97",
+      "age": 80,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 330,
+      "epicNumber": "KRK2110120",
+      "name": "ଟୁନିମଣୀ ପରିଡା",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ମାଗୁଣି ପରିଡା",
+      "houseNumber": "97",
+      "age": 47,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 331,
+      "epicNumber": "OR/08/057/308128",
+      "name": "କନକ ପରିଡା",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ଭରତ ପରିଡା",
+      "houseNumber": "98",
+      "age": 90,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 332,
+      "epicNumber": "OR/08/057/308131",
+      "name": "ନବଘନ ପରିଡା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଭରତ ପରିଡା",
+      "houseNumber": "98",
+      "age": 70,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 333,
+      "epicNumber": "XOL0334052",
+      "name": "କୁସା ପରିଡା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଭରତ ପରିଡା",
+      "houseNumber": "98",
+      "age": 68,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 334,
+      "epicNumber": "OR/08/057/308132",
+      "name": "ସତ୍ୟ ଭାମା ପରିଡା",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ନବଘନ ପରିଡା",
+      "houseNumber": "98",
+      "age": 67,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 335,
+      "epicNumber": "XOL1191493",
+      "name": "ଭୁଷଣ ପରିଡା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଭରତ ପରିଡା",
+      "houseNumber": "98",
+      "age": 63,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 336,
+      "epicNumber": "XOL1106368",
+      "name": "ଉମା ପରିଡ଼ ା",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ସୁଦଶର୍ନ ପରିଡା",
+      "houseNumber": "୯୮",
+      "age": 62,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 337,
+      "epicNumber": "XOL0334060",
+      "name": "କଇଁ ପରିଡା",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "କୁସା ପରିଡା",
+      "houseNumber": "98",
+      "age": 60,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 338,
+      "epicNumber": "XOL1191527",
+      "name": "ଉମିର୍ଳା ପରିଡା",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ଭୁଷଣ ପରିଡା",
+      "houseNumber": "98",
+      "age": 56,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 339,
+      "epicNumber": "OR/08/057/308570",
+      "name": "ପ୍ର ସନ୍ନ ପରିଡା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଭରତ ପରିଡା",
+      "houseNumber": "98",
+      "age": 50,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 340,
+      "epicNumber": "XOL0101964",
+      "name": "ଲକ୍ଷ୍ମୀପ୍ର ୀ ୟା ପରିଡା",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ପ୍ର ସନ୍ନ ପରିଡା",
+      "houseNumber": "98",
+      "age": 41,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 341,
+      "epicNumber": "KRK2265106",
+      "name": "ଜଟାଧାରୀ ପରିଡା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ସୁଦଶର୍ନ ପରିଡା",
+      "houseNumber": "98",
+      "age": 40,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 342,
+      "epicNumber": "XOL0379321",
+      "name": "କାଳୁଚରଣ ପରିଡା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ନବଘନ ପରିଡା",
+      "houseNumber": "98",
+      "age": 34,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 343,
+      "epicNumber": "XOL0467076",
+      "name": "କିେଶାର ପରିଡା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "କୁଶା ପରିଡା",
+      "houseNumber": "98",
+      "age": 33,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 344,
+      "epicNumber": "XOL0467068",
+      "name": "ସରସ୍ବତୀ ପରିଡା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଭୁଷଣ ପରିଡା",
+      "houseNumber": "98",
+      "age": 33,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 345,
+      "epicNumber": "XOL0797555",
+      "name": "ପ୍ର ଦୀପ ପରିଡା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ରତ୍ନା କର ପରିଡା",
+      "houseNumber": "98",
+      "age": 30,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 346,
+      "epicNumber": "XOL0706390",
+      "name": "ସେନ୍ତା ଷ ପରିଡା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଭୂଷଣ ପରିଡା",
+      "houseNumber": "98",
+      "age": 30,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 347,
+      "epicNumber": "XOL0797647",
+      "name": "ବିଷ୍ଣୁପ୍ରି ୟା ପରିଡା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ସୁଦଶର୍ନ ପରିଡା",
+      "houseNumber": "98",
+      "age": 29,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 348,
+      "epicNumber": "XOL1133321",
+      "name": "ନାରାୟଣ ପରିଡା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଭୂଷଣ ପରିଡା",
+      "houseNumber": "୯୮",
+      "age": 28,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 349,
+      "epicNumber": "OR/08/057/308627",
+      "name": "ସୁେରନ୍ଦ୍ର ପରିଡା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଅଭିରାମ ପରିଡା",
+      "houseNumber": "99",
+      "age": 63,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 350,
+      "epicNumber": "XOL0379313",
+      "name": "କାମେଦବ ପରିଡା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ବିମ୍ବ ା ଧର ପରିଡା",
+      "houseNumber": "99",
+      "age": 40,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 351,
+      "epicNumber": "XOL0400200",
+      "name": "ସୁବାଷ ପରିଡା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ସୁେରନ୍ଦ୍ର ପରିଡା",
+      "houseNumber": "99",
+      "age": 38,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 352,
+      "epicNumber": "XOL0334078",
+      "name": "ରିନା ପରିଡା",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ସହେଦବ ପରିଡା",
+      "houseNumber": "99",
+      "age": 38,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 353,
+      "epicNumber": "XOL0797498",
+      "name": "ଦିପିକା ପରିଡା",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "କାମେଦବ ପରିଡା",
+      "houseNumber": "99",
+      "age": 38,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 354,
+      "epicNumber": "OR/08/057/308133",
+      "name": "ତିଳତ୍ତ ମା େବୱା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ରାଜନ ପରିଡା",
+      "houseNumber": "100",
+      "age": 80,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 355,
+      "epicNumber": "OR/08/057/308137",
+      "name": "ଦାଶରଥି ପରିଡା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ରାଜନ ପରିଡା",
+      "houseNumber": "100",
+      "age": 52,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 356,
+      "epicNumber": "OR/08/057/308569",
+      "name": "ଭାଗିରଥି ପରିଡା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ରାଜନ ପରିଡା",
+      "houseNumber": "100",
+      "age": 51,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 357,
+      "epicNumber": "KRK2317048",
+      "name": "ବିନୁଲତା ପରିଡା",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ଦାଶରଥି ପରିଡା",
+      "houseNumber": "100",
+      "age": 50,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 358,
+      "epicNumber": "XOL0101980",
+      "name": "ସୁେଲାଚନା ପରିଡା",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ଭାଗିରଥି ପରିଡା",
+      "houseNumber": "100",
+      "age": 39,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 359,
+      "epicNumber": "XOL0379404",
+      "name": "କଂେଗ୍ର ସ ପରିଡା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ପ୍ର ଭାକର ପରିଡା",
+      "houseNumber": "100",
+      "age": 33,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 360,
+      "epicNumber": "XOL1462985",
+      "name": "ଗଂଗା ପରିଡା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଦାଶରଥି ପରିଡା",
+      "houseNumber": "100",
+      "age": 22,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 361,
+      "epicNumber": "OR/08/057/308268",
+      "name": "ଜହ୍ନ ନାୟକ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ତ୍ରି ନାଥ ନାୟକ",
+      "houseNumber": "101",
+      "age": 60,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 362,
+      "epicNumber": "OR/08/057/308264",
+      "name": "ସୁଲକ୍ଷ ଣା ନାୟକ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ସଦାଶିବ ନାୟକ",
+      "houseNumber": "102",
+      "age": 57,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 363,
+      "epicNumber": "XOL1259688",
+      "name": "ସୁେଲାଚନା ନାୟକ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଲକ୍ଷ୍ମ ଣ ନାୟକ",
+      "houseNumber": "102",
+      "age": 53,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 364,
+      "epicNumber": "XOL0915470",
+      "name": "ଦିଗାମ୍ବ ର େଭାଇ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ପୂଣର୍ଚନ୍ଦ୍ର େଭାଇ",
+      "houseNumber": "102",
+      "age": 27,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 365,
+      "epicNumber": "XOL1330471",
+      "name": "ସୁଭଶ୍ରୀ େଭାଇ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ପୂଣର୍ଚନ୍ଦ୍ର େଭାଇ",
+      "houseNumber": "୧୦୨",
+      "age": 23,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 366,
+      "epicNumber": "OR/08/057/308257",
+      "name": "େକୖଳାସ ନାୟକ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଅଜ୍ଜର୍ୁନ ନାୟକ",
+      "houseNumber": "103",
+      "age": 67,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 367,
+      "epicNumber": "OR/08/057/308258",
+      "name": "କାଞ୍ଚ ନ ନାୟକ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "େକୖଳାସ ନାୟକ",
+      "houseNumber": "103",
+      "age": 65,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 368,
+      "epicNumber": "OR/08/057/308259",
+      "name": "େବୖଦ୍ୟ ନାଥ ନାୟକ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଅଜ୍ଜର୍ୁନ ନାୟକ",
+      "houseNumber": "103",
+      "age": 65,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 369,
+      "epicNumber": "OR/08/057/308260",
+      "name": "ମାଳା ନାୟକ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "େବୖଦ୍ୟ ନାଥ ନାୟକ",
+      "houseNumber": "103",
+      "age": 60,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 370,
+      "epicNumber": "XOL0255620",
+      "name": "ବାମେଦବ ନାୟକ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "େକୖଳାସ ନାୟକ",
+      "houseNumber": "103",
+      "age": 41,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 371,
+      "epicNumber": "XOL1285295",
+      "name": "ଝୁନୀ ନାୟକ ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "କାମେଦବ ନାୟକ",
+      "houseNumber": "103",
+      "age": 39,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 372,
+      "epicNumber": "XOL0797605",
+      "name": "ବିକ୍ର ମ ନାୟକ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "େବୖଦନାଥ ନାୟକ",
+      "houseNumber": "103",
+      "age": 31,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 373,
+      "epicNumber": "XOL0890954",
+      "name": "ଅନିଲୀ ନାୟକ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ପୂଣ୍ଣର୍ ଚନ୍ଦ୍ର ନାୟକ",
+      "houseNumber": "103",
+      "age": 27,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 374,
+      "epicNumber": "XOL1642347",
+      "name": "ପୂରନ ଚନ୍ଦ୍ର ନାୟକ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ନକୁଳ ନାୟକ",
+      "houseNumber": "104",
+      "age": 62,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 375,
+      "epicNumber": "XOL1259787",
+      "name": "ଲକ୍ଷ୍ମୀ ନାୟକ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ପୁଣ୍ଣର୍ ଚନ୍ଦ୍ର ନାୟକ",
+      "houseNumber": "104",
+      "age": 52,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 376,
+      "epicNumber": "XOL1665587",
+      "name": "ସୁେରନ୍ଦ୍ର ନାୟକ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଗାନ୍ଧ ୀ ନାୟକ",
+      "houseNumber": "106",
+      "age": 62,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 377,
+      "epicNumber": "OR/08/057/308245",
+      "name": "ଉେପନ୍ଦ୍ର ନାୟକ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଗାନ୍ଧ ୀ ନାୟକ",
+      "houseNumber": "106",
+      "age": 50,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 378,
+      "epicNumber": "XOL0255638",
+      "name": "ସବିତା ନାଏକ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ଉେପନ୍ଦ୍ର ନାଏକ",
+      "houseNumber": "106",
+      "age": 46,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 379,
+      "epicNumber": "XOL0915462",
+      "name": "ପ୍ର ଶାନ୍ତ ନାୟକ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ସୁେରନ୍ଦ୍ର ନାୟକ",
+      "houseNumber": "106",
+      "age": 27,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 380,
+      "epicNumber": "XOL1025261",
+      "name": "ସୁଚିତ୍ରା ନାୟକ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ପ୍ର ଶାନ୍ତ ନାୟକ",
+      "houseNumber": "୧୦୬",
+      "age": 26,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 381,
+      "epicNumber": "XOL1609783",
+      "name": "ଶୁଭଲକ୍ଷ୍ମ ୀ ନାୟକ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଉେପନ୍ଦ୍ର ନାୟକ",
+      "houseNumber": "106",
+      "age": 20,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 382,
+      "epicNumber": "OR/08/057/308274",
+      "name": "କନକ ନାୟକ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ଇସ୍ବର ନାୟକ",
+      "houseNumber": "107",
+      "age": 52,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 383,
+      "epicNumber": "XOL1259654",
+      "name": "ଅସା ନାୟକ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ବସନ୍ତ କୁମାର ନାୟକ",
+      "houseNumber": "108",
+      "age": 52,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 384,
+      "epicNumber": "XOL0891044",
+      "name": "କାହ୍ନୁ ନାୟକ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ବସନ୍ତ ନାୟକ",
+      "houseNumber": "108",
+      "age": 31,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 385,
+      "epicNumber": "XOL1089895",
+      "name": "ସବିତା ନାୟକ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ବସନ୍ତ ନାୟକ",
+      "houseNumber": "୧୦୮",
+      "age": 26,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 386,
+      "epicNumber": "XOL1285212",
+      "name": "ଦିଲ୍ଲି ପ ନାୟକ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ବସଂତ ନାୟକ",
+      "houseNumber": "108",
+      "age": 24,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 387,
+      "epicNumber": "KRK2074391",
+      "name": "େଗୗତମୀ ସ୍ବାଇଁ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "କୁମର ସ୍ବାଇଁ",
+      "houseNumber": "109",
+      "age": 52,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 388,
+      "epicNumber": "KRK2073633",
+      "name": "ରୀନୁମଣୀ ସ୍ବାଇଁ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ସଙ୍କ ଷର୍ଣ ସ୍ବାଇଁ",
+      "houseNumber": "110",
+      "age": 47,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 389,
+      "epicNumber": "XOL0891077",
+      "name": "ପ୍ର ଦୀପ ନାୟକ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଇଶ୍ବର ନାୟକ",
+      "houseNumber": "110",
+      "age": 32,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 390,
+      "epicNumber": "XOL1329556",
+      "name": "ବାଦଲ କୁମାର ସ୍ଵ ା ଇଁ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ସଂକଷର୍ଣ ସ୍ଵ ା ଇଁ",
+      "houseNumber": "୧୧୦",
+      "age": 24,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 391,
+      "epicNumber": "XOL1326727",
+      "name": "ବଷର୍ାରାଣୀ ସ୍ଵ ା ଇଁ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ସଂକଷର୍ଣ ସ୍ଵ ା ଇଁ",
+      "houseNumber": "୧୧୦",
+      "age": 23,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 392,
+      "epicNumber": "XOL1618693",
+      "name": "ମଧୁସ୍ମି ତା ମାଝି",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ପ୍ର ଦୀପ ନାୟକ",
+      "houseNumber": "110",
+      "age": 20,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 393,
+      "epicNumber": "KRK2074508",
+      "name": "େଶଷ େଦବ ପ୍ର ଧାନ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ବାନାମ୍ବ ର ପ୍ର ଧାନ",
+      "houseNumber": "111",
+      "age": 47,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 394,
+      "epicNumber": "KRK2074607",
+      "name": "ସୁଶାନ୍ତ କୁମାର େଭାଳ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଶ୍ର ୀ ନାଥ େଭାଳ",
+      "houseNumber": "112",
+      "age": 47,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 395,
+      "epicNumber": "XOL0334086",
+      "name": "ସତ୍ୟ ଭାମା େଭାଳ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ସୁଶାନ୍ତ କୁମାର େଭାଳ",
+      "houseNumber": "112",
+      "age": 41,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 396,
+      "epicNumber": "KRK2074615",
+      "name": "ଜେମ୍ବ ଶ୍ବର ପାଣିଗ୍ର ା ହୀ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ବାନାମ୍ବ ର ପାଣିଗ୍ର ା ହୀ",
+      "houseNumber": "113",
+      "age": 53,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 397,
+      "epicNumber": "KRK2073831",
+      "name": "ସଦାଶିବ ନାୟକ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଅରକ୍ଷି ତ ନାୟକ",
+      "houseNumber": "114",
+      "age": 45,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 398,
+      "epicNumber": "KRK2074375",
+      "name": "ସେନ୍ତା ଶ କୁମାର ନାୟକ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "େବୖରାଗୀ ନାୟକ",
+      "houseNumber": "114",
+      "age": 43,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 399,
+      "epicNumber": "XOL1025212",
+      "name": "ସବିତା ନାୟକ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ସେନ୍ତା ଷ କୁମାର ନାୟକ",
+      "houseNumber": "୧୧୪",
+      "age": 34,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 400,
+      "epicNumber": "XOL1328483",
+      "name": "ଗିରିଜା ନାୟକ ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ସଦାଶିବ ନାୟକ",
+      "houseNumber": "୧୧୪",
+      "age": 25,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 401,
+      "epicNumber": "KRK2074334",
+      "name": "ବୃନ୍ଦ ା ବନ ନାୟକ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଭାଗିରଥି ନାୟକ",
+      "houseNumber": "115",
+      "age": 36,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 402,
+      "epicNumber": "XOL0797746",
+      "name": "ଅଞ୍ଜ ଳି ନାୟକ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ବୃନ୍ଦ ା ବନ ନାୟକ",
+      "houseNumber": "115",
+      "age": 32,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 403,
+      "epicNumber": "KRK2074136",
+      "name": "େକୖଳାସ ନାୟକ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ନାରାୟଣ ନାୟକ",
+      "houseNumber": "116",
+      "age": 45,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 404,
+      "epicNumber": "KRK2074342",
+      "name": "ସୁବାଷ ଚନ୍ଦ୍ର ନାୟକ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ନାରାୟଣ ନାୟକ",
+      "houseNumber": "116",
+      "age": 43,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 405,
+      "epicNumber": "XOL1291459",
+      "name": "ଶ୍ର ୀ ମତି ନାୟକ ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "େକୖଲାଶ ନାୟକ",
+      "houseNumber": "116",
+      "age": 32,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 406,
+      "epicNumber": "KRK2074169",
+      "name": "ନୀଳକଣ୍ଠ ନାୟକ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଚକ୍ର ଧର ନାୟକ",
+      "houseNumber": "117",
+      "age": 44,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 407,
+      "epicNumber": "KRK2074367",
+      "name": "ସୁଶାନ୍ତ କୁମାର ନାୟକ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଚକ୍ର ଧର ନାୟକ",
+      "houseNumber": "117",
+      "age": 43,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 408,
+      "epicNumber": "XOL1328509",
+      "name": "ସ୍ବନର୍ଲତା ନାୟକ ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ପସର୍ୁରାମ ନାୟକ",
+      "houseNumber": "୧୧୭",
+      "age": 39,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 409,
+      "epicNumber": "KRK2074037",
+      "name": "ପଶର୍ୁରାମ ନାୟକ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "େମାହନ ନାୟକ",
+      "houseNumber": "117",
+      "age": 38,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 410,
+      "epicNumber": "KRK2073898",
+      "name": "ପ୍ର ଭାତୀ ନାୟକ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ନୀଳମଣି ନାୟକ",
+      "houseNumber": "118",
+      "age": 48,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 411,
+      "epicNumber": "XOL1294578",
+      "name": "ଶିଶୁେଦବ ନାୟକ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ନିଳମଣି ନାୟକ",
+      "houseNumber": "118",
+      "age": 24,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 412,
+      "epicNumber": "KRK2074565",
+      "name": "ସତ୍ୟପ୍ରି ୟ ନାୟକ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ପୂଣ୍ଣର୍ ଚନ୍ଦ୍ର ନାୟକ",
+      "houseNumber": "119",
+      "age": 47,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 413,
+      "epicNumber": "XOL1025378",
+      "name": "ଅମିଷା ନାୟକ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ସତ୍ୟପ୍ରି ୟ ନାୟକ",
+      "houseNumber": "୧୧୯",
+      "age": 32,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 414,
+      "epicNumber": "KRK2074003",
+      "name": "ଭାନି େବେହରା",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ବ୍ରହ୍ମ ଚାରି େବେହରା",
+      "houseNumber": "120",
+      "age": 51,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 415,
+      "epicNumber": "KRK2074417",
+      "name": "ଜହ୍ନ ପଲାଇ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ରବିନ୍ଦ୍ର ପଲାଇ",
+      "houseNumber": "121",
+      "age": 50,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 416,
+      "epicNumber": "KRK2074599",
+      "name": "କବିକାର ପଲାଇ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ମଧୁ ପଲାଇ",
+      "houseNumber": "121",
+      "age": 44,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 417,
+      "epicNumber": "KRK2073864",
+      "name": "ରଙ୍କ ନିଧି ପଲାଇ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "କଣ୍ଡୁରୀ ପଲାଇ",
+      "houseNumber": "122",
+      "age": 49,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 418,
+      "epicNumber": "XOL1106376",
+      "name": "ପ୍ରି ୟରଞ୍ଜ ନ ପଲାଇ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ରଙ୍କା ନିଧି ପଲାଇ",
+      "houseNumber": "୧୨୨",
+      "age": 26,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 419,
+      "epicNumber": "XOL1460922",
+      "name": "ସ୍ବାତୀେଶ୍ବତାଲିନି ପରିଡା",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ପ୍ରି ୟାରଂଜନ ପଲାଇ",
+      "houseNumber": "122",
+      "age": 25,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 420,
+      "epicNumber": "XOL1406644",
+      "name": "ଲିଙ୍କ ନ ପାଲାଇ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ରଙ୍କ ନିଧି ପଲାଇ",
+      "houseNumber": "122",
+      "age": 22,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 421,
+      "epicNumber": "KRK2073997",
+      "name": "ବିଜୟ ପାଣି",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ପାଣ୍ଡ ବ ପାଣି",
+      "houseNumber": "124",
+      "age": 47,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 422,
+      "epicNumber": "KRK2074524",
+      "name": "ଅେଶାକ କୁମାର ପାଣୀ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ପାଣ୍ଡ ବ ପାଣି",
+      "houseNumber": "124",
+      "age": 43,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 423,
+      "epicNumber": "XOL1612977",
+      "name": "ବିସ୍ମ ୟ ପାଣି",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ବିଜୟ ପାଣି",
+      "houseNumber": "124",
+      "age": 21,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 424,
+      "epicNumber": "KRK2074052",
+      "name": "ସ୍ବଣ୍ଣର୍ ଲତା େବେହରା",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ସୁେରନ୍ଦ୍ର େବେହରା",
+      "houseNumber": "125",
+      "age": 47,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 425,
+      "epicNumber": "KRK2073880",
+      "name": "ସୁଶିଲ କୁମାର େବେହରା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "େଗାଲଖ େବେହରା",
+      "houseNumber": "125",
+      "age": 44,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 426,
+      "epicNumber": "XOL0379206",
+      "name": "ସୀମା େବେହରା",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ଶୁଶିଳ କୁମାର େବେହରା",
+      "houseNumber": "125",
+      "age": 36,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 427,
+      "epicNumber": "KRK2074227",
+      "name": "ଜଗବନ୍ଧୁ ମହାପାତ୍ର",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଶଙ୍କ ର ମହାପାତ୍ର",
+      "houseNumber": "127",
+      "age": 49,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 428,
+      "epicNumber": "KRK2074482",
+      "name": "ଦିେଲଶ୍ବର ମହାପାତ୍ର",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଶଙ୍କ ର ମହାପାତ୍ର",
+      "houseNumber": "127",
+      "age": 45,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 429,
+      "epicNumber": "KRK2073872",
+      "name": "ବିଳାସିନୀ ନାୟକ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ଗଂଗାଧର ମହାପାତ୍ର",
+      "houseNumber": "129",
+      "age": 82,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 430,
+      "epicNumber": "KRK2073955",
+      "name": "ମାନସ କୁମାର ମହାପାତ୍ର",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଗଂଗାଧର ମହାପାତ୍ର",
+      "houseNumber": "129",
+      "age": 47,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 431,
+      "epicNumber": "XOL0682138",
+      "name": "ସୁଜାତା ମହାପାତକା",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ମାନଶ ମହାପାତକା",
+      "houseNumber": "129",
+      "age": 33,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 432,
+      "epicNumber": "KRK2073823",
+      "name": "ପୁଷ୍ପଞ୍ଜ ଳୀ ମହାପାତ୍ର",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ଜଟକିେଶାର ମହାପାତ୍ର",
+      "houseNumber": "130",
+      "age": 49,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 433,
+      "epicNumber": "KRK2073591",
+      "name": "ଯୁଗଳ େଭାଳ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "କଣ୍ଡୁରୀ େଭାଳ",
+      "houseNumber": "131",
+      "age": 50,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 434,
+      "epicNumber": "KRK2073781",
+      "name": "ଲକ୍ଷ୍ମୀପ୍ର ୀ ୟା େଭାଳ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ଯୁଗଳ େଭାଳ",
+      "houseNumber": "131",
+      "age": 49,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 435,
+      "epicNumber": "XOL1460385",
+      "name": "କୃଷ୍ଣ େଭାଳ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଜୁଗଳ େଭାଳ",
+      "houseNumber": "131",
+      "age": 21,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 436,
+      "epicNumber": "KRK2074300",
+      "name": "ବିରଞ୍ଚି ନାରାୟଣ ସାହୁ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଭିକାରୀ ସାହୁ",
+      "houseNumber": "132",
+      "age": 43,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 437,
+      "epicNumber": "KRK2073559",
+      "name": "ରାଜ କିେଶାର େଲଙ୍କା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଜୟକୃଷ୍ଣ େଲଙ୍କା",
+      "houseNumber": "133",
+      "age": 51,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 438,
+      "epicNumber": "KRK2073609",
+      "name": "ମମତା େଲଙ୍କ ା",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ରାଜକିେଶାର େଲଙ୍କ ା",
+      "houseNumber": "133",
+      "age": 47,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 439,
+      "epicNumber": "XOL0467126",
+      "name": "କମଳା େଲଙ୍କା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ବିଶ୍ବମ୍ବ ର େଲଙ୍କା",
+      "houseNumber": "133",
+      "age": 40,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 440,
+      "epicNumber": "XOL1502624",
+      "name": "ରଣଜିତ େଲଙ୍କା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଭ୍ର ମରବର େଲଙ୍କା",
+      "houseNumber": "134",
+      "age": 59,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 441,
+      "epicNumber": "KRK2074532",
+      "name": "ରତ୍ନ ମଣି େଲଙ୍କ ା",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ଶରତ କୁମାର େଲଙ୍କା",
+      "houseNumber": "134",
+      "age": 49,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 442,
+      "epicNumber": "KRK2074318",
+      "name": "ସୁଶାନ୍ତ କୁମାର େଲଙ୍କା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଗଦାଧର େଲଙ୍କା",
+      "houseNumber": "134",
+      "age": 43,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 443,
+      "epicNumber": "XOL0914820",
+      "name": "ରଶି୍ମ ରଞ୍ଜ ନ େଲଙ୍କା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ରଞ୍ଜି ତ େଲଙ୍କ ା",
+      "houseNumber": "134",
+      "age": 30,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 444,
+      "epicNumber": "XOL1468875",
+      "name": "ଲିପସା ପ୍ରି ୟଦଶର୍ଈନି େଲଙ୍କ ା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ରଂଜିତ େଲଙ୍କ ା",
+      "houseNumber": "134",
+      "age": 21,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 445,
+      "epicNumber": "KRK2073641",
+      "name": "ମାଗୁଣି ପରିଡା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଲକ୍ଷ୍ମ ଣ ପରିଡା",
+      "houseNumber": "135",
+      "age": 61,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 446,
+      "epicNumber": "KRK2073658",
+      "name": "ବାଳି ପରିଡା",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ରତ୍ନା କର ପରିଡା",
+      "houseNumber": "135",
+      "age": 49,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 447,
+      "epicNumber": "XOL0891069",
+      "name": "କଳ୍ପ ନା ପରିଡା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ମାଗୁଣି ପରିଡା",
+      "houseNumber": "135",
+      "age": 29,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 448,
+      "epicNumber": "XOL1373257",
+      "name": "ଚିନ୍ମୟ ପରିଡ଼ ା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ମାଗୁଣି ପରିଡ଼ା",
+      "houseNumber": "135",
+      "age": 25,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 449,
+      "epicNumber": "XOL1373208",
+      "name": "ସସ୍ମି ତା ପରିଡ଼ା",
+      "relationLabel": "ମାତାଙ୍କ ନାମ",
+      "relationName": "ବାଳି ପରିଡ଼ା",
+      "houseNumber": "135",
+      "age": 24,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 450,
+      "epicNumber": "KRK2073849",
+      "name": "ବଳଭଦ୍ର ପରିଡା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ନବଘନ ପରିଡା",
+      "houseNumber": "136",
+      "age": 41,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 451,
+      "epicNumber": "KRK2073666",
+      "name": "ବିମଳା ପରିଡା",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ପ୍ର ଭାକର ପରିଡା",
+      "houseNumber": "137",
+      "age": 65,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 452,
+      "epicNumber": "KRK2074359",
+      "name": "େକୖଳାସ ପରିଡା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ପ୍ର ଭାକର ପରିଡା",
+      "houseNumber": "137",
+      "age": 44,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 453,
+      "epicNumber": "KRK2073906",
+      "name": "କାମେଦବ ନାୟକ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "େକୖଳାସ ନାୟକ",
+      "houseNumber": "138",
+      "age": 48,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 454,
+      "epicNumber": "KRK2074383",
+      "name": "କମା ନାୟକ",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ସୁେରନ୍ଦ୍ର ନାୟକ",
+      "houseNumber": "140",
+      "age": 47,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 455,
+      "epicNumber": "XOL0351205",
+      "name": "ସେନ୍ତା ଷ ପାଇକରା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "େଗାବିନ୍ଦ ପାଇକରାୟ",
+      "houseNumber": "141",
+      "age": 44,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 456,
+      "epicNumber": "XOL0351197",
+      "name": "ସ୍ବଣ୍ଣର୍ ଲତା ପାଇକରା",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ସେନ୍ତା ଷ ପାଇକରା",
+      "houseNumber": "141",
+      "age": 43,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 457,
+      "epicNumber": "XOL1464247",
+      "name": "ଗେଣଶ ପାଇକରାୟ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ସେନ୍ତା ଷ ପାଇକରାୟ",
+      "houseNumber": "141",
+      "age": 21,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 458,
+      "epicNumber": "XOL1328434",
+      "name": "େମାନାଲିସା ପରିଡ଼ା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଦାଶରଥି ପରିଡା",
+      "houseNumber": "୧୮୦",
+      "age": 24,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 459,
+      "epicNumber": "XOL1391135",
+      "name": "ଶୁଭଶ୍ରୀ ସାହୁ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ରାଜ କିେଶାର ସାହୁ",
+      "houseNumber": "357",
+      "age": 22,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 460,
+      "epicNumber": "XOL1649839",
+      "name": "ରୁଦ୍ର ପ୍ର ସାଦ େବେହରା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "େକାଠାରୀ େବେହରା",
+      "houseNumber": "ବଡବନ୍ଧ େକରା",
+      "age": 20,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 461,
+      "epicNumber": "XOL1640085",
+      "name": "ବାନାମ୍ବ ର ପ୍ର ଧାନ",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଶ୍ୟା ମ ପ୍ର ଧାନ",
+      "houseNumber": "ବ୍ରହ୍ମ ଗିରି",
+      "age": 87,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 462,
+      "epicNumber": "XOL1629021",
+      "name": "ଲକ୍ଷ୍ମୀ ଧର ପାଣି",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ଶ୍ର ୀ ବତ୍ସ ପାଣି",
+      "houseNumber": "ବ୍ରହ୍ମ ଗିରି",
+      "age": 82,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 463,
+      "epicNumber": "XOL1581289",
+      "name": "ନୟନା େଭାଳା",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "ଗିରିଧାରୀ",
+      "houseNumber": "ବ୍ରହ୍ମ ଗିରି",
+      "age": 67,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 464,
+      "epicNumber": "XOL1630862",
+      "name": "କୁନି େବେହରା",
+      "relationLabel": "ସ୍ଵା ମୀଙ୍କ ନାମ",
+      "relationName": "େଦୖତାରୀ େବେହରା",
+      "houseNumber": "ବ୍ରହ୍ମ ଗିରି",
+      "age": 67,
+      "gender": "ସ୍ତ୍ର ୀ"
+    },
+    {
+      "serialNumber": 465,
+      "epicNumber": "XOL1636943",
+      "name": "ତିଳତମା େଭାଳା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ନନ୍ଦ ପ୍ର ଧାନ",
+      "houseNumber": "ବ୍ରହ୍ମ ଗିରି",
+      "age": 67,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 466,
+      "epicNumber": "XOL1609593",
+      "name": "ଅେଲଖ େବେହରା",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ସହେଦବ େବେହରା",
+      "houseNumber": "ବ୍ରହ୍ମ ଗିରି",
+      "age": 66,
+      "gender": "ପୁରୁଷ"
+    },
+    {
+      "serialNumber": 467,
+      "epicNumber": "XOL1630987",
+      "name": "ଅଜୟ ପାଣି",
+      "relationLabel": "ପିତାଙ୍କ ନାମ",
+      "relationName": "ରଘୁନାଥ ପାଣି",
+      "houseNumber": "ବ୍ରହ୍ମ ଗିରି",
+      "age": 66,
+      "gender": "ପୁରୁଷ"
+    }
+  ]
+}

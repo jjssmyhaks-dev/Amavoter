@@ -217,6 +217,16 @@ test('Release 1 MVP API workflow', async (t) => {
     assert.equal(record173.status, 200);
     assert.equal(record173.body.data.pagination.total, 1);
     assert.equal(record173.body.data.items[0].electoralRoll.partNumber, 173);
+
+    const sanabandhakera = await request(base, '/records?villageId=puri-village-409965&limit=5', { cookie: adminCookie });
+    assert.equal(sanabandhakera.status, 200);
+    assert.equal(sanabandhakera.body.data.pagination.total, 813);
+    assert.equal(sanabandhakera.body.data.items[0].electoralRoll.partNumber, 175);
+
+    const badabandhakera = await request(base, '/records?villageId=puri-village-409964&limit=5', { cookie: adminCookie });
+    assert.equal(badabandhakera.status, 200);
+    assert.equal(badabandhakera.body.data.pagination.total, 467);
+    assert.equal(badabandhakera.body.data.items[0].electoralRoll.partNumber, 177);
   });
 
   await t.test('Indian states, Odisha districts, and village Excel export with empty Booth column', async () => {

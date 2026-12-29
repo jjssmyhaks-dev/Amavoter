@@ -255,7 +255,17 @@ export default function Records({ user, notify }) {
 
   const [filters, setFilters] = useState({ search: '', stateId: '', districtId: '', blockId: '', panchayatId: '', villageId: '', status: '', dateFrom: '', dateTo: '' });
   const [page, setPage] = useState(1);
-  const records = useAsync(() => api(`/records${queryString({ ...filters, page, limit: 10 })}`), [filters, page]);
+  const allFiltersSelected = Boolean(
+    filters.stateId &&
+    filters.districtId &&
+    filters.blockId &&
+    filters.panchayatId &&
+    filters.villageId
+  );
+  const records = useAsync(
+    () => (allFiltersSelected ? api(`/records${queryString({ ...filters, page, limit: 10 })}`) : Promise.resolve(null)),
+    [allFiltersSelected, filters, page]
+  );
   const [modal, setModal] = useState(null);
   const [selected, setSelected] = useState(null);
   const [exporting, setExporting] = useState(false);
@@ -328,7 +338,7 @@ export default function Records({ user, notify }) {
       title="Administrative records"
       description="Create, find and maintain permitted village administrative records."
       actions={<>
-        <Button variant="secondary" icon="download" onClick={handleExportExcel} disabled={exporting || records.loading}>
+        <Button variant="secondary" icon="download" onClick={handleExportExcel} disabled={!allFiltersSelected || exporting || records.loading} title={allFiltersSelected ? 'Download village records as Excel' : 'Select State, District, Block, Gram Panchayat, and Village first'}>
           {exporting ? 'Exporting…' : 'Download Excel'}
         </Button>
         {user.role === 'super_admin' && <Button variant="secondary" icon="download" onClick={() => setModal('import')}>Import electoral-roll PDF</Button>}
@@ -339,23 +349,23 @@ export default function Records({ user, notify }) {
       <div className="filter-grid">
         <div className="search-input filter-search"><Icon name="search" size={18} /><input value={filters.search} onChange={(event) => updateFilter('search', event.target.value)} placeholder="Search reference or name…" aria-label="Search records" /></div>
         <select value={filters.stateId} onChange={(event) => updateFilter('stateId', event.target.value)} aria-label="Filter by state">
-          <option value="">All Indian states</option>
+          <option value="">Select state</option>
           {hierarchy.states.map((item) => <option key={item.id} value={item.id}>{item.name}</option>)}
         </select>
         <select value={filters.districtId} onChange={(event) => updateFilter('districtId', event.target.value)} aria-label="Filter by district" disabled={!isOdishaSelected}>
-          <option value="">{isOdishaSelected ? 'Odisha districts' : 'Odisha only'}</option>
+          <option value="">{isOdishaSelected ? 'Select district' : 'Odisha only'}</option>
           {districtOptions.map((item) => <option key={item.id} value={item.id}>{item.name}</option>)}
         </select>
         <select value={filters.blockId} onChange={(event) => updateFilter('blockId', event.target.value)} aria-label="Filter by block" disabled={!blockOptions.length}>
-          <option value="">{blockOptions.length ? 'Puri blocks' : 'No blocks'}</option>
+          <option value="">{blockOptions.length ? 'Select block' : 'No blocks'}</option>
           {blockOptions.map((item) => <option key={item.id} value={item.id}>{item.name}</option>)}
         </select>
         <select value={filters.panchayatId} onChange={(event) => updateFilter('panchayatId', event.target.value)} aria-label="Filter by Gram Panchayat" disabled={!panchayatOptions.length}>
-          <option value="">{panchayatOptions.length ? 'All Gram Panchayats' : 'No Panchayats'}</option>
+          <option value="">{panchayatOptions.length ? 'Select Gram Panchayat' : 'No Panchayats'}</option>
           {panchayatOptions.map((item) => <option key={item.id} value={item.id}>{item.name}</option>)}
         </select>
         <select value={filters.villageId} onChange={(event) => updateFilter('villageId', event.target.value)} aria-label="Filter by village" disabled={!villageOptions.length}>
-          <option value="">{villageOptions.length ? 'All villages' : 'No villages'}</option>
+          <option value="">{villageOptions.length ? 'Select village' : 'No villages'}</option>
           {villageOptions.map((item) => <option key={item.id} value={item.id}>{item.name}</option>)}
         </select>
         <select value={filters.status} onChange={(event) => updateFilter('status', event.target.value)} aria-label="Filter by status"><option value="">Any status</option><option value="ACTIVE">Active</option><option value="REVIEW">Review</option><option value="DEACTIVATED">Deactivated</option></select>
@@ -363,7 +373,11 @@ export default function Records({ user, notify }) {
       </div>
       <details className="date-filters"><summary><Icon name="filter" size={15} /> Date range</summary><div><label>From <input type="date" value={filters.dateFrom} onChange={(event) => updateFilter('dateFrom', event.target.value)} /></label><label>To <input type="date" value={filters.dateTo} onChange={(event) => updateFilter('dateTo', event.target.value)} /></label></div></details>
     </section>
-    <section className="panel table-panel"><div className="table-caption"><strong>Record register</strong><span>{pagination?.total || 0} authorized records</span></div>{records.loading ? <Loading label="Searching records…" /> : records.error ? <ErrorState message={records.error} onRetry={records.reload} /> : items.length ? <><div className="table-scroll"><table><thead><tr><th>Reference / name</th><th>Village</th><th>Panchayat</th><th>Status</th><th>Last updated</th><th className="align-right">Actions</th></tr></thead><tbody>{items.map((record) => <tr key={record.id}><td><div className="record-name-cell"><strong>{record.reference}</strong><span>{record.name}{record.duplicateFlag && <span className="duplicate-dot" title="Possible duplicate" />}</span></div></td><td><strong className="table-primary">{record.villageName}</strong><small className="table-secondary">{record.districtName}</small></td><td>{record.panchayatName}<small className="table-secondary">{record.blockName}</small></td><td><StatusBadge status={record.status} /></td><td className="muted">{formatDate(record.updatedAt)}</td><td className="align-right"><div className="row-actions"><IconButton icon="eye" label={`View ${record.reference}`} onClick={() => { setSelected(record); setModal('view'); }} />{canEdit && <IconButton icon="edit" label={`Edit ${record.reference}`} onClick={() => openEdit(record)} />}</div></td></tr>)}</tbody></table></div><Pagination pagination={pagination} onPage={setPage} /></> : <EmptyState icon="records" title="No records found" description="Try adjusting your filters or add a new authorized record." action={<Button icon="plus" onClick={openCreate}>Add record</Button>} />}</section>
+    {allFiltersSelected ? (
+      <section className="panel table-panel"><div className="table-caption"><strong>Record register</strong><span>{pagination?.total || 0} authorized records</span></div>{records.loading ? <Loading label="Searching records…" /> : records.error ? <ErrorState message={records.error} onRetry={records.reload} /> : items.length ? <><div className="table-scroll"><table><thead><tr><th>Reference / name</th><th>Village</th><th>Panchayat</th><th>Status</th><th>Last updated</th><th className="align-right">Actions</th></tr></thead><tbody>{items.map((record) => <tr key={record.id}><td><div className="record-name-cell"><strong>{record.reference}</strong><span>{record.name}{record.duplicateFlag && <span className="duplicate-dot" title="Possible duplicate" />}</span></div></td><td><strong className="table-primary">{record.villageName}</strong><small className="table-secondary">{record.districtName}</small></td><td>{record.panchayatName}<small className="table-secondary">{record.blockName}</small></td><td><StatusBadge status={record.status} /></td><td className="muted">{formatDate(record.updatedAt)}</td><td className="align-right"><div className="row-actions"><IconButton icon="eye" label={`View ${record.reference}`} onClick={() => { setSelected(record); setModal('view'); }} />{canEdit && <IconButton icon="edit" label={`Edit ${record.reference}`} onClick={() => openEdit(record)} />}</div></td></tr>)}</tbody></table></div><Pagination pagination={pagination} onPage={setPage} /></> : <EmptyState icon="records" title="No records found" description="Try adjusting your filters or add a new authorized record." action={<Button icon="plus" onClick={openCreate}>Add record</Button>} />}</section>
+    ) : (
+      <section className="panel table-panel"><EmptyState icon="filter" title="Select all location options" description="Choose State, District, Block, Gram Panchayat, and Village above to view the record register and download the Excel file." /></section>
+    )}
     <div className="inline-note"><Icon name="shield" size={16} /> Duplicate candidates are marked for review. Corrections and deletions always require an approval workflow. Excel exports include an empty Booth column for later entry.</div>
     {modal === 'create' && <RecordForm hierarchy={hierarchy} onClose={closeModal} onSaved={saved} notify={notify} />}
     {modal === 'import' && <ElectoralRollImport onClose={closeModal} onSaved={saved} notify={notify} />}
