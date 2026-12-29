@@ -5,6 +5,7 @@ const cookieParser = require('cookie-parser');
 const helmet = require('helmet');
 const rateLimitModule = require('express-rate-limit');
 const { createDatabase, seedDatabase } = require('./db');
+const { wrapSqlite, wrapPostgres, isPostgresUrl, createPostgresPool, mapDbError } = require('./db-adapter');
 const { HttpError } = require('./helpers');
 const { newRequestId: makeRequestId } = require('./auth');
 const authRoutes = require('./routes/auth');
@@ -19,10 +20,20 @@ const boothRoutes = require('./routes/booths');
 const rateLimit = rateLimitModule.rateLimit || rateLimitModule;
 
 function createApp({ db = null } = {}) {
-  const database = db || createDatabase();
-  if (!db) seedDatabase(database);
+  let database;
+  if (db) {
+    database = typeof db.all === 'function' ? db : wrapSqlite(db);
+  } else if (isPostgresUrl(process.env.DATABASE_URL)) {
+    database = wrapPostgres(createPostgresPool(process.env.DATABASE_URL));
+  } else {
+    const sqliteDb = createDatabase();
+    seedDatabase(sqliteDb);
+    database = wrapSqlite(sqliteDb);
+  }
+
   const app = express();
   app.locals.db = database;
+  app.set('trust proxy', 1);
   app.disable('x-powered-by');
   app.use(helmet({
     contentSecurityPolicy: process.env.NODE_ENV === 'production' ? {
@@ -61,7 +72,7 @@ function createApp({ db = null } = {}) {
   app.use('/api/v1', apiLimiter);
 
   app.get('/api/health', (req, res) => {
-    res.json({ success: true, data: { status: 'ok', database: 'sqlite', timestamp: new Date().toISOString() } });
+    res.json({ success: true, data: { status: 'ok', database: database.dialect, timestamp: new Date().toISOString() } });
   });
   app.use('/api/v1/auth', authRoutes);
   app.use('/api/v1', geographyRoutes);
@@ -75,7 +86,7 @@ function createApp({ db = null } = {}) {
   app.use('/api', (req, res, next) => next(new HttpError(404, 'NOT_FOUND', 'API endpoint not found')));
 
   const clientDist = path.join(__dirname, '..', 'client', 'dist');
-  if (fs.existsSync(clientDist)) {
+  if (!process.env.VERCEL && fs.existsSync(clientDist)) {
     app.use(express.static(clientDist));
     app.get('*', (req, res) => res.sendFile(path.join(clientDist, 'index.html')));
   }
@@ -86,14 +97,15 @@ function createApp({ db = null } = {}) {
     let code = error.code || 'INTERNAL_ERROR';
     let message = error.message || 'Something went wrong';
     let details = error.details || [];
+    const mapped = mapDbError(error);
     if (error instanceof SyntaxError && error.status === 400 && 'body' in error) {
       status = 400;
       code = 'VALIDATION_ERROR';
       message = 'Invalid JSON request body';
-    } else if (typeof error.code === 'string' && error.code.startsWith('SQLITE_CONSTRAINT')) {
-      status = error.code.includes('FOREIGNKEY') ? 400 : 409;
-      code = error.code.includes('FOREIGNKEY') ? 'VALIDATION_ERROR' : 'DUPLICATE_ENTRY';
-      message = error.code.includes('FOREIGNKEY') ? 'A related record is missing or invalid' : 'A record with these details already exists';
+    } else if (mapped) {
+      status = mapped.status;
+      code = mapped.code;
+      message = mapped.message;
       details = [];
     } else if (status >= 500) {
       console.error(`[${req.id}]`, error);

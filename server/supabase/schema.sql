@@ -1,6 +1,6 @@
 -- AMA Voter PostgreSQL Schema for Supabase
 -- Run this in Supabase SQL Editor (Project -> SQL Editor -> New query)
--- Matches the SQLite schema in server/db.js
+-- Matches server/db.js with identical column types and semantics so all API queries run unchanged.
 
 CREATE TABLE IF NOT EXISTS users (
   id TEXT PRIMARY KEY,
@@ -10,36 +10,36 @@ CREATE TABLE IF NOT EXISTS users (
   password_hash TEXT NOT NULL,
   role TEXT NOT NULL CHECK (role IN ('super_admin', 'block_admin', 'panchayat_admin', 'village_coordinator', 'data_operator', 'reporting_user')),
   status TEXT NOT NULL DEFAULT 'ACTIVE' CHECK (status IN ('ACTIVE', 'SUSPENDED')),
-  scope JSONB NOT NULL DEFAULT '{}'::jsonb,
+  scope TEXT NOT NULL DEFAULT '{}',
   failed_attempts INTEGER NOT NULL DEFAULT 0,
-  locked_until TIMESTAMPTZ,
-  created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
-  updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+  locked_until TEXT,
+  created_at TEXT NOT NULL,
+  updated_at TEXT NOT NULL
 );
 
 CREATE TABLE IF NOT EXISTS sessions (
   token_hash TEXT PRIMARY KEY,
   user_id TEXT NOT NULL REFERENCES users(id) ON DELETE CASCADE,
-  expires_at TIMESTAMPTZ NOT NULL,
-  created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+  expires_at TEXT NOT NULL,
+  created_at TEXT NOT NULL
 );
 
 CREATE TABLE IF NOT EXISTS password_resets (
   id TEXT PRIMARY KEY,
   user_id TEXT NOT NULL REFERENCES users(id) ON DELETE CASCADE,
   token_hash TEXT NOT NULL UNIQUE,
-  expires_at TIMESTAMPTZ NOT NULL,
-  used_at TIMESTAMPTZ,
-  created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+  expires_at TEXT NOT NULL,
+  used_at TEXT,
+  created_at TEXT NOT NULL
 );
 
 CREATE TABLE IF NOT EXISTS states (
   id TEXT PRIMARY KEY,
   name TEXT NOT NULL UNIQUE,
   code TEXT NOT NULL UNIQUE,
-  active BOOLEAN NOT NULL DEFAULT TRUE,
-  created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
-  updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+  active INTEGER NOT NULL DEFAULT 1,
+  created_at TEXT NOT NULL,
+  updated_at TEXT NOT NULL
 );
 
 CREATE TABLE IF NOT EXISTS districts (
@@ -47,9 +47,9 @@ CREATE TABLE IF NOT EXISTS districts (
   state_id TEXT NOT NULL REFERENCES states(id) ON DELETE RESTRICT,
   name TEXT NOT NULL,
   code TEXT NOT NULL UNIQUE,
-  active BOOLEAN NOT NULL DEFAULT TRUE,
-  created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
-  updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+  active INTEGER NOT NULL DEFAULT 1,
+  created_at TEXT NOT NULL,
+  updated_at TEXT NOT NULL,
   UNIQUE(state_id, name)
 );
 
@@ -58,9 +58,9 @@ CREATE TABLE IF NOT EXISTS blocks (
   district_id TEXT NOT NULL REFERENCES districts(id) ON DELETE RESTRICT,
   name TEXT NOT NULL,
   code TEXT NOT NULL UNIQUE,
-  active BOOLEAN NOT NULL DEFAULT TRUE,
-  created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
-  updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+  active INTEGER NOT NULL DEFAULT 1,
+  created_at TEXT NOT NULL,
+  updated_at TEXT NOT NULL,
   UNIQUE(district_id, name)
 );
 
@@ -69,9 +69,9 @@ CREATE TABLE IF NOT EXISTS panchayats (
   block_id TEXT NOT NULL REFERENCES blocks(id) ON DELETE RESTRICT,
   name TEXT NOT NULL,
   code TEXT NOT NULL UNIQUE,
-  active BOOLEAN NOT NULL DEFAULT TRUE,
-  created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
-  updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+  active INTEGER NOT NULL DEFAULT 1,
+  created_at TEXT NOT NULL,
+  updated_at TEXT NOT NULL,
   UNIQUE(block_id, name)
 );
 
@@ -80,9 +80,9 @@ CREATE TABLE IF NOT EXISTS villages (
   panchayat_id TEXT NOT NULL REFERENCES panchayats(id) ON DELETE RESTRICT,
   name TEXT NOT NULL,
   code TEXT NOT NULL UNIQUE,
-  active BOOLEAN NOT NULL DEFAULT TRUE,
-  created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
-  updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+  active INTEGER NOT NULL DEFAULT 1,
+  created_at TEXT NOT NULL,
+  updated_at TEXT NOT NULL
 );
 
 CREATE TABLE IF NOT EXISTS polling_areas (
@@ -91,9 +91,9 @@ CREATE TABLE IF NOT EXISTS polling_areas (
   name TEXT NOT NULL,
   code TEXT NOT NULL UNIQUE,
   leader_id TEXT NOT NULL REFERENCES users(id) ON DELETE RESTRICT,
-  active BOOLEAN NOT NULL DEFAULT TRUE,
-  created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
-  updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+  active INTEGER NOT NULL DEFAULT 1,
+  created_at TEXT NOT NULL,
+  updated_at TEXT NOT NULL,
   UNIQUE(village_id, name)
 );
 
@@ -104,10 +104,10 @@ CREATE TABLE IF NOT EXISTS administrative_records (
   village_id TEXT NOT NULL REFERENCES villages(id) ON DELETE RESTRICT,
   status TEXT NOT NULL DEFAULT 'ACTIVE' CHECK (status IN ('ACTIVE', 'REVIEW', 'DEACTIVATED')),
   source TEXT NOT NULL DEFAULT 'Manual entry',
-  duplicate_flag BOOLEAN NOT NULL DEFAULT FALSE,
+  duplicate_flag INTEGER NOT NULL DEFAULT 0,
   created_by TEXT NOT NULL REFERENCES users(id) ON DELETE RESTRICT,
-  created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
-  updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+  created_at TEXT NOT NULL,
+  updated_at TEXT NOT NULL
 );
 
 CREATE TABLE IF NOT EXISTS contact_details (
@@ -117,11 +117,11 @@ CREATE TABLE IF NOT EXISTS contact_details (
   email TEXT,
   preferred_channel TEXT NOT NULL DEFAULT 'none',
   consent_status TEXT NOT NULL DEFAULT 'NOT_GIVEN' CHECK (consent_status IN ('NOT_GIVEN', 'GIVEN', 'WITHDRAWN')),
-  consent_date TIMESTAMPTZ,
+  consent_date TEXT,
   purpose TEXT,
-  opted_out BOOLEAN NOT NULL DEFAULT FALSE,
-  created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
-  updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+  opted_out INTEGER NOT NULL DEFAULT 0,
+  created_at TEXT NOT NULL,
+  updated_at TEXT NOT NULL
 );
 
 CREATE TABLE IF NOT EXISTS electoral_roll_details (
@@ -145,7 +145,7 @@ CREATE TABLE IF NOT EXISTS consent_records (
   purpose TEXT NOT NULL,
   evidence TEXT,
   created_by TEXT NOT NULL REFERENCES users(id) ON DELETE RESTRICT,
-  created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+  created_at TEXT NOT NULL
 );
 
 CREATE TABLE IF NOT EXISTS correction_requests (
@@ -154,7 +154,7 @@ CREATE TABLE IF NOT EXISTS correction_requests (
   details TEXT NOT NULL,
   status TEXT NOT NULL DEFAULT 'PENDING' CHECK (status IN ('PENDING', 'APPROVED', 'REJECTED')),
   requested_by TEXT NOT NULL REFERENCES users(id) ON DELETE RESTRICT,
-  created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+  created_at TEXT NOT NULL
 );
 
 CREATE TABLE IF NOT EXISTS deletion_requests (
@@ -163,7 +163,7 @@ CREATE TABLE IF NOT EXISTS deletion_requests (
   reason TEXT NOT NULL,
   status TEXT NOT NULL DEFAULT 'PENDING' CHECK (status IN ('PENDING', 'APPROVED', 'REJECTED')),
   requested_by TEXT NOT NULL REFERENCES users(id) ON DELETE RESTRICT,
-  created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+  created_at TEXT NOT NULL
 );
 
 CREATE TABLE IF NOT EXISTS audit_logs (
@@ -172,9 +172,9 @@ CREATE TABLE IF NOT EXISTS audit_logs (
   action TEXT NOT NULL,
   entity_type TEXT NOT NULL,
   entity_id TEXT,
-  details JSONB NOT NULL DEFAULT '{}'::jsonb,
+  details TEXT NOT NULL DEFAULT '{}',
   ip_address TEXT,
-  created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+  created_at TEXT NOT NULL
 );
 
 CREATE TABLE IF NOT EXISTS notifications (
@@ -182,8 +182,8 @@ CREATE TABLE IF NOT EXISTS notifications (
   user_id TEXT NOT NULL REFERENCES users(id) ON DELETE CASCADE,
   title TEXT NOT NULL,
   message TEXT NOT NULL,
-  read_at TIMESTAMPTZ,
-  created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+  read_at TEXT,
+  created_at TEXT NOT NULL
 );
 
 CREATE TABLE IF NOT EXISTS civic_issues (
@@ -194,8 +194,8 @@ CREATE TABLE IF NOT EXISTS civic_issues (
   description TEXT NOT NULL,
   status TEXT NOT NULL DEFAULT 'NEW' CHECK (status IN ('NEW', 'ASSIGNED', 'IN_PROGRESS', 'RESOLVED', 'CLOSED')),
   created_by TEXT NOT NULL REFERENCES users(id) ON DELETE RESTRICT,
-  created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
-  updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+  created_at TEXT NOT NULL,
+  updated_at TEXT NOT NULL
 );
 
 CREATE TABLE IF NOT EXISTS issue_status_history (
@@ -204,10 +204,9 @@ CREATE TABLE IF NOT EXISTS issue_status_history (
   status TEXT NOT NULL,
   comment TEXT,
   changed_by TEXT NOT NULL REFERENCES users(id) ON DELETE RESTRICT,
-  created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+  created_at TEXT NOT NULL
 );
 
--- Indexes
 CREATE INDEX IF NOT EXISTS idx_districts_state ON districts(state_id);
 CREATE INDEX IF NOT EXISTS idx_blocks_district ON blocks(district_id);
 CREATE INDEX IF NOT EXISTS idx_panchayats_block ON panchayats(block_id);

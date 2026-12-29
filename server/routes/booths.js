@@ -65,17 +65,17 @@ function serializeBooth(row) {
   };
 }
 
-function findBooth(db, user, boothId) {
-  const row = db.prepare(`SELECT ${boothSelect} ${boothFrom} WHERE pa.id = ?`).get(boothId);
+async function findBooth(db, user, boothId) {
+  const row = await db.get(`SELECT ${boothSelect} ${boothFrom} WHERE pa.id = ?`, [boothId]);
   if (!row) throw new HttpError(404, 'NOT_FOUND', 'Voting booth not found');
   const scope = scopeCondition(user);
-  const allowed = db.prepare(`SELECT pa.id ${boothFrom} WHERE pa.id = ? AND ${scope.sql}`).get(boothId, ...scope.params);
+  const allowed = await db.get(`SELECT pa.id ${boothFrom} WHERE pa.id = ? AND ${scope.sql}`, [boothId, ...scope.params]);
   if (!allowed) throw new HttpError(403, 'FORBIDDEN', 'You do not have access to this voting booth');
   return row;
 }
 
-function validateLeader(db, leaderId) {
-  const leader = db.prepare("SELECT * FROM users WHERE id = ? AND status = 'ACTIVE' AND role IN ('reporting_user', 'leader')").get(leaderId);
+async function validateLeader(db, leaderId) {
+  const leader = await db.get("SELECT * FROM users WHERE id = ? AND status = 'ACTIVE' AND role IN ('reporting_user', 'leader')", [leaderId]);
   if (!leader) {
     throw new HttpError(400, 'VALIDATION_ERROR', 'Invalid request information', [{ field: 'leaderId', message: 'Select an active Leader' }]);
   }
@@ -108,68 +108,72 @@ const listBooths = asyncHandler(async (req, res) => {
     params.push(req.query.active === 'true' || req.query.active === '1' ? 1 : 0);
   }
   const where = `WHERE ${conditions.join(' AND ')}`;
-  const total = req.db.prepare(`SELECT COUNT(*) AS count ${boothFrom} ${where}`).get(...params).count;
-  const rows = req.db.prepare(`SELECT ${boothSelect} ${boothFrom} ${where} ORDER BY pa.created_at DESC LIMIT ? OFFSET ?`)
-    .all(...params, limit, offset);
+  const total = (await req.db.get(`SELECT COUNT(*) AS count ${boothFrom} ${where}`, params)).count;
+  const rows = await req.db.all(`SELECT ${boothSelect} ${boothFrom} ${where} ORDER BY pa.created_at DESC LIMIT ? OFFSET ?`, [...params, limit, offset]);
   res.json({ success: true, data: listData(rows.map(serializeBooth), total, page, limit) });
 });
 
 const createBooth = asyncHandler(async (req, res) => {
   const body = req.body || {};
   const villageId = requiredString(body.villageId, 'villageId');
-  assertVillageAccess(req.db, req.user, villageId);
+  await assertVillageAccess(req.db, req.user, villageId);
   const name = requiredString(body.name, 'name', 150);
   const code = optionalString(body.code, 'code', 50) || generatedCode();
   const leaderId = requiredString(body.leaderId, 'leaderId');
-  validateLeader(req.db, leaderId);
-  const duplicate = req.db.prepare('SELECT id FROM polling_areas WHERE LOWER(code) = LOWER(?) OR (village_id = ? AND LOWER(name) = LOWER(?))').get(code, villageId, name);
+  await validateLeader(req.db, leaderId);
+  const duplicate = await req.db.get('SELECT id FROM polling_areas WHERE LOWER(code) = LOWER(?) OR (village_id = ? AND LOWER(name) = LOWER(?))', [code, villageId, name]);
   if (duplicate) throw new HttpError(409, 'DUPLICATE_BOOTH', 'A voting booth with this code or village/name combination already exists');
   const timestamp = now();
   const boothId = id('booth');
-  req.db.prepare(`
-    INSERT INTO polling_areas (id, village_id, name, code, leader_id, active, created_at, updated_at)
-    VALUES (?, ?, ?, ?, ?, 1, ?, ?)
-  `).run(boothId, villageId, name, code, leaderId, timestamp, timestamp);
-  audit(req.db, { user: req.user, action: 'booth.created', entityType: 'voting_booth', entityId: boothId, details: { code, villageId, leaderId }, req });
-  res.status(201).json({ success: true, data: serializeBooth(findBooth(req.db, req.user, boothId)) });
+  await req.db.run(
+    `INSERT INTO polling_areas (id, village_id, name, code, leader_id, active, created_at, updated_at)
+     VALUES (?, ?, ?, ?, ?, 1, ?, ?)`,
+    [boothId, villageId, name, code, leaderId, timestamp, timestamp],
+  );
+  await audit(req.db, { user: req.user, action: 'booth.created', entityType: 'voting_booth', entityId: boothId, details: { code, villageId, leaderId }, req });
+  res.status(201).json({ success: true, data: serializeBooth(await findBooth(req.db, req.user, boothId)) });
 });
 
 const updateBooth = asyncHandler(async (req, res) => {
-  const existing = findBooth(req.db, req.user, req.params.id);
+  const existing = await findBooth(req.db, req.user, req.params.id);
   const body = req.body || {};
   const name = body.name === undefined ? existing.name : requiredString(body.name, 'name', 150);
   const code = body.code === undefined ? existing.code : requiredString(body.code, 'code', 50);
   const villageId = body.villageId === undefined ? existing.village_id : requiredString(body.villageId, 'villageId');
   const leaderId = body.leaderId === undefined ? existing.leader_id : requiredString(body.leaderId, 'leaderId');
   const active = body.active === undefined ? existing.active : (body.active === true || body.active === 1 ? 1 : 0);
-  if (villageId !== existing.village_id) assertVillageAccess(req.db, req.user, villageId);
-  validateLeader(req.db, leaderId);
-  const duplicate = req.db.prepare('SELECT id FROM polling_areas WHERE (LOWER(code) = LOWER(?) OR (village_id = ? AND LOWER(name) = LOWER(?))) AND id <> ?')
-    .get(code, villageId, name, existing.id);
+  if (villageId !== existing.village_id) await assertVillageAccess(req.db, req.user, villageId);
+  await validateLeader(req.db, leaderId);
+  const duplicate = await req.db.get(
+    'SELECT id FROM polling_areas WHERE (LOWER(code) = LOWER(?) OR (village_id = ? AND LOWER(name) = LOWER(?))) AND id <> ?',
+    [code, villageId, name, existing.id],
+  );
   if (duplicate) throw new HttpError(409, 'DUPLICATE_BOOTH', 'A voting booth with this code or village/name combination already exists');
-  req.db.prepare('UPDATE polling_areas SET name = ?, code = ?, village_id = ?, leader_id = ?, active = ?, updated_at = ? WHERE id = ?')
-    .run(name, code, villageId, leaderId, active, now(), existing.id);
-  audit(req.db, { user: req.user, action: leaderId !== existing.leader_id ? 'booth.leader_assigned' : 'booth.updated', entityType: 'voting_booth', entityId: existing.id, details: { previousLeaderId: existing.leader_id, leaderId, villageId }, req });
-  res.json({ success: true, data: serializeBooth(findBooth(req.db, req.user, existing.id)) });
+  await req.db.run(
+    'UPDATE polling_areas SET name = ?, code = ?, village_id = ?, leader_id = ?, active = ?, updated_at = ? WHERE id = ?',
+    [name, code, villageId, leaderId, active, now(), existing.id],
+  );
+  await audit(req.db, { user: req.user, action: leaderId !== existing.leader_id ? 'booth.leader_assigned' : 'booth.updated', entityType: 'voting_booth', entityId: existing.id, details: { previousLeaderId: existing.leader_id, leaderId, villageId }, req });
+  res.json({ success: true, data: serializeBooth(await findBooth(req.db, req.user, existing.id)) });
 });
 
 const assignLeader = asyncHandler(async (req, res) => {
-  const existing = findBooth(req.db, req.user, req.params.id);
+  const existing = await findBooth(req.db, req.user, req.params.id);
   const leaderId = requiredString(req.body?.leaderId, 'leaderId');
-  validateLeader(req.db, leaderId);
-  req.db.prepare('UPDATE polling_areas SET leader_id = ?, updated_at = ? WHERE id = ?').run(leaderId, now(), existing.id);
-  audit(req.db, { user: req.user, action: 'booth.leader_assigned', entityType: 'voting_booth', entityId: existing.id, details: { previousLeaderId: existing.leader_id, leaderId }, req });
-  res.json({ success: true, data: serializeBooth(findBooth(req.db, req.user, existing.id)) });
+  await validateLeader(req.db, leaderId);
+  await req.db.run('UPDATE polling_areas SET leader_id = ?, updated_at = ? WHERE id = ?', [leaderId, now(), existing.id]);
+  await audit(req.db, { user: req.user, action: 'booth.leader_assigned', entityType: 'voting_booth', entityId: existing.id, details: { previousLeaderId: existing.leader_id, leaderId }, req });
+  res.json({ success: true, data: serializeBooth(await findBooth(req.db, req.user, existing.id)) });
 });
 
 router.get('/leaders', requireRoles('super_admin'), asyncHandler(async (req, res) => {
-  const leaders = req.db.prepare("SELECT * FROM users WHERE status = 'ACTIVE' AND role IN ('reporting_user', 'leader') ORDER BY name").all().map(publicUser);
+  const leaders = (await req.db.all("SELECT * FROM users WHERE status = 'ACTIVE' AND role IN ('reporting_user', 'leader') ORDER BY name")).map(publicUser);
   res.json({ success: true, data: { items: leaders, total: leaders.length } });
 }));
 router.get(['/voting-booths', '/polling-areas'], listBooths);
 router.post(['/voting-booths', '/polling-areas'], requireRoles('super_admin'), createBooth);
 router.get(['/voting-booths/:id', '/polling-areas/:id'], asyncHandler(async (req, res) => {
-  res.json({ success: true, data: serializeBooth(findBooth(req.db, req.user, req.params.id)) });
+  res.json({ success: true, data: serializeBooth(await findBooth(req.db, req.user, req.params.id)) });
 }));
 router.put(['/voting-booths/:id', '/polling-areas/:id'], requireRoles('super_admin'), updateBooth);
 router.patch(['/voting-booths/:id/leader', '/polling-areas/:id/leader'], requireRoles('super_admin'), assignLeader);

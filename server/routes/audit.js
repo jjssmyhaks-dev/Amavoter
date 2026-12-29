@@ -19,12 +19,12 @@ router.get('/audit-logs', requireRoles('super_admin'), asyncHandler(async (req, 
     params.push(String(req.query.action));
   }
   const where = conditions.length ? `WHERE ${conditions.join(' AND ')}` : '';
-  const total = req.db.prepare(`SELECT COUNT(*) AS count FROM audit_logs a ${where}`).get(...params).count;
-  const rows = req.db.prepare(`
+  const total = (await req.db.get(`SELECT COUNT(*) AS count FROM audit_logs a ${where}`, params)).count;
+  const rows = await req.db.all(`
     SELECT a.*, u.name AS user_name, u.email AS user_email
     FROM audit_logs a LEFT JOIN users u ON u.id = a.user_id
     ${where} ORDER BY a.created_at DESC LIMIT ? OFFSET ?
-  `).all(...params, limit, offset);
+  `, [...params, limit, offset]);
   const items = rows.map((row) => ({
     id: row.id,
     userName: row.user_name || 'System',

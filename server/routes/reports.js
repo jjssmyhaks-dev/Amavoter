@@ -12,10 +12,10 @@ const router = express.Router();
 router.use(requireAuth);
 
 function inCondition(column, ids) {
-  return ids.length ? `${column} IN (${ids.map(() => '?').join(',')})` : '0';
+  return ids.length ? `${column} IN (${ids.map(() => '?').join(',')})` : '0=1';
 }
 
-function reportVillages(db, user, query) {
+async function reportVillages(db, user, query) {
   const scope = scopeCondition(user);
   const conditions = [scope.sql, 'v.active = 1'];
   const params = [...scope.params];
@@ -26,7 +26,7 @@ function reportVillages(db, user, query) {
       params.push(String(query[key]));
     }
   }
-  return db.prepare(`
+  return db.all(`
     SELECT v.id AS village_id, v.name AS village_name, v.code AS village_code,
       p.id AS panchayat_id, p.name AS panchayat_name,
       b.id AS block_id, b.name AS block_name,
@@ -35,7 +35,7 @@ function reportVillages(db, user, query) {
     ${geographyJoins}
     WHERE ${conditions.join(' AND ')}
     ORDER BY s.name, d.name, b.name, p.name, v.name
-  `).all(...params);
+  `, params);
 }
 
 function unique(rows, key) {
@@ -47,22 +47,22 @@ function unique(rows, key) {
   });
 }
 
-function countQuery(db, sql, params) {
-  return Number(db.prepare(sql).get(...params)?.count || 0);
+async function countQuery(db, sql, params) {
+  return Number((await db.get(sql, params))?.count || 0);
 }
 
-function recordStats(db, villageIds) {
+async function recordStats(db, villageIds) {
   if (!villageIds.length) return { total: 0, active: 0, review: 0 };
-  const row = db.prepare(`
+  const row = await db.get(`
     SELECT COUNT(*) AS total,
       COALESCE(SUM(CASE WHEN status = 'ACTIVE' THEN 1 ELSE 0 END), 0) AS active,
       COALESCE(SUM(CASE WHEN status = 'REVIEW' OR duplicate_flag = 1 THEN 1 ELSE 0 END), 0) AS review
     FROM administrative_records WHERE ${inCondition('village_id', villageIds)}
-  `).get(...villageIds);
+  `, villageIds);
   return { total: Number(row.total), active: Number(row.active), review: Number(row.review) };
 }
 
-function groupRecordStats(db, villageIds, groupColumn) {
+async function groupRecordStats(db, villageIds, groupColumn) {
   if (!villageIds.length) return new Map();
   const groupExpressions = {
     panchayat_id: 'p.id',
@@ -71,7 +71,7 @@ function groupRecordStats(db, villageIds, groupColumn) {
   };
   const groupExpression = groupExpressions[groupColumn];
   if (!groupExpression) throw new Error(`Unsupported report grouping: ${groupColumn}`);
-  const rows = db.prepare(`
+  const rows = await db.all(`
     SELECT ${groupExpression} AS group_id, COUNT(*) AS total,
       COALESCE(SUM(CASE WHEN r.status = 'ACTIVE' THEN 1 ELSE 0 END), 0) AS active,
       COALESCE(SUM(CASE WHEN r.status = 'REVIEW' OR r.duplicate_flag = 1 THEN 1 ELSE 0 END), 0) AS review
@@ -82,13 +82,13 @@ function groupRecordStats(db, villageIds, groupColumn) {
     JOIN districts d ON d.id = b.district_id
     WHERE ${inCondition('r.village_id', villageIds)}
     GROUP BY ${groupExpression}
-  `).all(...villageIds);
+  `, villageIds);
   return new Map(rows.map((row) => [row.group_id, { total: Number(row.total), active: Number(row.active), review: Number(row.review) }]));
 }
 
-function groupRecordStatsByVillage(db, villageIds, groupColumn) {
+async function groupRecordStatsByVillage(db, villageIds, groupColumn) {
   if (!villageIds.length) return new Map();
-  const rows = db.prepare(`
+  const rows = await db.all(`
     SELECT v.${groupColumn} AS group_id, COUNT(r.id) AS total,
       COALESCE(SUM(CASE WHEN r.status = 'ACTIVE' THEN 1 ELSE 0 END), 0) AS active,
       COALESCE(SUM(CASE WHEN r.status = 'REVIEW' OR r.duplicate_flag = 1 THEN 1 ELSE 0 END), 0) AS review
@@ -96,7 +96,7 @@ function groupRecordStatsByVillage(db, villageIds, groupColumn) {
     LEFT JOIN administrative_records r ON r.village_id = v.id
     WHERE ${inCondition('v.id', villageIds)}
     GROUP BY v.${groupColumn}
-  `).all(...villageIds);
+  `, villageIds);
   return new Map(rows.map((row) => [row.group_id, { total: Number(row.total), active: Number(row.active), review: Number(row.review) }]));
 }
 
@@ -119,26 +119,26 @@ function activityMap(row) {
 }
 
 router.get('/dashboard/summary', asyncHandler(async (req, res) => {
-  const villages = reportVillages(req.db, req.user, req.query);
+  const villages = await reportVillages(req.db, req.user, req.query);
   const villageIds = villages.map((row) => row.village_id);
-  const stats = recordStats(req.db, villageIds);
-  const distributionStats = groupRecordStatsByVillage(req.db, villageIds, 'id');
+  const stats = await recordStats(req.db, villageIds);
+  const distributionStats = await groupRecordStatsByVillage(req.db, villageIds, 'id');
   const placeholders = villageIds.length ? villageIds.map(() => '?').join(',') : '';
   const recordIdCondition = villageIds.length
     ? `record_id IN (SELECT id FROM administrative_records WHERE village_id IN (${placeholders}))`
-    : '0';
-  const pendingCorrections = countQuery(req.db, `SELECT COUNT(*) AS count FROM correction_requests WHERE status = 'PENDING' AND ${recordIdCondition}`, villageIds);
-  const pendingDeletions = countQuery(req.db, `SELECT COUNT(*) AS count FROM deletion_requests WHERE status = 'PENDING' AND ${recordIdCondition}`, villageIds);
+    : '0=1';
+  const pendingCorrections = await countQuery(req.db, `SELECT COUNT(*) AS count FROM correction_requests WHERE status = 'PENDING' AND ${recordIdCondition}`, villageIds);
+  const pendingDeletions = await countQuery(req.db, `SELECT COUNT(*) AS count FROM deletion_requests WHERE status = 'PENDING' AND ${recordIdCondition}`, villageIds);
   const districtIds = unique(villages, 'district_id').map((row) => row.district_id);
   const blockIds = unique(villages, 'block_id').map((row) => row.block_id);
   const panchayatIds = unique(villages, 'panchayat_id').map((row) => row.panchayat_id);
-  const logs = req.db.prepare(`
+  const logs = await req.db.all(`
     SELECT a.*, u.name AS user_name FROM audit_logs a
     LEFT JOIN users u ON u.id = a.user_id
     ORDER BY a.created_at DESC LIMIT 100
-  `).all();
+  `);
   const accessibleRecords = villageIds.length
-    ? new Set(req.db.prepare(`SELECT id FROM administrative_records WHERE ${inCondition('village_id', villageIds)}`).all(...villageIds).map((row) => row.id))
+    ? new Set((await req.db.all(`SELECT id FROM administrative_records WHERE ${inCondition('village_id', villageIds)}`, villageIds)).map((row) => row.id))
     : new Set();
   const recentActivities = logs.filter((log) => {
     if (req.user.role === 'super_admin') return true;
@@ -172,9 +172,9 @@ router.get('/dashboard/summary', asyncHandler(async (req, res) => {
 }));
 
 async function villageSummary(req, res) {
-  const villages = reportVillages(req.db, req.user, req.query);
+  const villages = await reportVillages(req.db, req.user, req.query);
   const ids = villages.map((row) => row.village_id);
-  const stats = groupRecordStatsByVillage(req.db, ids, 'id');
+  const stats = await groupRecordStatsByVillage(req.db, ids, 'id');
   const rows = villages.map((village) => ({
     village: village.village_name,
     panchayat: village.panchayat_name,
@@ -189,11 +189,10 @@ async function villageSummary(req, res) {
 }
 
 async function panchayatSummary(req, res) {
-  const villages = reportVillages(req.db, req.user, req.query);
+  const villages = await reportVillages(req.db, req.user, req.query);
   const ids = villages.map((row) => row.village_id);
   const panchayats = unique(villages, 'panchayat_id');
-  const panchayatIds = panchayats.map((row) => row.panchayat_id);
-  const stats = groupRecordStats(req.db, ids, 'panchayat_id');
+  const stats = await groupRecordStats(req.db, ids, 'panchayat_id');
   const villageCounts = new Map();
   villages.forEach((village) => villageCounts.set(village.panchayat_id, (villageCounts.get(village.panchayat_id) || 0) + 1));
   const rows = panchayats.map((panchayat) => ({
@@ -210,10 +209,10 @@ async function panchayatSummary(req, res) {
 }
 
 async function blockSummary(req, res) {
-  const villages = reportVillages(req.db, req.user, req.query);
+  const villages = await reportVillages(req.db, req.user, req.query);
   const ids = villages.map((row) => row.village_id);
   const blocks = unique(villages, 'block_id');
-  const stats = groupRecordStats(req.db, ids, 'block_id');
+  const stats = await groupRecordStats(req.db, ids, 'block_id');
   const rows = blocks.map((block) => ({
     block: block.block_name,
     district: block.district_name,
@@ -228,10 +227,10 @@ async function blockSummary(req, res) {
 }
 
 async function districtSummary(req, res) {
-  const villages = reportVillages(req.db, req.user, req.query);
+  const villages = await reportVillages(req.db, req.user, req.query);
   const ids = villages.map((row) => row.village_id);
   const districts = unique(villages, 'district_id');
-  const stats = groupRecordStats(req.db, ids, 'district_id');
+  const stats = await groupRecordStats(req.db, ids, 'district_id');
   const rows = districts.map((district) => ({
     district: district.district_name,
     state: district.state_name,
@@ -246,9 +245,9 @@ async function districtSummary(req, res) {
 }
 
 async function dataQuality(req, res) {
-  const villages = reportVillages(req.db, req.user, req.query);
+  const villages = await reportVillages(req.db, req.user, req.query);
   const ids = villages.map((row) => row.village_id);
-  const rows = ids.length ? req.db.prepare(`
+  const rows = ids.length ? (await req.db.all(`
     SELECT r.reference, r.name, r.status, r.duplicate_flag, v.name AS village,
       p.name AS panchayat, b.name AS block
     FROM administrative_records r
@@ -257,7 +256,7 @@ async function dataQuality(req, res) {
     JOIN blocks b ON b.id = p.block_id
     WHERE ${inCondition('r.village_id', ids)} AND (r.duplicate_flag = 1 OR r.status = 'REVIEW')
     ORDER BY r.updated_at DESC
-  `).all(...ids).map((row) => ({
+  `, ids)).map((row) => ({
     reference: row.reference,
     name: row.name,
     village: row.village,
@@ -266,20 +265,20 @@ async function dataQuality(req, res) {
     issue: row.duplicate_flag ? 'Possible duplicate' : 'Administrative review',
     status: row.status,
   })) : [];
-  const stats = recordStats(req.db, ids);
+  const stats = await recordStats(req.db, ids);
   if (req.query.format === 'csv') return sendCsv(res, 'data-quality.csv', rows);
   res.json({ success: true, data: { items: rows, total: rows.length, summary: { reviewRecords: stats.review, duplicateOrReviewRecords: rows.length } } });
 }
 
 async function civicIssueReport(req, res) {
-  const villages = reportVillages(req.db, req.user, req.query);
+  const villages = await reportVillages(req.db, req.user, req.query);
   const ids = villages.map((row) => row.village_id);
-  const rows = ids.length ? req.db.prepare(`
+  const rows = ids.length ? await req.db.all(`
     SELECT v.name AS village, i.category, i.status, COUNT(*) AS issues
     FROM civic_issues i JOIN villages v ON v.id = i.village_id
     WHERE ${inCondition('i.village_id', ids)}
     GROUP BY v.name, i.category, i.status ORDER BY v.name, i.category
-  `).all(...ids) : [];
+  `, ids) : [];
   if (req.query.format === 'csv') return sendCsv(res, 'civic-issues.csv', rows);
   res.json({ success: true, data: { items: rows, total: rows.reduce((sum, row) => sum + Number(row.issues), 0) } });
 }

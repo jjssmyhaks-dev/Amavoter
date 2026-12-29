@@ -45,8 +45,8 @@ function cleanScope(value) {
   return cleaned;
 }
 
-function hasAssignedBooths(db, userId) {
-  return Boolean(db.prepare('SELECT id FROM polling_areas WHERE leader_id = ? LIMIT 1').get(userId));
+async function hasAssignedBooths(db, userId) {
+  return Boolean(await db.get('SELECT id FROM polling_areas WHERE leader_id = ? LIMIT 1', [userId]));
 }
 
 function canBlockAdminView(req, target) {
@@ -78,7 +78,7 @@ router.get('/', requireRoles('super_admin', 'block_admin'), asyncHandler(async (
     params.push(String(req.query.status).toUpperCase());
   }
   const where = conditions.length ? `WHERE ${conditions.join(' AND ')}` : '';
-  let users = req.db.prepare(`SELECT * FROM users ${where} ORDER BY created_at DESC`).all(...params).map(publicUser);
+  let users = (await req.db.all(`SELECT * FROM users ${where} ORDER BY created_at DESC`, params)).map(publicUser);
   if (req.user.role === 'block_admin') users = users.filter((user) => canBlockAdminView(req, user));
   const total = users.length;
   users = users.slice(offset, offset + limit);
@@ -96,29 +96,30 @@ router.post('/', requireRoles('super_admin'), asyncHandler(async (req, res) => {
   if (mobile && !validMobile(mobile)) throw new HttpError(400, 'VALIDATION_ERROR', 'Invalid request information', [{ field: 'mobile', message: 'Enter a valid mobile number' }]);
   if (!validPassword(password)) throw new HttpError(400, 'VALIDATION_ERROR', 'Invalid request information', [{ field: 'password', message: 'Use at least 8 characters with a letter and a number' }]);
   if (!roles.includes(role)) throw new HttpError(400, 'VALIDATION_ERROR', 'Invalid request information', [{ field: 'role', message: 'Select a valid role' }]);
-  if (req.db.prepare('SELECT id FROM users WHERE email = ? OR (mobile IS NOT NULL AND mobile = ?)').get(email, mobile)) {
+  if (await req.db.get('SELECT id FROM users WHERE LOWER(email) = LOWER(?) OR (mobile IS NOT NULL AND mobile = ?)', [email, mobile])) {
     throw new HttpError(409, 'DUPLICATE_USER', 'A user with this email or mobile number already exists');
   }
   const scope = role === 'super_admin' ? {} : cleanScope(body.scope);
   const timestamp = now();
   const userId = id('user');
-  req.db.prepare(`
-    INSERT INTO users (id, email, mobile, name, password_hash, role, status, scope, created_at, updated_at)
-    VALUES (?, ?, ?, ?, ?, ?, 'ACTIVE', ?, ?, ?)
-  `).run(userId, email, mobile, name, bcrypt.hashSync(password, 10), storageRole(role), JSON.stringify(scope), timestamp, timestamp);
-  audit(req.db, { user: req.user, action: 'user.created', entityType: 'user', entityId: userId, details: { email, role }, req });
-  res.status(201).json({ success: true, data: publicUser(req.db.prepare('SELECT * FROM users WHERE id = ?').get(userId)) });
+  await req.db.run(
+    `INSERT INTO users (id, email, mobile, name, password_hash, role, status, scope, created_at, updated_at)
+     VALUES (?, ?, ?, ?, ?, ?, 'ACTIVE', ?, ?, ?)`,
+    [userId, email, mobile, name, bcrypt.hashSync(password, 10), storageRole(role), JSON.stringify(scope), timestamp, timestamp],
+  );
+  await audit(req.db, { user: req.user, action: 'user.created', entityType: 'user', entityId: userId, details: { email, role }, req });
+  res.status(201).json({ success: true, data: publicUser(await req.db.get('SELECT * FROM users WHERE id = ?', [userId])) });
 }));
 
 router.get('/:id', requireRoles('super_admin', 'block_admin'), asyncHandler(async (req, res) => {
-  const user = req.db.prepare('SELECT * FROM users WHERE id = ?').get(req.params.id);
+  const user = await req.db.get('SELECT * FROM users WHERE id = ?', [req.params.id]);
   if (!user) throw new HttpError(404, 'NOT_FOUND', 'User not found');
   if (!canBlockAdminView(req, user)) throw new HttpError(403, 'FORBIDDEN', 'You do not have access to this user');
   res.json({ success: true, data: publicUser(user) });
 }));
 
 router.put('/:id', requireRoles('super_admin'), asyncHandler(async (req, res) => {
-  const user = req.db.prepare('SELECT * FROM users WHERE id = ?').get(req.params.id);
+  const user = await req.db.get('SELECT * FROM users WHERE id = ?', [req.params.id]);
   if (!user) throw new HttpError(404, 'NOT_FOUND', 'User not found');
   const body = req.body || {};
   const name = body.name === undefined ? user.name : requiredString(body.name, 'name', 120);
@@ -131,43 +132,45 @@ router.put('/:id', requireRoles('super_admin'), asyncHandler(async (req, res) =>
   if (req.params.id === req.user.id && role !== 'super_admin') {
     throw new HttpError(400, 'CANNOT_CHANGE_OWN_ROLE', 'You cannot remove your own administrator role');
   }
-  if (storageRole(role) !== 'reporting_user' && hasAssignedBooths(req.db, user.id)) {
+  if (storageRole(role) !== 'reporting_user' && await hasAssignedBooths(req.db, user.id)) {
     throw new HttpError(409, 'LEADER_ASSIGNED', 'Reassign this Leader’s voting booths before changing their role');
   }
-  const duplicate = req.db.prepare('SELECT id FROM users WHERE (email = ? OR (mobile IS NOT NULL AND mobile = ?)) AND id <> ?').get(email, mobile, user.id);
+  const duplicate = await req.db.get('SELECT id FROM users WHERE (LOWER(email) = LOWER(?) OR (mobile IS NOT NULL AND mobile = ?)) AND id <> ?', [email, mobile, user.id]);
   if (duplicate) throw new HttpError(409, 'DUPLICATE_USER', 'A user with this email or mobile number already exists');
   const scope = body.scope === undefined ? JSON.parse(user.scope || '{}') : cleanScope(body.scope);
-  req.db.prepare('UPDATE users SET name = ?, email = ?, mobile = ?, role = ?, scope = ?, updated_at = ? WHERE id = ?')
-    .run(name, email, mobile, storageRole(role), JSON.stringify(scope), now(), user.id);
-  audit(req.db, { user: req.user, action: 'user.updated', entityType: 'user', entityId: user.id, details: { email, role }, req });
-  res.json({ success: true, data: publicUser(req.db.prepare('SELECT * FROM users WHERE id = ?').get(user.id)) });
+  await req.db.run(
+    'UPDATE users SET name = ?, email = ?, mobile = ?, role = ?, scope = ?, updated_at = ? WHERE id = ?',
+    [name, email, mobile, storageRole(role), JSON.stringify(scope), now(), user.id],
+  );
+  await audit(req.db, { user: req.user, action: 'user.updated', entityType: 'user', entityId: user.id, details: { email, role }, req });
+  res.json({ success: true, data: publicUser(await req.db.get('SELECT * FROM users WHERE id = ?', [user.id])) });
 }));
 
 router.patch('/:id/status', requireRoles('super_admin'), asyncHandler(async (req, res) => {
-  const user = req.db.prepare('SELECT * FROM users WHERE id = ?').get(req.params.id);
+  const user = await req.db.get('SELECT * FROM users WHERE id = ?', [req.params.id]);
   if (!user) throw new HttpError(404, 'NOT_FOUND', 'User not found');
   const status = requiredString(req.body?.status, 'status', 20).toUpperCase();
   if (!['ACTIVE', 'SUSPENDED'].includes(status)) throw new HttpError(400, 'VALIDATION_ERROR', 'Status must be ACTIVE or SUSPENDED');
   if (req.params.id === req.user.id && status === 'SUSPENDED') throw new HttpError(400, 'CANNOT_SUSPEND_SELF', 'You cannot suspend your own account');
-  if (status === 'SUSPENDED' && hasAssignedBooths(req.db, user.id)) {
+  if (status === 'SUSPENDED' && await hasAssignedBooths(req.db, user.id)) {
     throw new HttpError(409, 'LEADER_ASSIGNED', 'Reassign this Leader’s voting booths before suspending the account');
   }
-  req.db.prepare('UPDATE users SET status = ?, updated_at = ? WHERE id = ?').run(status, now(), user.id);
-  if (status === 'SUSPENDED') req.db.prepare('DELETE FROM sessions WHERE user_id = ?').run(user.id);
-  audit(req.db, { user: req.user, action: `user.${status.toLowerCase()}`, entityType: 'user', entityId: user.id, req });
-  res.json({ success: true, data: publicUser(req.db.prepare('SELECT * FROM users WHERE id = ?').get(user.id)) });
+  await req.db.run('UPDATE users SET status = ?, updated_at = ? WHERE id = ?', [status, now(), user.id]);
+  if (status === 'SUSPENDED') await req.db.run('DELETE FROM sessions WHERE user_id = ?', [user.id]);
+  await audit(req.db, { user: req.user, action: `user.${status.toLowerCase()}`, entityType: 'user', entityId: user.id, req });
+  res.json({ success: true, data: publicUser(await req.db.get('SELECT * FROM users WHERE id = ?', [user.id])) });
 }));
 
 router.delete('/:id', requireRoles('super_admin'), asyncHandler(async (req, res) => {
-  const user = req.db.prepare('SELECT * FROM users WHERE id = ?').get(req.params.id);
+  const user = await req.db.get('SELECT * FROM users WHERE id = ?', [req.params.id]);
   if (!user) throw new HttpError(404, 'NOT_FOUND', 'User not found');
   if (req.params.id === req.user.id) throw new HttpError(400, 'CANNOT_DEACTIVATE_SELF', 'You cannot deactivate your own account');
-  if (hasAssignedBooths(req.db, user.id)) {
+  if (await hasAssignedBooths(req.db, user.id)) {
     throw new HttpError(409, 'LEADER_ASSIGNED', 'Reassign this Leader’s voting booths before deactivating the account');
   }
-  req.db.prepare("UPDATE users SET status = 'SUSPENDED', updated_at = ? WHERE id = ?").run(now(), user.id);
-  req.db.prepare('DELETE FROM sessions WHERE user_id = ?').run(user.id);
-  audit(req.db, { user: req.user, action: 'user.deactivated', entityType: 'user', entityId: user.id, req });
+  await req.db.run("UPDATE users SET status = 'SUSPENDED', updated_at = ? WHERE id = ?", [now(), user.id]);
+  await req.db.run('DELETE FROM sessions WHERE user_id = ?', [user.id]);
+  await audit(req.db, { user: req.user, action: 'user.deactivated', entityType: 'user', entityId: user.id, req });
   res.json({ success: true, data: { message: 'User deactivated according to policy' } });
 }));
 

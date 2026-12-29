@@ -114,43 +114,43 @@ const geographyJoins = `
   JOIN states s ON s.id = d.state_id
 `;
 
-function accessibleVillageIds(db, user) {
+async function accessibleVillageIds(db, user) {
   const scope = scopeCondition(user);
-  return db.prepare(`SELECT v.id ${geographyJoins} WHERE ${scope.sql} AND v.active = 1`)
-    .all(...scope.params)
-    .map((row) => row.id);
+  const rows = await db.all(`SELECT v.id ${geographyJoins} WHERE ${scope.sql} AND v.active = 1`, scope.params);
+  return rows.map((row) => row.id);
 }
 
-function assertVillageAccess(db, user, villageId) {
-  const village = db.prepare(`SELECT v.* ${geographyJoins} WHERE v.id = ?`).get(villageId);
+async function assertVillageAccess(db, user, villageId) {
+  const village = await db.get(`SELECT v.* ${geographyJoins} WHERE v.id = ?`, [villageId]);
   if (!village) throw new HttpError(404, 'NOT_FOUND', 'Village not found');
   const scope = scopeCondition(user);
-  const allowed = db.prepare(`SELECT v.id ${geographyJoins} WHERE v.id = ? AND ${scope.sql}`)
-    .get(villageId, ...scope.params);
+  const allowed = await db.get(`SELECT v.id ${geographyJoins} WHERE v.id = ? AND ${scope.sql}`, [villageId, ...scope.params]);
   if (!allowed) throw new HttpError(403, 'FORBIDDEN', 'You do not have access to this geographical area');
   return village;
 }
 
-function audit(db, { user, action, entityType, entityId = null, details = {}, req = null }) {
-  db.prepare(`
-    INSERT INTO audit_logs (id, user_id, action, entity_type, entity_id, details, ip_address, created_at)
-    VALUES (?, ?, ?, ?, ?, ?, ?, ?)
-  `).run(
-    id('audit'),
-    user?.id || null,
-    action,
-    entityType,
-    entityId,
-    JSON.stringify(details),
-    req?.ip || null,
-    now(),
+async function audit(db, { user, action, entityType, entityId = null, details = {}, req = null }) {
+  await db.run(
+    `INSERT INTO audit_logs (id, user_id, action, entity_type, entity_id, details, ip_address, created_at)
+     VALUES (?, ?, ?, ?, ?, ?, ?, ?)`,
+    [
+      id('audit'),
+      user?.id || null,
+      action,
+      entityType,
+      entityId,
+      JSON.stringify(details),
+      req?.ip || null,
+      now(),
+    ],
   );
 }
 
-function notify(db, { userId, title, message }) {
-  db.prepare(`
-    INSERT INTO notifications (id, user_id, title, message, created_at) VALUES (?, ?, ?, ?, ?)
-  `).run(id('notification'), userId, title, message, now());
+async function notify(db, { userId, title, message }) {
+  await db.run(
+    'INSERT INTO notifications (id, user_id, title, message, created_at) VALUES (?, ?, ?, ?, ?)',
+    [id('notification'), userId, title, message, now()],
+  );
 }
 
 function validEmail(value) {

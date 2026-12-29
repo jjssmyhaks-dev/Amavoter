@@ -81,21 +81,20 @@ function serializeRecord(row) {
   };
 }
 
-function findRecord(db, user, recordId) {
-  const row = db.prepare(`SELECT ${recordSelect} ${recordFrom} WHERE r.id = ?`).get(recordId);
+async function findRecord(db, user, recordId) {
+  const row = await db.get(`SELECT ${recordSelect} ${recordFrom} WHERE r.id = ?`, [recordId]);
   if (!row) throw new HttpError(404, 'NOT_FOUND', 'Administrative record not found');
   const scope = scopeCondition(user);
-  const allowed = db.prepare(`SELECT r.id ${recordFrom} WHERE r.id = ? AND ${scope.sql}`)
-    .get(recordId, ...scope.params);
+  const allowed = await db.get(`SELECT r.id ${recordFrom} WHERE r.id = ? AND ${scope.sql}`, [recordId, ...scope.params]);
   if (!allowed) throw new HttpError(403, 'FORBIDDEN', 'You do not have access to this record');
   return row;
 }
 
-function generateReference(db) {
+async function generateReference(db) {
   const year = new Date().getFullYear();
   for (let attempt = 0; attempt < 10; attempt += 1) {
     const reference = `AR-${year}-${crypto.randomInt(1000, 10000)}`;
-    if (!db.prepare('SELECT id FROM administrative_records WHERE reference = ?').get(reference)) return reference;
+    if (!(await db.get('SELECT id FROM administrative_records WHERE reference = ?', [reference]))) return reference;
   }
   return `AR-${year}-${Date.now()}`;
 }
@@ -152,18 +151,17 @@ function slugifyFilename(value) {
 router.get('/', asyncHandler(async (req, res) => {
   const { page, limit, offset } = pagination(req.query);
   const { where, params } = buildRecordFilter(req);
-  const total = req.db.prepare(`SELECT COUNT(*) AS count ${recordFrom} ${where}`).get(...params).count;
-  const rows = req.db.prepare(`SELECT ${recordSelect} ${recordFrom} ${where} ORDER BY r.created_at DESC LIMIT ? OFFSET ?`)
-    .all(...params, limit, offset);
+  const total = (await req.db.get(`SELECT COUNT(*) AS count ${recordFrom} ${where}`, params)).count;
+  const rows = await req.db.all(`SELECT ${recordSelect} ${recordFrom} ${where} ORDER BY r.created_at DESC LIMIT ? OFFSET ?`, [...params, limit, offset]);
   res.json({ success: true, data: listData(rows.map(serializeRecord), total, page, limit) });
 }));
 
 router.get('/export', asyncHandler(async (req, res) => {
   const { where, params } = buildRecordFilter(req);
-  const rows = req.db.prepare(`
+  const rows = await req.db.all(`
     SELECT ${recordSelect} ${recordFrom} ${where}
     ORDER BY v.name, COALESCE(er.part_number, 0), COALESCE(er.serial_number, 0), r.reference
-  `).all(...params);
+  `, params);
 
   const workbook = new ExcelJS.Workbook();
   workbook.creator = 'AMA Voter';
@@ -252,34 +250,36 @@ router.post('/', requireRoles(...recordWriters), asyncHandler(async (req, res) =
   const body = req.body || {};
   const name = requiredString(body.name, 'name', 200);
   const villageId = requiredString(body.villageId, 'villageId');
-  assertVillageAccess(req.db, req.user, villageId);
-  const reference = body.reference ? requiredString(body.reference, 'reference', 50).toUpperCase() : generateReference(req.db);
+  await assertVillageAccess(req.db, req.user, villageId);
+  const reference = body.reference ? requiredString(body.reference, 'reference', 50).toUpperCase() : await generateReference(req.db);
   if (!/^[A-Z0-9-]{3,50}$/.test(reference)) {
     throw new HttpError(400, 'VALIDATION_ERROR', 'Invalid request information', [{ field: 'reference', message: 'Use 3–50 letters, numbers or hyphens' }]);
   }
-  if (req.db.prepare('SELECT id FROM administrative_records WHERE reference = ?').get(reference)) {
+  if (await req.db.get('SELECT id FROM administrative_records WHERE LOWER(reference) = LOWER(?)', [reference])) {
     throw new HttpError(409, 'DUPLICATE_REFERENCE', 'A record with this reference already exists');
   }
   const status = validateStatus(body.status);
   const source = optionalString(body.source, 'source', 200) || 'Manual entry';
-  const duplicate = req.db.prepare('SELECT id, reference FROM administrative_records WHERE LOWER(name) = LOWER(?) AND village_id = ?')
-    .get(name, villageId);
+  const duplicate = await req.db.get('SELECT id, reference FROM administrative_records WHERE LOWER(name) = LOWER(?) AND village_id = ?', [name, villageId]);
   const timestamp = now();
   const recordId = id('record');
-  req.db.prepare(`
-    INSERT INTO administrative_records
+  await req.db.run(
+    `INSERT INTO administrative_records
       (id, reference, name, village_id, status, source, duplicate_flag, created_by, created_at, updated_at)
-    VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
-  `).run(recordId, reference, name, villageId, duplicate ? 'REVIEW' : status, source, duplicate ? 1 : 0, req.user.id, timestamp, timestamp);
+     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+    [recordId, reference, name, villageId, duplicate ? 'REVIEW' : status, source, duplicate ? 1 : 0, req.user.id, timestamp, timestamp],
+  );
   if (duplicate) {
-    req.db.prepare('UPDATE administrative_records SET duplicate_flag = 1, updated_at = ? WHERE id = ?').run(timestamp, duplicate.id);
+    await req.db.run('UPDATE administrative_records SET duplicate_flag = 1, updated_at = ? WHERE id = ?', [timestamp, duplicate.id]);
   }
-  audit(req.db, { user: req.user, action: 'record.created', entityType: 'administrative_record', entityId: recordId, details: { reference, villageId, duplicateFlag: Boolean(duplicate) }, req });
+  await audit(req.db, { user: req.user, action: 'record.created', entityType: 'administrative_record', entityId: recordId, details: { reference, villageId, duplicateFlag: Boolean(duplicate) }, req });
   if (duplicate) {
-    const admins = req.db.prepare("SELECT id FROM users WHERE role = 'super_admin' AND status = 'ACTIVE'").all();
-    admins.forEach((admin) => notify(req.db, { userId: admin.id, title: 'Possible duplicate record', message: `${reference} was flagged for administrative review.` }));
+    const admins = await req.db.all("SELECT id FROM users WHERE role = 'super_admin' AND status = 'ACTIVE'");
+    for (const admin of admins) {
+      await notify(req.db, { userId: admin.id, title: 'Possible duplicate record', message: `${reference} was flagged for administrative review.` });
+    }
   }
-  const created = findRecord(req.db, req.user, recordId);
+  const created = await findRecord(req.db, req.user, recordId);
   res.status(201).json({ success: true, data: serializeRecord(created), warning: duplicate ? `Possible duplicate of ${duplicate.reference}; marked for review.` : undefined });
 }));
 
@@ -294,54 +294,61 @@ router.post('/import-electoral-roll', requireRoles('super_admin'), asyncHandler(
     throw new HttpError(400, 'VALIDATION_ERROR', 'The uploaded file is not a valid PDF.');
   }
   const { entries, partNumber } = await extractElectoralRoll(pdf);
-  const village = req.db.prepare('SELECT id FROM villages WHERE id = ?').get(BRAHMAGIRI_VILLAGE_ID);
+  const village = await req.db.get('SELECT id FROM villages WHERE id = ?', [BRAHMAGIRI_VILLAGE_ID]);
   if (!village) throw new HttpError(400, 'VALIDATION_ERROR', 'Brahmagiri village is not available.');
   const timestamp = now();
   const source = `Imported from ${filename} · 2027 Draft Electoral Roll, AC 108, Part ${partNumber}`;
-  const existing = req.db.prepare('SELECT id FROM administrative_records WHERE reference = ? AND village_id = ?');
-  const insertRecord = req.db.prepare(`INSERT INTO administrative_records (id, reference, name, village_id, status, source, duplicate_flag, created_by, created_at, updated_at) VALUES (?, ?, ?, ?, 'ACTIVE', ?, 0, ?, ?, ?)`);
-  const updateRecord = req.db.prepare('UPDATE administrative_records SET name = ?, source = ?, updated_at = ? WHERE id = ?');
-  const saveDetails = req.db.prepare(`INSERT INTO electoral_roll_details (record_id, epic_number, serial_number, relation_label, relation_name, house_number, age, gender, roll_year, assembly_constituency, part_number) VALUES (?, ?, ?, ?, ?, ?, ?, ?, 2027, ?, ?) ON CONFLICT(record_id) DO UPDATE SET epic_number = excluded.epic_number, serial_number = excluded.serial_number, relation_label = excluded.relation_label, relation_name = excluded.relation_name, house_number = excluded.house_number, age = excluded.age, gender = excluded.gender, roll_year = excluded.roll_year, assembly_constituency = excluded.assembly_constituency, part_number = excluded.part_number`);
-  let created = 0; let updated = 0;
-  req.db.exec('BEGIN');
-  try {
-    entries.forEach((entry) => {
-      let record = existing.get(entry.epicNumber, village.id);
-      if (record) { updateRecord.run(entry.name, source, timestamp, record.id); updated += 1; } else {
+  let created = 0;
+  let updated = 0;
+  await req.db.transaction(async (tx) => {
+    for (const entry of entries) {
+      let record = await tx.get('SELECT id FROM administrative_records WHERE reference = ? AND village_id = ?', [entry.epicNumber, village.id]);
+      if (record) {
+        await tx.run('UPDATE administrative_records SET name = ?, source = ?, updated_at = ? WHERE id = ?', [entry.name, source, timestamp, record.id]);
+        updated += 1;
+      } else {
         const recordId = id('record');
-        insertRecord.run(recordId, entry.epicNumber, entry.name, village.id, source, req.user.id, timestamp, timestamp);
-        record = { id: recordId }; created += 1;
+        await tx.run(
+          "INSERT INTO administrative_records (id, reference, name, village_id, status, source, duplicate_flag, created_by, created_at, updated_at) VALUES (?, ?, ?, ?, 'ACTIVE', ?, 0, ?, ?, ?)",
+          [recordId, entry.epicNumber, entry.name, village.id, source, req.user.id, timestamp, timestamp],
+        );
+        record = { id: recordId };
+        created += 1;
       }
-      saveDetails.run(record.id, entry.epicNumber, entry.serialNumber, entry.relationLabel, entry.relationName, entry.houseNumber, entry.age, entry.gender, '108 - ବ୍ରହ୍ମଗିରି', partNumber);
-    });
-    req.db.exec('COMMIT');
-  } catch (error) { req.db.exec('ROLLBACK'); throw error; }
-  audit(req.db, { user: req.user, action: 'electoral_roll.imported', entityType: 'village', entityId: village.id, details: { filename, entries: entries.length, created, updated, partNumber }, req });
+      await tx.run(
+        `INSERT INTO electoral_roll_details (record_id, epic_number, serial_number, relation_label, relation_name, house_number, age, gender, roll_year, assembly_constituency, part_number)
+         VALUES (?, ?, ?, ?, ?, ?, ?, ?, 2027, ?, ?)
+         ON CONFLICT(record_id) DO UPDATE SET epic_number = excluded.epic_number, serial_number = excluded.serial_number, relation_label = excluded.relation_label, relation_name = excluded.relation_name, house_number = excluded.house_number, age = excluded.age, gender = excluded.gender, roll_year = excluded.roll_year, assembly_constituency = excluded.assembly_constituency, part_number = excluded.part_number`,
+        [record.id, entry.epicNumber, entry.serialNumber, entry.relationLabel, entry.relationName, entry.houseNumber, entry.age, entry.gender, '108 - ବ୍ରହ୍ମଗିରି', partNumber],
+      );
+    }
+  });
+  await audit(req.db, { user: req.user, action: 'electoral_roll.imported', entityType: 'village', entityId: village.id, details: { filename, entries: entries.length, created, updated, partNumber }, req });
   res.status(201).json({ success: true, data: { villageId: village.id, entries: entries.length, created, updated, partNumber, source } });
 }));
 
 router.get('/:id', asyncHandler(async (req, res) => {
-  res.json({ success: true, data: serializeRecord(findRecord(req.db, req.user, req.params.id)) });
+  res.json({ success: true, data: serializeRecord(await findRecord(req.db, req.user, req.params.id)) });
 }));
 
 router.patch('/:id', requireRoles(...recordEditors), asyncHandler(async (req, res) => {
-  const existing = findRecord(req.db, req.user, req.params.id);
+  const existing = await findRecord(req.db, req.user, req.params.id);
   const body = req.body || {};
   const name = body.name === undefined ? existing.name : requiredString(body.name, 'name', 200);
   const villageId = body.villageId === undefined ? existing.village_id : requiredString(body.villageId, 'villageId');
-  if (villageId !== existing.village_id) assertVillageAccess(req.db, req.user, villageId);
+  if (villageId !== existing.village_id) await assertVillageAccess(req.db, req.user, villageId);
   const status = body.status === undefined ? existing.status : validateStatus(body.status);
   const source = body.source === undefined ? existing.source : (optionalString(body.source, 'source', 200) || 'Manual entry');
-  const duplicate = req.db.prepare('SELECT id, reference FROM administrative_records WHERE LOWER(name) = LOWER(?) AND village_id = ? AND id <> ?')
-    .get(name, villageId, existing.id);
+  const duplicate = await req.db.get('SELECT id, reference FROM administrative_records WHERE LOWER(name) = LOWER(?) AND village_id = ? AND id <> ?', [name, villageId, existing.id]);
   const timestamp = now();
-  req.db.prepare(`
-    UPDATE administrative_records
-    SET name = ?, village_id = ?, status = ?, source = ?, duplicate_flag = ?, updated_at = ?
-    WHERE id = ?
-  `).run(name, villageId, duplicate ? 'REVIEW' : status, source, duplicate ? 1 : 0, timestamp, existing.id);
-  if (duplicate) req.db.prepare('UPDATE administrative_records SET duplicate_flag = 1 WHERE id = ?').run(duplicate.id);
-  audit(req.db, {
+  await req.db.run(
+    `UPDATE administrative_records
+     SET name = ?, village_id = ?, status = ?, source = ?, duplicate_flag = ?, updated_at = ?
+     WHERE id = ?`,
+    [name, villageId, duplicate ? 'REVIEW' : status, source, duplicate ? 1 : 0, timestamp, existing.id],
+  );
+  if (duplicate) await req.db.run('UPDATE administrative_records SET duplicate_flag = 1 WHERE id = ?', [duplicate.id]);
+  await audit(req.db, {
     user: req.user,
     action: 'record.updated',
     entityType: 'administrative_record',
@@ -349,43 +356,51 @@ router.patch('/:id', requireRoles(...recordEditors), asyncHandler(async (req, re
     details: { previous: { name: existing.name, villageId: existing.village_id, status: existing.status, source: existing.source }, updated: { name, villageId, status, source } },
     req,
   });
-  res.json({ success: true, data: serializeRecord(findRecord(req.db, req.user, existing.id)), warning: duplicate ? `Possible duplicate of ${duplicate.reference}; marked for review.` : undefined });
+  res.json({ success: true, data: serializeRecord(await findRecord(req.db, req.user, existing.id)), warning: duplicate ? `Possible duplicate of ${duplicate.reference}; marked for review.` : undefined });
 }));
 
 router.post('/:id/corrections', requireRoles(...recordWriters), asyncHandler(async (req, res) => {
-  const record = findRecord(req.db, req.user, req.params.id);
+  const record = await findRecord(req.db, req.user, req.params.id);
   const details = requiredString(req.body?.details, 'details', 1000);
   const requestId = id('correction');
-  req.db.prepare('INSERT INTO correction_requests (id, record_id, details, requested_by, created_at) VALUES (?, ?, ?, ?, ?)')
-    .run(requestId, record.id, details, req.user.id, now());
-  audit(req.db, { user: req.user, action: 'record.correction_requested', entityType: 'administrative_record', entityId: record.id, details: { requestId }, req });
-  const admins = req.db.prepare("SELECT id FROM users WHERE role = 'super_admin' AND status = 'ACTIVE'").all();
-  admins.forEach((admin) => notify(req.db, { userId: admin.id, title: 'Correction request received', message: `${record.reference} has a pending correction request.` }));
+  await req.db.run(
+    'INSERT INTO correction_requests (id, record_id, details, requested_by, created_at) VALUES (?, ?, ?, ?, ?)',
+    [requestId, record.id, details, req.user.id, now()],
+  );
+  await audit(req.db, { user: req.user, action: 'record.correction_requested', entityType: 'administrative_record', entityId: record.id, details: { requestId }, req });
+  const admins = await req.db.all("SELECT id FROM users WHERE role = 'super_admin' AND status = 'ACTIVE'");
+  for (const admin of admins) {
+    await notify(req.db, { userId: admin.id, title: 'Correction request received', message: `${record.reference} has a pending correction request.` });
+  }
   res.status(201).json({ success: true, data: { id: requestId, recordId: record.id, status: 'PENDING', details } });
 }));
 
 router.post('/:id/deletion-requests', requireRoles(...recordWriters), asyncHandler(async (req, res) => {
-  const record = findRecord(req.db, req.user, req.params.id);
+  const record = await findRecord(req.db, req.user, req.params.id);
   const reason = requiredString(req.body?.reason, 'reason', 1000);
   const requestId = id('deletion');
-  req.db.prepare('INSERT INTO deletion_requests (id, record_id, reason, requested_by, created_at) VALUES (?, ?, ?, ?, ?)')
-    .run(requestId, record.id, reason, req.user.id, now());
-  audit(req.db, { user: req.user, action: 'record.deletion_requested', entityType: 'administrative_record', entityId: record.id, details: { requestId }, req });
-  const admins = req.db.prepare("SELECT id FROM users WHERE role = 'super_admin' AND status = 'ACTIVE'").all();
-  admins.forEach((admin) => notify(req.db, { userId: admin.id, title: 'Deletion request received', message: `${record.reference} has a pending deletion request.` }));
+  await req.db.run(
+    'INSERT INTO deletion_requests (id, record_id, reason, requested_by, created_at) VALUES (?, ?, ?, ?, ?)',
+    [requestId, record.id, reason, req.user.id, now()],
+  );
+  await audit(req.db, { user: req.user, action: 'record.deletion_requested', entityType: 'administrative_record', entityId: record.id, details: { requestId }, req });
+  const admins = await req.db.all("SELECT id FROM users WHERE role = 'super_admin' AND status = 'ACTIVE'");
+  for (const admin of admins) {
+    await notify(req.db, { userId: admin.id, title: 'Deletion request received', message: `${record.reference} has a pending deletion request.` });
+  }
   res.status(201).json({ success: true, data: { id: requestId, recordId: record.id, status: 'PENDING', reason } });
 }));
 
 router.get('/:id/history', asyncHandler(async (req, res) => {
-  const record = findRecord(req.db, req.user, req.params.id);
+  const record = await findRecord(req.db, req.user, req.params.id);
   const { page, limit, offset } = pagination(req.query);
-  const total = req.db.prepare("SELECT COUNT(*) AS count FROM audit_logs WHERE entity_type = 'administrative_record' AND entity_id = ?").get(record.id).count;
-  const rows = req.db.prepare(`
+  const total = (await req.db.get("SELECT COUNT(*) AS count FROM audit_logs WHERE entity_type = 'administrative_record' AND entity_id = ?", [record.id])).count;
+  const rows = await req.db.all(`
     SELECT a.*, u.name AS user_name FROM audit_logs a
     LEFT JOIN users u ON u.id = a.user_id
     WHERE a.entity_type = 'administrative_record' AND a.entity_id = ?
     ORDER BY a.created_at DESC LIMIT ? OFFSET ?
-  `).all(record.id, limit, offset);
+  `, [record.id, limit, offset]);
   res.json({ success: true, data: listData(rows.map((row) => ({
     id: row.id,
     action: row.action,
